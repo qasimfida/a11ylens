@@ -1,0 +1,33 @@
+/* Letterforms are outlines; no logo font or extra runtime request is needed. */
+.brand {
+  color: var(--ink);
+  --a11ylens-accent: var(--accent);
+  gap: 0;
+}
+.brand .a11ylens-wordmark,
+.site-header .brand .a11ylens-wordmark {
+  display: block;
+  inline-size: 148px;
+  max-inline-size: 100%;
+  block-size: 36px;
+  flex: 0 1 148px;
+}
+.brand-name {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.marketing-footer .brand {
+  color: #fff6ee;
+  --a11ylens-accent: #ffb274;
+}
+@media (forced-colors: active) {
+  .brand,
+  .marketing-footer .brand {
+    color: LinkText;
+    --a11ylens-accent: LinkText;
+  }
+}
