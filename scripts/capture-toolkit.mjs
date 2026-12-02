@@ -36,6 +36,7 @@ try {
   await panel
     .getByRole('button', { name: 'Close', exact: true })
     .evaluate((e) => e.blur());
+  await page.evaluate(() => globalThis.document.fonts.ready);
   const box = await panel.boundingBox();
   assert.equal(box.width, 400);
   assert.equal(box.height, 680);
