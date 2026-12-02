@@ -246,7 +246,7 @@ test('owner colour-scheme override matches a light host without losing forced co
   await page.waitForFunction(() => !!window.panelInstance);
   await page.keyboard.press('Alt+KeyA');
   const panel = page.getByRole('dialog');
-  await expect(panel).toHaveCSS('background-color', 'rgb(20, 35, 49)');
+  await expect(panel).toHaveCSS('background-color', 'rgb(51, 33, 24)');
   await page.addStyleTag({
     content: '[data-accessiblit-host]{--accessiblit-color-scheme:light}',
   });

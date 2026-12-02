@@ -11,12 +11,12 @@
   block-size: 24rem;
   display: grid;
   grid-template-rows: 36px minmax(0, 1fr);
-  border: 10px solid #edf2fb;
+  border: 10px solid #f7f1ea;
   border-radius: 1.5rem;
   overflow: hidden;
   background: #fff;
-  color: #153450;
-  box-shadow: 0 12px 40px #183f7010;
+  color: #442d1b;
+  box-shadow: 0 12px 40px #57381f10;
 }
 .store-toolbar {
   display: flex;
@@ -24,12 +24,12 @@
   gap: 5px;
   padding-inline: 14px;
   background: #fff;
-  border-block-end: 1px solid #e1e9f3;
+  border-block-end: 1px solid #efe7de;
 }
 .store-toolbar i {
   inline-size: 4px;
   block-size: 4px;
-  background: #70869a;
+  background: #a37c50;
   border-radius: 50%;
 }
 .store-toolbar > span {
@@ -54,12 +54,12 @@
   position: absolute;
   inset-inline: 0;
   inset-block-start: 4.5rem;
-  border: 8px solid #eef2fa;
+  border: 8px solid #f7f1eb;
   border-radius: 1.5rem;
   overflow: hidden;
   background: #fff;
-  color: #153450;
-  box-shadow: 0 12px 40px #254c7620;
+  color: #442d1b;
+  box-shadow: 0 12px 40px #62442b20;
 }
 .store-toolbar {
   display: flex;
@@ -67,13 +67,13 @@
   gap: 5px;
   padding: 13px 16px;
   background: #fff;
-  color: #153450;
-  border-block-end: 1px solid #edf0f4;
+  color: #442d1b;
+  border-block-end: 1px solid #f4efe9;
 }
 .store-toolbar i {
   inline-size: 5px;
   block-size: 5px;
-  background: #8296ac;
+  background: #b28d64;
   border-radius: 50%;
 }
 .store-toolbar > span {
@@ -99,7 +99,7 @@
   flex-direction: column;
   padding: 3rem 1.5rem;
   background: #fff;
-  color: #153450;
+  color: #442d1b;
 }
 .store-copy strong {
   font-size: 2rem;
@@ -120,7 +120,7 @@
   margin-block-start: 1.5rem;
   padding: 0.6rem;
   border-radius: 4px;
-  background: #153450;
+  background: #442d1b;
   color: #fff;
   font-size: 9px;
 }
@@ -131,7 +131,7 @@
   inline-size: 16rem;
   block-size: auto;
   border-radius: 0.6rem;
-  box-shadow: 0 16px 30px #102c4a30;
+  box-shadow: 0 16px 30px #3c261530;
 }
 .floating-setting {
   position: absolute;
@@ -141,14 +141,14 @@
   gap: 0.7rem;
   align-items: center;
   background: #fff;
-  color: #153450;
+  color: #442d1b;
   padding: 0.75rem 1rem;
   border-radius: 0.7rem;
   font-size: 0.7rem;
-  box-shadow: 0 10px 30px #123f7133;
+  box-shadow: 0 10px 30px #59361b33;
 }
 .floating-setting > span {
-  color: #a63e00;
+  color: #a54816;
   font-size: 1.25rem;
 }
 .product-stage .hero-caption {
@@ -165,13 +165,13 @@
 .setup-art {
   justify-content: end;
   align-items: start;
-  background: #173958;
+  background: #4b321d;
   padding: 2.5rem 0 1.5rem;
 }
 .mini-store {
   position: absolute;
   inset: 1.5rem -3rem 4rem 1.25rem;
-  border: 6px solid #d7e5ee;
+  border: 6px solid #ebe1d7;
   border-radius: 0.6rem;
   overflow: hidden;
   background: #fff;
@@ -188,7 +188,7 @@
   inset-inline-start: 0;
   padding: 1rem;
   background: #fff;
-  color: #153450;
+  color: #442d1b;
   font-size: 1.25rem;
   line-height: 1.15;
 }
@@ -199,7 +199,7 @@
 .choice-browser {
   position: absolute;
   inset: 4rem 3rem 0;
-  border: 8px solid #bbd2f4;
+  border: 8px solid #e7ccb1;
   border-radius: 1.25rem 1.25rem 0 0;
   overflow: hidden;
 }
@@ -214,21 +214,21 @@
   inset-inline-end: 1rem;
   padding: 0.4rem 0.75rem;
   outline: 2px solid #fff;
-  border: 2px solid #ad4200;
+  border: 2px solid #af4d1c;
   background: #fff;
-  color: #153450;
+  color: #442d1b;
   font-size: 0.8rem;
   border-radius: 0.5rem;
 }
 .keyboard-tile,
 .type-tile {
   position: absolute;
-  border: 1px solid #bfd6ff;
+  border: 1px solid #f3cead;
   border-radius: 1rem;
-  background: #ad4200;
+  background: #af4d1c;
   color: #fff;
   padding: 1rem 1.5rem;
-  box-shadow: 0 12px 25px #6b240040;
+  box-shadow: 0 12px 25px #70391f40;
   font-size: 2.25rem;
   line-height: 1.1;
 }

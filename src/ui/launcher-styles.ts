@@ -1,8 +1,8 @@
 /** Shared launcher foundation and system appearance are sufficient before the panel opens. */
 export const LAUNCHER_CSS = `
 .accessiblit-surface {
-  all:initial; --ui-bg:light-dark(#ffffff,#142331); --ui-ink:light-dark(#0a2540,#f5f8fc); --ui-muted:light-dark(#3c526b,#c4d2e1); --ui-border:light-dark(#698197,#91a8bc);
-  --ui-quiet:light-dark(#f6f8fb,#22384b); --ui-body:light-dark(#faf8f5,#101c28); --ui-accent:light-dark(#a63e00,#ffbc86); --ui-accent-ink:light-dark(#ffffff,#142331); --ui-focus:light-dark(#a63e00,#ffbc86);
+  all:initial; --ui-bg:light-dark(#ffffff,#332118); --ui-ink:light-dark(#352017,#fff6ee); --ui-muted:light-dark(#684b3a,#e4cdbc); --ui-border:light-dark(#95745f,#ba9b85);
+  --ui-quiet:light-dark(#f9efe6,#473126); --ui-body:light-dark(#fff7ef,#2a1a12); --ui-accent:light-dark(#a54816,#ffb784); --ui-accent-ink:light-dark(#ffffff,#332118); --ui-focus:light-dark(#a54816,#ffb784);
   position:fixed; display:block; box-sizing:border-box; margin:0; padding:0;
   color:var(--ui-ink); background:var(--ui-bg); font:16px/1.5 "Avenir Next",Arial,system-ui,sans-serif;
   color-scheme:var(--accessiblit-color-scheme,light dark); text-align:start; letter-spacing:normal; word-spacing:normal; text-transform:none; text-indent:0;
@@ -20,7 +20,7 @@ export const LAUNCHER_CSS = `
 .accessiblit-surface button[aria-disabled=true] { color:var(--ui-muted); background:var(--ui-quiet); cursor:default; }
 .accessiblit-launcher {
   display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid var(--ui-accent);
-  border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #12263833; cursor:pointer;
+  border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #30211633; cursor:pointer;
 }
 .accessiblit-launcher svg { display:block; flex:none; }
 @media (prefers-reduced-motion:reduce) {

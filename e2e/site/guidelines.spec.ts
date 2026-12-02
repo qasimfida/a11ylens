@@ -75,7 +75,7 @@ test('hosted demo stays light with the brand under a dark OS', async ({
   await loadSite(page, '', 'dark');
   await expect(page.locator('body')).toHaveCSS(
     'background-color',
-    'rgb(250, 248, 245)',
+    'rgb(255, 247, 239)',
   );
   await expect(page.locator('h1')).toHaveCSS('font-weight', '400');
   await page.keyboard.press('Alt+KeyA');

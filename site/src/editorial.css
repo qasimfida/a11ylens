@@ -4,17 +4,17 @@
     color-scheme: light;
     --background: #ffffff;
     --surface: #ffffff;
-    --soft: #f6f8fb;
-    --cream: #faf8f5;
-    --aqua: #dff0f2;
-    --hero-glow: #fff0e3;
-    --ink: #0a2540;
-    --muted: #3c526b;
-    --accent: #a63e00;
+    --soft: #f9efe6;
+    --cream: #fff7ef;
+    --aqua: #fbe8d9;
+    --hero-glow: #ffede0;
+    --ink: #352017;
+    --muted: #684b3a;
+    --accent: #a54816;
     --accent-ink: #ffffff;
-    --accent-hover: #7d2e00;
+    --accent-hover: #783611;
     --accent-hover-ink: #ffffff;
-    --border: #698197;
+    --border: #95745f;
   }
 }
 .site-header,

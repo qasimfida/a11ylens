@@ -1,14 +1,14 @@
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0b1927;
-    --surface: #11263a;
-    --soft: #183149;
-    --ink: #eef5fc;
-    --muted: #c0d0e0;
-    --accent: #ffbc86;
-    --accent-ink: #0b1927;
-    --accent-hover: #b5e3ff;
-    --border: #809bb3;
+    --background: #20160d;
+    --surface: #312115;
+    --soft: #3e2b1c;
+    --ink: #f9f3ed;
+    --muted: #dccbb9;
+    --accent: #ffb784;
+    --accent-ink: #20160d;
+    --accent-hover: #f5d8bc;
+    --border: #b5916a;
   }
 }
 @media (prefers-reduced-motion: reduce) {

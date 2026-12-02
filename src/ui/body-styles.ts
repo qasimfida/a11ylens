@@ -1,9 +1,9 @@
 /** Body-only tile styling preserves the independently composed popup header. */
 export const BODY_CSS = `
-.accessiblit-body { padding:14px 12px 0; background:light-dark(#f5f5f7,#101c28); }
+.accessiblit-body { padding:14px 12px 0; background:light-dark(#f8eee6,#2a1a12); }
 .accessiblit-body .accessiblit-group { gap:12px; margin-block-end:26px; }
 .accessiblit-body .accessiblit-group h3 { margin:4px 4px 2px; color:var(--ui-ink); font-size:17px; font-weight:650; }
-.accessiblit-body .accessiblit-feature { grid-column:auto; display:flex; flex-direction:column; align-items:center; gap:0; padding:16px 10px; border-radius:22px; text-align:center; box-shadow:0 3px 8px #0a254008; }
+.accessiblit-body .accessiblit-feature { grid-column:auto; display:flex; flex-direction:column; align-items:center; gap:0; padding:16px 10px; border-radius:22px; text-align:center; box-shadow:0 3px 8px #35201708; }
 .accessiblit-body .accessiblit-feature--options { grid-column:1/-1; }
 .accessiblit-body .accessiblit-feature-icon { flex:none; inline-size:52px; block-size:52px; margin:0 0 10px; border-radius:50%; color:var(--ui-ink); }
 .accessiblit-body .accessiblit-feature-icon svg { inline-size:26px; block-size:26px; }

@@ -1,15 +1,15 @@
 :root {
   color-scheme: light dark;
-  --background: #f7fafc;
+  --background: #fbf9f7;
   --surface: #ffffff;
-  --soft: #eaf1f7;
-  --ink: #142c43;
-  --muted: #415971;
-  --accent: #a63e00;
+  --soft: #f5efea;
+  --ink: #392718;
+  --muted: #6f5137;
+  --accent: #a54816;
   --accent-ink: #ffffff;
-  --accent-hover: #7d2e00;
+  --accent-hover: #783611;
   --accent-hover-ink: var(--accent-ink);
-  --border: #698197;
+  --border: #95745f;
   --page-gutter: max(
     1rem,
     calc(env(safe-area-inset-left, 0px) + 1rem),

@@ -113,12 +113,12 @@
   align-items: center;
 }
 .inner-footer {
-  background: #050c20;
-  color: #d2e0f4;
+  background: #130b06;
+  color: #ecdccd;
   padding-block: 4rem 2rem;
 }
 .inner-footer a {
-  color: #d2e0f4;
+  color: #ecdccd;
 }
 .inner-footer .brand {
   color: #ffffff;
@@ -157,7 +157,7 @@
   gap: 1rem;
   margin-block-start: 3rem;
   padding-block-start: 1.5rem;
-  border-block-start: 1px solid #58738e;
+  border-block-start: 1px solid #8f6847;
   font-size: 0.875rem;
 }
 .inner-page .notice {

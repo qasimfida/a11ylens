@@ -9,9 +9,9 @@ copy, assets, certifications or compliance claims.
 
 Inspect https://accessibe.com/accesswidget in a browser at 1440 × 1000 before
 making visual changes. The 2026-11-21 inspection found a 50 px / 60 px regular
-hero heading, 36 px section headings, 12 px action corners, navy #0a2540, burnt orange
-#a63e00 and warm-white hero surfaces. Use our local Manrope as an original
-geometric alternative; do not download or copy proprietary font files or assets.
+hero heading, 36 px section headings, 12 px action corners and warm-white hero
+surfaces. Use cocoa ink #352017, terracotta #a54816 and our local Manrope as an
+original geometric alternative. Use only original or locally owned assets.
 
 The marketing site intentionally keeps this light brand presentation even when
 the OS requests dark appearance. The hosted demo pins its popup to the light brand with
@@ -22,15 +22,16 @@ page backgrounds in both OS appearances.
 
 ## Art direction
 
-Use warm paper, deep ink and a deliberate burnt-orange accent. Pair spacious,
-balanced headlines with small editorial labels and generous reading measures.
+Use warm paper, cocoa ink and a terracotta accent. Pair spacious, balanced
+headlines with small editorial labels and generous reading measures.
 Prefer asymmetric product compositions, fine rules and soft, tactile surfaces to
 repeated generic cards. Use the existing locally hosted Manrope on the website;
 the drop-in toolkit keeps its system font and makes no network requests.
 
-- Light surfaces: paper #faf8f5, white, pale blue #e9f0fa.
-- Text: existing ink/muted tokens; maintain measured AA contrast.
-- Primary action: burnt orange; one dominant action per section.
+- Light surfaces: paper #fff7ef, white and pale apricot #fbe8d9.
+- Text: cocoa #352017 and muted umber #684b3a.
+- Dark widget: cocoa #332118, cream text #fff6ee and peach controls #ffb784.
+- Primary action: terracotta; one dominant action per section.
 - Shapes: framed browser surfaces and restrained outlined orbits. Use static, low-opacity dot textures and outlined abstract orbits at hero edges,
   keeping the reading area quiet and text on a measured opaque surface. Decorative layers
   are non-interactive and never the source of meaning.
@@ -79,8 +80,8 @@ Keep existing published-package availability warnings accurate.
 
 ## Toolkit
 
-Use the home page's #0a2540 ink, #a63e00 burnt orange, #faf8f5 paper and white cards.
-Use 12 px action corners, 20 px cards, a 24 px panel frame and regular-weight
+Use the home page's cocoa ink #352017, terracotta #a54816, warm paper #fff7ef and
+white cards. Use 12 px action corners, 20 px cards, a 24 px panel frame and regular-weight
 heading typography. Keep the header flat rather than using a decorative gradient. Group labels,
 visible descriptions and native controls remain central. Express selection with
 words and states, not colour alone. Keep 44 px action targets, 24 px minimum radio
@@ -101,7 +102,7 @@ results and remaining human screen-reader checks. Keep the core API unchanged.
 The About reference (https://accessibe.com/about, inspected 21 November 2026)
 provides composition cues, not reusable content or assets: centred 50/60 px
 regular-weight desktop heroes, generous white space, a staggered mosaic,
-broad orange story sections and a structured navy footer. Use original product
+broad orange story sections and a structured dark cocoa footer. Use original product
 facts and locally owned toolkit images. Never invent customers, awards or team
 photographs. Keep the existing home composition intact.
 

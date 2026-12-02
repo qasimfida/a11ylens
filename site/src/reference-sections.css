@@ -44,14 +44,14 @@
   font-size: 0.85rem;
 }
 .privacy-art {
-  background: #0f2e54;
-  background-image: radial-gradient(circle at 50% 45%, #34618e, #0f2e54 75%);
+  background: #412815;
+  background-image: radial-gradient(circle at 50% 45%, #79573b, #412815 75%);
   color: #fff;
 }
 .privacy-orbit {
-  border: 1px solid #a8d5ff;
-  background: #244c75;
-  box-shadow: 0 0 0 1.25rem #244c7540;
+  border: 1px solid #f1c9a4;
+  background: #62432b;
+  box-shadow: 0 0 0 1.25rem #62432b40;
 }
 .technology-copy h2 {
   max-inline-size: 20ch;
@@ -130,7 +130,7 @@
   font-size: 0.85rem;
 }
 .demo-band {
-  background: #a63e00;
+  background: #a54816;
   color: #fff;
   padding-block: 3rem;
 }
@@ -143,10 +143,10 @@
 .demo-band-art {
   position: relative;
   block-size: 18rem;
-  border: 8px solid #8eb7f6;
+  border: 8px solid #e0ab77;
   border-radius: 1.5rem;
   overflow: hidden;
-  background: #d5e4f9;
+  background: #f1e0cf;
 }
 .demo-band-photo {
   inline-size: 100%;
@@ -160,7 +160,7 @@
   inline-size: 10rem;
   block-size: auto;
   border-radius: 0.5rem;
-  box-shadow: 0 12px 25px #6b240040;
+  box-shadow: 0 12px 25px #70391f40;
 }
 .free-plan {
   max-inline-size: 62rem;

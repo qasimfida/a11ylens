@@ -35,8 +35,8 @@
   font-weight: 600;
 }
 .announcement {
-  background: #121633;
-  background-image: linear-gradient(100deg, #141238, #07182d);
+  background: #20170f;
+  background-image: linear-gradient(100deg, #1f150e, #22150a);
   color: #fff;
   display: flex;
   flex-wrap: wrap;
@@ -50,7 +50,7 @@
   margin: 0;
 }
 .announcement a {
-  color: #d5ebbf;
+  color: #ffdfba;
   display: inline-flex;
   align-items: center;
   min-block-size: 32px;
@@ -156,11 +156,11 @@
   padding: 2rem;
 }
 .setup-art {
-  background: #163d63;
+  background: #52351e;
   color: #fff;
 }
 .code-window {
-  border: 1px solid #8fa9cc;
+  border: 1px solid #c1a280;
   border-radius: 0.7rem;
   padding: 1rem;
   inline-size: 100%;
@@ -170,12 +170,12 @@
   block-size: 0.4rem;
   inline-size: 2rem;
   border-radius: 1rem;
-  background: #8fa9cc;
+  background: #c1a280;
   margin-block-end: 1.5rem;
 }
 .choice-art {
-  background: #ad4200;
-  background-image: linear-gradient(140deg, #bf5815, #ad4200);
+  background: #af4d1c;
+  background-image: linear-gradient(140deg, #b65a2a, #af4d1c);
   color: #fff;
 }
 .sample-aa {
@@ -190,23 +190,23 @@
   justify-content: center;
 }
 .choice-tags span {
-  border: 1px solid #b2ccff;
+  border: 1px solid #f0c39a;
   border-radius: 0.5rem;
   padding: 0.25rem 0.6rem;
 }
 .privacy-art {
-  background: #dceeed;
-  color: #133b56;
+  background: #f0e9e1;
+  color: #4d321c;
 }
 .privacy-orbit {
-  border: 1px solid #9fbbca;
+  border: 1px solid #ccb397;
   border-radius: 50%;
   padding: 2rem;
-  box-shadow: 0 0 0 1.5rem #cfe5e7;
+  box-shadow: 0 0 0 1.5rem #eadfd4;
 }
 .blue-band {
   padding-block: 4rem;
-  background: #a63e00;
+  background: #a54816;
   color: #fff;
 }
 .band-layout {
@@ -221,14 +221,14 @@
 }
 .light-button {
   --accent: #fff;
-  --accent-ink: #153450;
-  --accent-hover: #e1edff;
-  --accent-hover-ink: #153450;
+  --accent-ink: #442d1b;
+  --accent-hover: #fae9da;
+  --accent-hover-ink: #442d1b;
 }
 .navy-button {
-  --accent: #153450;
+  --accent: #442d1b;
   --accent-ink: #fff;
-  --accent-hover: #244e77;
+  --accent-hover: #64452b;
   --accent-hover-ink: #fff;
 }
 .demo-section,
