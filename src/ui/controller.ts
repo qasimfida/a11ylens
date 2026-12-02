@@ -72,10 +72,8 @@ export function createUI(
     };
     const keepFocusVisible = (target: HTMLElement) =>
       keepPanelFocusVisible(panel.element, panel.body, target);
-    function refresh() {
+    function refreshPlacement(position: ReturnType<typeof placeUI>) {
       if (!scope.active) return;
-      const position = placeUI(viewport(), options);
-      draw(position);
       const focused = doc.activeElement;
       if (
         !opened &&
@@ -108,8 +106,16 @@ export function createUI(
         )
         .join('/');
       // Text/colour changes do not alter isolated UI zoom; avoid flushing thousands of host layout boxes.
-      if (zoomSignature !== measuredZoom) {
-        const width = launcher.element.getBoundingClientRect().width;
+      if (zoomSignature !== measuredZoom && !launcher.element.hidden) {
+        // The top layer escapes ancestor transforms. Read its effective CSS zoom
+        // directly on supported engines to avoid laying out the host just to measure a fixed button.
+        const effectiveZoom = launcherLayer.native
+          ? launcher.element.currentCSSZoom
+          : undefined;
+        const width =
+          effectiveZoom && Number.isFinite(effectiveZoom)
+            ? effectiveZoom * 48
+            : launcher.element.getBoundingClientRect().width;
         if (width > 0) {
           measuredZoom = zoomSignature;
           // Cancel author zoom, while preserving browser zoom and native viewport magnification.
@@ -119,6 +125,12 @@ export function createUI(
           }
         }
       }
+    }
+    function refresh() {
+      if (!scope.active) return;
+      const position = placeUI(viewport(), options);
+      draw(position);
+      refreshPlacement(position);
     }
     function scheduleRefresh() {
       if (!scope.active || refreshFrame !== undefined) return;
@@ -165,9 +177,10 @@ export function createUI(
       if (opened) close();
       else open();
     }
-    draw(placeUI(viewport(), options));
+    const initialPosition = placeUI(viewport(), options);
+    draw(initialPosition);
     root.append(launcher.element, panel.element);
-    refresh();
+    refreshPlacement(initialPosition);
     scope.listen(
       doc,
       'keydown',

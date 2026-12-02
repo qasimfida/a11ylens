@@ -53,6 +53,25 @@ for (const direction of ['ltr', 'rtl'])
     }
   });
 
+test('compensates for existing author zoom before init returns', async ({
+  page,
+}) => {
+  await page.goto('/panel.html');
+  await page.waitForFunction(() => !!window.panelInstance);
+  const sizes = await page.evaluate(() => {
+    document.documentElement.style.zoom = '1.25';
+    document.body.style.zoom = '1.6';
+    window.panelInstance = window.panelFixture.init({ persist: false });
+    const launcher = document
+      .querySelector('[data-accessiblit-host]')!
+      .shadowRoot!.querySelector('.accessiblit-launcher')!;
+    const { width, height } = launcher.getBoundingClientRect();
+    return { width, height };
+  });
+  expect(sizes.width).toBeCloseTo(48, 1);
+  expect(sizes.height).toBeCloseTo(48, 1);
+});
+
 test('isolates UI typography, painting and author zoom from root adjustments', async ({
   page,
 }) => {
