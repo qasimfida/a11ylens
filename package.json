@@ -1,7 +1,7 @@
 {
   "name": "@widgets/accessibility",
   "version": "0.1.1",
-  "description": "A dependency-free accessibility personalisation widget.",
+  "description": "a11ylens: a dependency-free accessibility personalisation widget.",
   "type": "module",
   "license": "MIT",
   "author": "Qasim Fida <qasimfida0054@gmail.com>",
