@@ -5,7 +5,8 @@
     --soft: #3e2b1c;
     --ink: #f9f3ed;
     --muted: #dccbb9;
-    --accent: #ffb784;
+    --accent: #ffb274;
+    --accent-fill: var(--accent);
     --accent-ink: #20160d;
     --accent-hover: #f5d8bc;
     --border: #b5916a;
@@ -28,6 +29,7 @@
     --ink: CanvasText;
     --muted: CanvasText;
     --accent: LinkText;
+    --accent-fill: var(--accent);
     --accent-ink: Canvas;
     --accent-hover: CanvasText;
     --accent-hover-ink: Canvas;

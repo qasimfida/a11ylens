@@ -65,19 +65,34 @@ export async function loadSite(
 export async function siteMetrics(page: Page) {
   return page.evaluate(() => {
     const rgb = (value: string) => {
-      const numbers = value.match(/[\d.]+/g)?.map(Number) ?? [];
+      const p3Prefix = 'color(display-p3 ';
+      const p3 = value.startsWith(p3Prefix);
+      const numbers =
+        (p3 ? value.slice(p3Prefix.length) : value)
+          .match(/[\d.]+/g)
+          ?.map(Number) ?? [];
+      const scale = p3 ? 255 : 1;
       return {
-        r: numbers[0] ?? 0,
-        g: numbers[1] ?? 0,
-        b: numbers[2] ?? 0,
+        r: (numbers[0] ?? 0) * scale,
+        g: (numbers[1] ?? 0) * scale,
+        b: (numbers[2] ?? 0) * scale,
         a: numbers[3] ?? 1,
+        p3,
       };
     };
     const light = (c: ReturnType<typeof rgb>) =>
       [c.r, c.g, c.b]
         .map((n) => n / 255)
         .map((n) => (n <= 0.04045 ? n / 12.92 : ((n + 0.055) / 1.055) ** 2.4))
-        .reduce((sum, n, i) => sum + n * [0.2126, 0.7152, 0.0722][i]!, 0);
+        .reduce(
+          (sum, n, i) =>
+            sum +
+            n *
+              (c.p3
+                ? [0.228975, 0.691739, 0.079287]
+                : [0.2126, 0.7152, 0.0722])[i]!,
+          0,
+        );
     const ratio = (a: ReturnType<typeof rgb>, b: ReturnType<typeof rgb>) =>
       (Math.max(light(a), light(b)) + 0.05) /
       (Math.min(light(a), light(b)) + 0.05);

@@ -29,7 +29,12 @@
   transform: rotateX(54deg) rotateZ(-32deg);
 }
 .sculpture-plane:nth-child(3) {
-  background: linear-gradient(135deg, #fff9f4, #f7b99a 55%, #a54816);
+  background: linear-gradient(
+    135deg,
+    #fff9f4,
+    #ffc392 55%,
+    var(--brand-orange)
+  );
   transform: rotateX(54deg) rotateZ(-32deg) translateZ(70px);
 }
 .sculpture-plane::after {

@@ -2,7 +2,7 @@
 export const LAUNCHER_CSS = `
 .accessiblit-surface {
   all:initial; --ui-bg:light-dark(#ffffff,#332118); --ui-ink:light-dark(#352017,#fff6ee); --ui-muted:light-dark(#684b3a,#e4cdbc); --ui-border:light-dark(#95745f,#ba9b85);
-  --ui-quiet:light-dark(#f9efe6,#473126); --ui-body:light-dark(#fff7ef,#2a1a12); --ui-accent:light-dark(#a54816,#ffb784); --ui-accent-ink:light-dark(#ffffff,#332118); --ui-focus:light-dark(#a54816,#ffb784);
+  --ui-quiet:light-dark(#fbecdb,#473126); --ui-body:light-dark(#fff5e9,#2a1a12); --ui-accent:light-dark(#ff7f00,#ffb274); --ui-accent-ink:#352017; --ui-focus:light-dark(#783611,#ffb274);
   position:fixed; display:block; box-sizing:border-box; margin:0; padding:0;
   color:var(--ui-ink); background:var(--ui-bg); font:16px/1.5 "Avenir Next",Arial,system-ui,sans-serif;
   color-scheme:var(--accessiblit-color-scheme,light dark); text-align:start; letter-spacing:normal; word-spacing:normal; text-transform:none; text-indent:0;
@@ -19,12 +19,15 @@ export const LAUNCHER_CSS = `
 }
 .accessiblit-surface button[aria-disabled=true] { color:var(--ui-muted); background:var(--ui-quiet); cursor:default; }
 .accessiblit-launcher {
-  display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid var(--ui-accent);
+  display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid var(--ui-focus);
   border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #30211633; cursor:pointer;
 }
 .accessiblit-launcher svg { display:block; flex:none; }
 @media (prefers-reduced-motion:reduce) {
   .accessiblit-surface, .accessiblit-surface * { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+}
+@supports (color: color(display-p3 0.937 0.5254 0.196)) {
+  @media (color-gamut:p3) { .accessiblit-surface { --ui-accent:light-dark(color(display-p3 0.937 0.5254 0.196),#ffb274); } }
 }
 @media (forced-colors:active) {
   .accessiblit-surface { --ui-bg:Canvas; --ui-ink:CanvasText; --ui-muted:CanvasText; --ui-border:CanvasText; --ui-quiet:Canvas; --ui-body:Canvas; --ui-accent:CanvasText; --ui-accent-ink:Canvas; --ui-focus:CanvasText; color-scheme:light dark; forced-color-adjust:auto; box-shadow:none; }

@@ -90,8 +90,8 @@
   font-size: 0.8rem;
 }
 :root {
-  --cream: #fff7ef;
-  --hero-glow: #ffede0;
+  --cream: #fff5e9;
+  --hero-glow: #ffead4;
   --aqua: #f2ece5;
 }
 @media (prefers-color-scheme: dark) {
@@ -202,6 +202,7 @@
   .light-button,
   .navy-button {
     --accent: ButtonText;
+    --accent-fill: var(--accent);
     --accent-ink: ButtonFace;
     --accent-hover: Highlight;
     --accent-hover-ink: HighlightText;

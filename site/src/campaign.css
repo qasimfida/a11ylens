@@ -52,8 +52,8 @@ button {
 }
 @media (prefers-color-scheme: light) and (forced-colors: none) {
   :root {
-    --accent: #a54816;
-    --accent-hover: #783611;
+    --accent: #783611;
+    --accent-hover: #ffad63;
     --background: #ffffff;
     --soft: #f9f6f3;
     --ink: #442d1b;

@@ -30,7 +30,7 @@ for (const file of [
 }
 await writeFile(
   new URL('site/public/favicon.svg', root),
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#a54816"/><g transform="translate(4 4)" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths}</g></svg>\n`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#ff7f00"/><g transform="translate(4 4)" fill="none" stroke="#352017" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths}</g></svg>\n`,
 );
 const ogUrl = new URL('site/public/og.svg', root);
 const og = await readFile(ogUrl, 'utf8');

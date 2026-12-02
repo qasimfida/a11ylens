@@ -79,7 +79,7 @@
   line-height: 1.6;
 }
 .inner-band {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--accent-ink);
   margin: 0;
   padding-block: 6rem;
@@ -95,7 +95,7 @@
   color: inherit;
 }
 .inner-band :focus-visible {
-  outline-color: #ffffff;
+  outline-color: var(--accent-ink);
 }
 .inner-band .eyebrow {
   color: inherit;

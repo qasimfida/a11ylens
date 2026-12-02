@@ -2,8 +2,8 @@
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 1rem 4rem;
-  background: var(--accent);
-  color: white;
+  background: var(--accent-fill);
+  color: var(--accent-ink);
   border-radius: 24px;
   padding: clamp(1.5rem, 4vw, 4rem);
   margin-block-end: 4rem;

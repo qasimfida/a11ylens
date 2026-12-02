@@ -157,8 +157,8 @@ summary:hover {
   margin-inline-start: 0.75rem;
 }
 .feature-accordions details[open]:not(.full-catalogue) {
-  background: #a54816;
-  color: #fff;
+  background: var(--accent-fill);
+  color: var(--accent-ink);
 }
 .feature-detail {
   display: grid;

@@ -10,7 +10,7 @@ copy, assets, certifications or compliance claims.
 Inspect https://accessibe.com/accesswidget in a browser at 1440 × 1000 before
 making visual changes. The 2026-11-21 inspection found a 50 px / 60 px regular
 hero heading, 36 px section headings, 12 px action corners and warm-white hero
-surfaces. Use cocoa ink #352017, terracotta #a54816 and our local Manrope as an
+surfaces. Use cocoa ink #352017, orange #ff7f00 and our local Manrope as an
 original geometric alternative. Use only original or locally owned assets.
 
 The marketing site intentionally keeps this light brand presentation even when
@@ -22,16 +22,18 @@ page backgrounds in both OS appearances.
 
 ## Art direction
 
-Use warm paper, cocoa ink and a terracotta accent. Pair spacious, balanced
+Use warm paper, cocoa ink and a orange accent. Pair spacious, balanced
 headlines with small editorial labels and generous reading measures.
 Prefer asymmetric product compositions, fine rules and soft, tactile surfaces to
 repeated generic cards. Use the existing locally hosted Manrope on the website;
 the drop-in toolkit keeps its system font and makes no network requests.
 
-- Light surfaces: paper #fff7ef, white and pale apricot #fbe8d9.
+- Light surfaces: paper #fff5e9, white and pale apricot #fae5d0.
 - Text: cocoa #352017 and muted umber #684b3a.
-- Dark widget: cocoa #332118, cream text #fff6ee and peach controls #ffb784.
-- Primary action: terracotta; one dominant action per section.
+- Dark widget: cocoa #332118, cream text #fff6ee and peach controls #ffb274.
+- Primary action: Display P3 orange `color(display-p3 0.937 0.5254 0.196)` on
+  wide-gamut displays, with sRGB #ff7f00 and cocoa foreground #352017. Use
+  copper #783611 for links and outlines.
 - Shapes: framed browser surfaces and restrained outlined orbits. Use static, low-opacity dot textures and outlined abstract orbits at hero edges,
   keeping the reading area quiet and text on a measured opaque surface. Decorative layers
   are non-interactive and never the source of meaning.
@@ -80,7 +82,7 @@ Keep existing published-package availability warnings accurate.
 
 ## Toolkit
 
-Use the home page's cocoa ink #352017, terracotta #a54816, warm paper #fff7ef and
+Use the home page's cocoa ink #352017, orange #ff7f00, warm paper #fff5e9 and
 white cards. Use 12 px action corners, 20 px cards, a 24 px panel frame and regular-weight
 heading typography. Keep the header flat rather than using a decorative gradient. Group labels,
 visible descriptions and native controls remain central. Express selection with

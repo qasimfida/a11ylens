@@ -5,9 +5,11 @@
   --soft: #f5efea;
   --ink: #392718;
   --muted: #6f5137;
-  --accent: #a54816;
-  --accent-ink: #ffffff;
-  --accent-hover: #783611;
+  --brand-orange: #ff7f00;
+  --accent: #783611;
+  --accent-fill: var(--brand-orange);
+  --accent-ink: #352017;
+  --accent-hover: #ffad63;
   --accent-hover-ink: var(--accent-ink);
   --border: #95745f;
   --page-gutter: max(
@@ -21,6 +23,13 @@
     BlinkMacSystemFont,
     'Segoe UI',
     sans-serif;
+}
+@supports (color: color(display-p3 0.937 0.5254 0.196)) {
+  @media (color-gamut: p3) {
+    :root {
+      --brand-orange: color(display-p3 0.937 0.5254 0.196);
+    }
+  }
 }
 * {
   box-sizing: border-box;
@@ -179,7 +188,7 @@ button {
   padding: 0.65rem 1rem;
   border: 2px solid var(--accent);
   border-radius: 0.5rem;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--accent-ink);
   font: inherit;
   font-weight: 700;
@@ -198,7 +207,7 @@ button:disabled {
 button:enabled:hover {
   background: var(--accent-hover);
   color: var(--accent-hover-ink);
-  border-color: var(--accent-hover);
+  border-color: var(--accent);
 }
 .button:active,
 button:enabled:active {

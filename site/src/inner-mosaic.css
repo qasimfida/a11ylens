@@ -17,11 +17,11 @@
   color: #352017;
 }
 .mosaic-lime {
-  background: #ffd497;
+  background: #ffd09e;
   block-size: 420px;
 }
 .mosaic-pink {
-  background: #f6dacd;
+  background: #f8ddc9;
   block-size: 340px;
 }
 .mosaic-aqua {
@@ -78,7 +78,7 @@
   display: block;
   inline-size: 5rem;
   block-size: 5rem;
-  border: 2px solid #ffd497;
+  border: 2px solid #ffd09e;
   border-radius: 50%;
   box-shadow: 0 0 0 12px #ffffff15;
   align-self: end;

@@ -174,9 +174,9 @@
   margin-block-end: 1.5rem;
 }
 .choice-art {
-  background: #af4d1c;
-  background-image: linear-gradient(140deg, #b65a2a, #af4d1c);
-  color: #fff;
+  background: var(--brand-orange);
+  background-image: linear-gradient(140deg, #ffad63, var(--brand-orange));
+  color: #352017;
 }
 .sample-aa {
   font-size: 6rem;
@@ -190,7 +190,7 @@
   justify-content: center;
 }
 .choice-tags span {
-  border: 1px solid #f0c39a;
+  border: 1px solid #783611;
   border-radius: 0.5rem;
   padding: 0.25rem 0.6rem;
 }
@@ -206,8 +206,8 @@
 }
 .blue-band {
   padding-block: 4rem;
-  background: #a54816;
-  color: #fff;
+  background: var(--accent-fill);
+  color: var(--accent-ink);
 }
 .band-layout {
   display: flex;
@@ -220,13 +220,15 @@
   max-inline-size: 25ch;
 }
 .light-button {
-  --accent: #fff;
+  --accent: #442d1b;
+  --accent-fill: #fff;
   --accent-ink: #442d1b;
   --accent-hover: #fae9da;
   --accent-hover-ink: #442d1b;
 }
 .navy-button {
   --accent: #442d1b;
+  --accent-fill: var(--accent);
   --accent-ink: #fff;
   --accent-hover: #64452b;
   --accent-hover-ink: #fff;

@@ -5,7 +5,7 @@ export const CARD_CSS = `
 .accessiblit-feature { grid-column:1/-1; display:grid; grid-template-columns:28px minmax(0,1fr); gap:0 8px; min-inline-size:0; padding:12px; border:1px solid var(--ui-quiet); border-radius:16px; background:var(--ui-bg); box-shadow:0 2px 6px #35201706; text-align:start; }
 .accessiblit-feature h4 { grid-column:2; margin:0; font-size:15px; line-height:1.4; font-weight:500; }
 .accessiblit-feature p,.accessiblit-empty { grid-column:2; margin:3px 0 0; color:var(--ui-muted); font-size:13px; line-height:1.5; }
-.accessiblit-feature-icon { grid-column:1; grid-row:1/3; display:flex; align-items:center; justify-content:center; inline-size:28px; block-size:28px; border-radius:12px; background:var(--ui-quiet); color:var(--ui-accent); }
+.accessiblit-feature-icon { grid-column:1; grid-row:1/3; display:flex; align-items:center; justify-content:center; inline-size:28px; block-size:28px; border-radius:12px; background:var(--ui-quiet); color:var(--ui-focus); }
 .accessiblit-feature-icon svg { display:block; inline-size:20px; block-size:20px; }
 .accessiblit-feature .accessiblit-stepper,.accessiblit-feature .accessiblit-options,.accessiblit-feature .accessiblit-toggle { grid-column:2; margin-block-start:8px; }
 .accessiblit-value { min-inline-size:0; font-size:16px; font-weight:700; text-align:center; font-variant-numeric:tabular-nums; }
@@ -16,7 +16,7 @@ export const CARD_CSS = `
 .accessiblit-options { display:flex; justify-content:flex-start; flex-wrap:wrap; gap:6px; }
 .accessiblit-choice { display:flex; gap:6px; align-items:center; padding:8px 10px; min-block-size:44px; border:1px solid var(--ui-border); border-radius:12px; cursor:pointer; background:var(--ui-quiet); }
 .accessiblit-choice:has(input:checked) { background:var(--ui-accent); color:var(--ui-accent-ink); border-color:var(--ui-accent-ink); }
-.accessiblit-choice input { flex:none; inline-size:24px; block-size:24px; margin:0; accent-color:var(--ui-accent); }
+.accessiblit-choice input { flex:none; inline-size:24px; block-size:24px; margin:0; accent-color:var(--ui-focus); }
 .accessiblit-choice span { min-inline-size:0; font-size:14px; }
 .accessiblit-surface .accessiblit-reset { inline-size:100%; border-radius:12px; font-weight:600; background:var(--ui-accent); color:var(--ui-accent-ink); border-color:var(--ui-accent-ink); }
 .accessiblit-surface button,.accessiblit-choice input { scroll-margin:12px; touch-action:manipulation; }
@@ -25,7 +25,7 @@ export const CARD_CSS = `
  .accessiblit-surface button:hover,.accessiblit-choice:hover { border-color:var(--ui-focus); box-shadow:inset 0 0 0 1px var(--ui-focus); }
 }
 @media (hover:hover) and (forced-colors:none) {
- .accessiblit-surface .accessiblit-reset:hover,.accessiblit-surface .accessiblit-step:not([aria-disabled=true]):hover { background:light-dark(#783611,#ffd3b4); color:var(--ui-accent-ink); }
+ .accessiblit-surface .accessiblit-reset:hover,.accessiblit-surface .accessiblit-step:not([aria-disabled=true]):hover { background:light-dark(#ffad63,#ffd3b4); color:var(--ui-accent-ink); }
 }
 .accessiblit-binary-feature { grid-column:auto; grid-template-columns:28px minmax(0,1fr); gap:6px 8px; grid-template-rows:auto 1fr auto; padding:12px; text-align:start; }
 .accessiblit-binary-feature .accessiblit-feature-icon { grid-column:1; grid-row:1; }
@@ -54,7 +54,7 @@ export const CARD_CSS = `
 .accessiblit-surface .accessiblit-binary-feature .accessiblit-toggle { position:relative; inline-size:48px; block-size:44px; padding:0; margin-inline:auto; display:flex; align-items:center; justify-content:center; border:0 solid var(--ui-border); background:transparent; color:var(--ui-ink); }
 .accessiblit-toggle::after { content:""; display:block; inline-size:40px; block-size:24px; border:1px solid var(--ui-border); border-radius:20px; background:var(--ui-quiet); }
 .accessiblit-toggle::before { content:""; position:absolute; inline-size:16px; block-size:16px; inset-inline-start:8px; border-radius:50%; background:var(--ui-ink); box-shadow:0 1px 3px #3520172b; }
-.accessiblit-toggle[aria-pressed=true]::after { background:var(--ui-accent); border-color:var(--ui-accent); }
+.accessiblit-toggle[aria-pressed=true]::after { background:var(--ui-accent); border-color:var(--ui-focus); }
 .accessiblit-toggle[aria-pressed=true]::before { inset-inline-start:24px; background:var(--ui-accent-ink); }
 @media(forced-colors:active) { .accessiblit-toggle[aria-pressed=true]::after { background:CanvasText; border-color:CanvasText; forced-color-adjust:none; } .accessiblit-toggle[aria-pressed=true]::before { background:Canvas; forced-color-adjust:none; } }
 

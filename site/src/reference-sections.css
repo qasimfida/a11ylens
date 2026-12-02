@@ -130,8 +130,8 @@
   font-size: 0.85rem;
 }
 .demo-band {
-  background: #a54816;
-  color: #fff;
+  background: var(--accent-fill);
+  color: var(--accent-ink);
   padding-block: 3rem;
 }
 .demo-band > .wrap {

@@ -4,16 +4,17 @@
     color-scheme: light;
     --background: #ffffff;
     --surface: #ffffff;
-    --soft: #f9efe6;
-    --cream: #fff7ef;
-    --aqua: #fbe8d9;
-    --hero-glow: #ffede0;
+    --soft: #fbecdb;
+    --cream: #fff5e9;
+    --aqua: #fae5d0;
+    --hero-glow: #ffead4;
     --ink: #352017;
     --muted: #684b3a;
-    --accent: #a54816;
-    --accent-ink: #ffffff;
-    --accent-hover: #783611;
-    --accent-hover-ink: #ffffff;
+    --accent: #783611;
+    --accent-fill: var(--brand-orange);
+    --accent-ink: #352017;
+    --accent-hover: #ffad63;
+    --accent-hover-ink: var(--accent-ink);
     --border: #95745f;
   }
 }

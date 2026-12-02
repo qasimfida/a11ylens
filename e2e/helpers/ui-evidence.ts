@@ -5,12 +5,23 @@ export async function uiEvidence(page: Page) {
   return page.locator('[data-accessiblit-host]').evaluate((host) => {
     const root = host.shadowRoot!;
     const panel = root.querySelector<HTMLElement>('[role=dialog]')!;
-    type Color = { r: number; g: number; b: number; a: number };
+    type Color = { r: number; g: number; b: number; a: number; p3?: boolean };
     function color(value: string): Color {
-      if (!value.startsWith('rgb'))
+      const p3Prefix = 'color(display-p3 ';
+      const p3 = value.startsWith(p3Prefix);
+      if (!p3 && !value.startsWith('rgb'))
         throw new Error(`Unexpected computed color: ${value}`);
-      const parts = value.match(/[\d.]+/g)!.map(Number);
-      return { r: parts[0]!, g: parts[1]!, b: parts[2]!, a: parts[3] ?? 1 };
+      const parts = (p3 ? value.slice(p3Prefix.length) : value)
+        .match(/[\d.]+/g)!
+        .map(Number);
+      const scale = p3 ? 255 : 1;
+      return {
+        r: parts[0]! * scale,
+        g: parts[1]! * scale,
+        b: parts[2]! * scale,
+        a: parts[3] ?? 1,
+        p3,
+      };
     }
     function background(element: Element): Color {
       for (
@@ -30,8 +41,12 @@ export async function uiEvidence(page: Page) {
           ? normalized / 12.92
           : ((normalized + 0.055) / 1.055) ** 2.4;
       });
-      return (
-        channels[0]! * 0.2126 + channels[1]! * 0.7152 + channels[2]! * 0.0722
+      const weights = value.p3
+        ? [0.228975, 0.691739, 0.079287]
+        : [0.2126, 0.7152, 0.0722];
+      return channels.reduce(
+        (sum, channel, i) => sum + channel * weights[i]!,
+        0,
       );
     }
     function contrast(a: Color, b: Color): number {

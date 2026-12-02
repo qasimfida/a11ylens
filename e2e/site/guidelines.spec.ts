@@ -1,5 +1,37 @@
 import { expect, test } from '@playwright/test';
 import { loadSite, siteMetrics } from './helpers';
+import { uiEvidence } from '../helpers/ui-evidence';
+
+test('renders the matching orange in sRGB and Display P3', async ({
+  page,
+  browserName,
+}) => {
+  test.skip(browserName !== 'chromium', 'Color gamut emulation uses CDP.');
+  const session = await page.context().newCDPSession(page);
+  await loadSite(page, '', 'light');
+  const action = page.getByRole('link', { name: 'Explore the live demo' });
+  const launcher = page.getByRole('button', {
+    name: 'Open accessibility options',
+  });
+  for (const [gamut, fill] of [
+    ['srgb', 'rgb(255, 127, 0)'],
+    ['p3', 'color(display-p3 0.937 0.5254 0.196)'],
+  ] as const) {
+    await session.send('Emulation.setEmulatedMedia', {
+      features: [{ name: 'color-gamut', value: gamut }],
+    });
+    await expect(action).toHaveCSS('background-color', fill);
+    await expect(launcher).toHaveCSS('background-color', fill);
+    await expect(action).toHaveCSS('color', 'rgb(53, 32, 23)');
+    expect(
+      (await siteMetrics(page)).minimumTextContrast,
+    ).toBeGreaterThanOrEqual(4.5);
+  }
+  await launcher.click();
+  expect(
+    Math.min(...(await uiEvidence(page)).text.map((entry) => entry.ratio)),
+  ).toBeGreaterThanOrEqual(4.5);
+});
 
 test('installation anchors leave heading clearance on a narrow screen', async ({
   page,
@@ -75,7 +107,7 @@ test('hosted demo stays light with the brand under a dark OS', async ({
   await loadSite(page, '', 'dark');
   await expect(page.locator('body')).toHaveCSS(
     'background-color',
-    'rgb(255, 247, 239)',
+    'rgb(255, 245, 233)',
   );
   await expect(page.locator('h1')).toHaveCSS('font-weight', '400');
   await page.keyboard.press('Alt+KeyA');
