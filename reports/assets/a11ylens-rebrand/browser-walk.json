@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "browser": "158.0.8127.18",
+  "driver": "Playwright-driven Chromium keyboard",
+  "sequence": [
+    "Alt+A opened popup",
+    "Tab reached Increase Font size; Enter changed value",
+    "Tab reached Reset all; Space reset preferences",
+    "Escape closed popup and restored launcher focus"
+  ],
+  "focusReturned": true,
+  "widgetFamily": "Manrope, Arial, sans-serif",
+  "typography": [
+    {
+      "text": "18 ways to make a page your own. Free, open source",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "400"
+    },
+    {
+      "text": "Home",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "750"
+    },
+    {
+      "text": "Toolkit",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Documentation",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "About",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Contact",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "FAQ",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Home",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "750"
+    },
+    {
+      "text": "Toolkit",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Documentation",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "About",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Contact",
+      "family": "Manrope, Arial, sans-serif",
+      "weight": "600"
+    }
+  ]
+}
