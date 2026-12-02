@@ -1,0 +1,23 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="144.00"
+  height="144.00"
+  viewBox="0 0 144.00 144.00"
+  role="img"
+  aria-label="a11ylens — Paytone One L monogram"
+>
+  <title>a11ylens — Paytone One L monogram</title>
+  <g
+    transform="translate(38.86046511627907 112.0) scale(0.11627906976744186 -0.11627906976744186)"
+  >
+    <path fill="#0047d8" d="M55 0V688H271V158H515L505 0Z" />
+  </g>
+  <path
+    d="M15,38V15H38 M106,15H129V38 M129,106V129H106 M38,129H15V106"
+    fill="none"
+    stroke="#0047d8"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

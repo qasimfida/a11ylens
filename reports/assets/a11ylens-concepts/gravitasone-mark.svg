@@ -1,0 +1,26 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="144.00"
+  height="144.00"
+  viewBox="0 0 144.00 144.00"
+  role="img"
+  aria-label="a11ylens — Gravitas One L monogram"
+>
+  <title>a11ylens — Gravitas One L monogram</title>
+  <g
+    transform="translate(26.727030625832228 109.7363515312916) scale(0.05326231691078562 -0.05326231691078562)"
+  >
+    <path
+      fill="#0047d8"
+      d="M99 79H274V1339H99V1417H1138V1339H964V79H1282L1533 534H1601V0H99Z"
+    />
+  </g>
+  <path
+    d="M15,38V15H38 M106,15H129V38 M129,106V129H106 M38,129H15V106"
+    fill="none"
+    stroke="#0047d8"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

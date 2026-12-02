@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Lobster Two",
+    "slug": "lobstertwo",
+    "file": "lobstertwo-LobsterTwo-Regular.ttf",
+    "source": "https://github.com/google/fonts/blob/main/ofl/lobstertwo/LobsterTwo-Regular.ttf",
+    "number": 1,
+    "width": 347.4509018036072,
+    "height": 144.0
+  },
+  {
+    "name": "Pacifico",
+    "slug": "pacifico",
+    "file": "pacifico-Pacifico-Regular.ttf",
+    "source": "https://github.com/google/fonts/blob/main/ofl/pacifico/Pacifico-Regular.ttf",
+    "number": 2,
+    "width": 279.9885304659498,
+    "height": 144.0
+  },
+  {
+    "name": "Gravitas One",
+    "slug": "gravitasone",
+    "file": "gravitasone-GravitasOne.ttf",
+    "source": "https://github.com/google/fonts/blob/main/ofl/gravitasone/GravitasOne.ttf",
+    "number": 3,
+    "width": 623.7122626988199,
+    "height": 144.0
+  },
+  {
+    "name": "Paytone One",
+    "slug": "paytoneone",
+    "file": "paytoneone-PaytoneOne-Regular.ttf",
+    "source": "https://github.com/google/fonts/blob/main/ofl/paytoneone/PaytoneOne-Regular.ttf",
+    "number": 4,
+    "width": 506.5104972375691,
+    "height": 144.0
+  },
+  {
+    "name": "Gruppo",
+    "slug": "gruppo",
+    "file": "gruppo-Gruppo-Regular.ttf",
+    "source": "https://github.com/google/fonts/blob/main/ofl/gruppo/Gruppo-Regular.ttf",
+    "number": 5,
+    "width": 517.9469613259669,
+    "height": 144.0
+  },
+  {
+    "name": "Rammetto One",
+    "slug": "rammettoone",
+    "file": "rammettoone-RammettoOne-Regular.ttf",
+    "source": "https://github.com/google/fonts/blob/main/ofl/rammettoone/RammettoOne-Regular.ttf",
+    "number": 6,
+    "width": 547.0382978723404,
+    "height": 144.0
+  },
+  {
+    "name": "Poiret One",
+    "slug": "poiretone",
+    "file": "poiretone-PoiretOne-Regular.ttf",
+    "source": "https://github.com/google/fonts/blob/main/ofl/poiretone/PoiretOne-Regular.ttf",
+    "number": 7,
+    "width": 373.1759747102213,
+    "height": 144.0
+  }
+]

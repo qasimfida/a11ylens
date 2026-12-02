@@ -1,0 +1,26 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="144.00"
+  height="144.00"
+  viewBox="0 0 144.00 144.00"
+  role="img"
+  aria-label="a11ylens — Gruppo L monogram"
+>
+  <title>a11ylens — Gruppo L monogram</title>
+  <g
+    transform="translate(25.141831238779176 112.0) scale(0.0718132854578097 -0.0718132854578097)"
+  >
+    <path
+      fill="#0047d8"
+      d="M201 0Q170 0 165.0 5.5Q160 11 160 37V1049Q160 1075 169.0 1094.5Q178 1114 207 1114Q231 1114 238.0 1093.5Q245 1073 245 1049V66H1104Q1124 66 1134.5 55.5Q1145 45 1145 33Q1145 20 1134.5 10.0Q1124 0 1104 0Z"
+    />
+  </g>
+  <path
+    d="M15,38V15H38 M106,15H129V38 M129,106V129H106 M38,129H15V106"
+    fill="none"
+    stroke="#0047d8"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,23 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="144.00"
+  height="144.00"
+  viewBox="0 0 144.00 144.00"
+  role="img"
+  aria-label="a11ylens — Poiret One L monogram"
+>
+  <title>a11ylens — Poiret One L monogram</title>
+  <g
+    transform="translate(49.44 112.0) scale(0.10666666666666667 -0.10666666666666667)"
+  >
+    <path fill="#0047d8" d="M79 750H112V29H344V0H79Z" />
+  </g>
+  <path
+    d="M15,38V15H38 M106,15H129V38 M129,106V129H106 M38,129H15V106"
+    fill="none"
+    stroke="#0047d8"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

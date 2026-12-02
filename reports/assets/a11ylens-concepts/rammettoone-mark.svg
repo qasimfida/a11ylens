@@ -1,0 +1,23 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="144.00"
+  height="144.00"
+  viewBox="0 0 144.00 144.00"
+  role="img"
+  aria-label="a11ylens — Rammetto One L monogram"
+>
+  <title>a11ylens — Rammetto One L monogram</title>
+  <g
+    transform="translate(36.809016906700066 112.0) scale(0.050093926111458985 -0.050093926111458985)"
+  >
+    <path fill="#0047d8" d="M123 1597H745V481H1282V0H123Z" />
+  </g>
+  <path
+    d="M15,38V15H38 M106,15H129V38 M129,106V129H106 M38,129H15V106"
+    fill="none"
+    stroke="#0047d8"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
