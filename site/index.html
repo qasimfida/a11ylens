@@ -174,7 +174,11 @@
                   src="/images/editorial-demo.webp"
                   width="1120"
                   height="747"
-                  fetchpriority="high"
+                  srcset="
+                    /images/editorial-demo-768.webp  768w,
+                    /images/editorial-demo.webp     1120w
+                  "
+                  sizes="(max-width: 48rem) 60vw, 320px"
                   alt=""
                 />
               </div>
