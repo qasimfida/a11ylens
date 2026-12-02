@@ -157,10 +157,10 @@ copies or mock panel illustrations that drift from the working widget.
 
 ## Public name and integration marks
 
-The visible product name is **Accessibility**. Keep `Accessiblit`, package paths,
+The visible product name is **a11ylens**. Keep `Accessiblit`, package paths,
 TypeScript symbols and the storage key stable for existing integrations. Use the
-original editable layered mark in all site headers/footers, the popup, launcher,
-favicon and social artwork. Integration marks are locally authored inline SVGs;
+Paytone One outline wordmark and lens-framed lowercase l monogram in site
+headers/footers, the popup, launcher, favicon and social artwork. Integration marks are locally authored inline SVGs;
 retain readable platform names and hide decorative paths from assistive technology.
 
 The home support section offers a static Donate button with “Donations coming soon”
@@ -182,8 +182,8 @@ behind JavaScript. FAQ and home share the same native disclosure component,
 chevron, separator and answer spacing.
 
 Use original outlined platform symbols in integration tiles, with visible names.
-The brand mark is a compact layered stack with an open centre: three offset
-planes express adaptable reading, colour and navigation choices. Its editable
+The brand uses Paytone One outlines: the complete lowercase a11ylens wordmark
+frames its l with lens corners; the monogram reuses that lowercase l. The editable
 source remains `src/ui/brand.ts`. Keep it distinct from platform trademarks.
 
 Popup cards use compact 16 px surfaces, clear labels and descriptions, and an
@@ -245,3 +245,23 @@ At very narrow widths use one column rather than shrink the 44 px stepper target
 or clip translated text. System dark/forced colours and text-spacing reflow take
 priority over the light reference. This section supersedes the earlier compact
 body alignment rules only; it does not change the header or the public API.
+
+## a11ylens identity and type pairing
+
+Paytone One is reserved for the outlined wordmark and its matching lowercase l
+monogram. Use original lens corners, the current orange/cocoa palette and optical
+spacing suitable for small controls. Brand assets use currentColor and respect
+forced colours. Do not load a Paytone font at runtime.
+
+Pair the logo with locally hosted Manrope for website headlines, reading text,
+navigation and controls. Use weight 500 for large headlines, 600 for section
+headings/labels and 400 for reading text, with familiar system monospace for code.
+The hosted widget may use that already-loaded Manrope through a CSS font-family
+hook; standalone embeds retain a system fallback and never fetch fonts.
+
+Update visible product names, metadata, logo assets, favicon, social artwork and
+current user documentation. Preserve Accessiblit globals/types, React helper
+exports, package paths, URLs, selectors and the storage key for compatibility.
+Generic accessibility terminology and historical reports are not product names.
+This rebrand supersedes prior instructions to retain the old header branding;
+its structure, controls, semantics and accessible focus behaviour remain intact.
