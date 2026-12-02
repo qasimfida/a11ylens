@@ -21,7 +21,7 @@
   white-space: nowrap;
 }
 .marketing-footer .brand {
-  color: #fff6ee;
+  color: inherit;
   --a11ylens-accent: #ffb274;
 }
 @media (forced-colors: active) {
@@ -29,5 +29,17 @@
   .marketing-footer .brand {
     color: LinkText;
     --a11ylens-accent: LinkText;
+  }
+}
+
+/* Page palettes own link colours; the l must follow their stronger contrast. */
+.accessiblit-dark-mode .brand,
+.accessiblit-high-contrast .brand {
+  --a11ylens-accent: currentColor;
+}
+@media print {
+  .brand,
+  .marketing-footer .brand {
+    --a11ylens-accent: currentColor;
   }
 }

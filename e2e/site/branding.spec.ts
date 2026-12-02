@@ -58,3 +58,52 @@ test('reading text and the hosted widget share the local Manrope pairing', async
     page.getByRole('dialog').locator('.accessiblit-brand'),
   ).toHaveText('a11ylens');
 });
+
+test('wordmark contrast follows page colour features', async ({ page }) => {
+  await page.goto('./');
+  for (const id of ['darkMode', 'highContrast'] as const) {
+    await page.evaluate(
+      (id) =>
+        Reflect.get(window, 'Accessiblit')
+          .init({ persist: false })
+          .setFeature(id, true),
+      id,
+    );
+    for (const region of ['header', 'footer']) {
+      const colours = await page
+        .locator(`${region} .a11ylens-wordmark`)
+        .evaluate((svg) => {
+          const rgb = (value: string) =>
+            value
+              .match(/[\d.]+/g)!
+              .slice(0, 3)
+              .map(Number);
+          const light = (values: number[]) =>
+            values
+              .map((v) => v / 255)
+              .map((v) =>
+                v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4,
+              )
+              .reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i]!, 0);
+          const foreground = light(
+            rgb(getComputedStyle(svg.querySelectorAll('path')[4]!).fill),
+          );
+          const background = light(
+            rgb(getComputedStyle(svg.closest('a')!).backgroundColor),
+          );
+          return (
+            (Math.max(foreground, background) + 0.05) /
+            (Math.min(foreground, background) + 0.05)
+          );
+        });
+      expect(colours).toBeGreaterThanOrEqual(4.5);
+    }
+  }
+  await page.evaluate(() => Reflect.get(window, 'Accessiblit').destroy());
+  await page.emulateMedia({ media: 'print' });
+  const logo = page.locator('footer .a11ylens-wordmark');
+  await expect(logo.locator('path').nth(4)).toHaveCSS(
+    'fill',
+    await logo.evaluate((e) => getComputedStyle(e).color),
+  );
+});
