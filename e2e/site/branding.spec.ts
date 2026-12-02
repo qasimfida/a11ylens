@@ -33,3 +33,28 @@ test('all routes use the chosen outline wordmark and matching favicon', async ({
   expect(icon).toContain(BRAND_PATH_DATA.split('|')[0]);
   expect(icon).toContain('<title>a11ylens</title>');
 });
+
+test('reading text and the hosted widget share the local Manrope pairing', async ({
+  page,
+}) => {
+  await page.goto('./');
+  await page.evaluate(() => document.fonts.ready);
+  await expect(page.locator('h1')).toHaveCSS('font-weight', '500');
+  expect(
+    await page.locator('h1').evaluate((e) => getComputedStyle(e).fontFamily),
+  ).toContain('Manrope');
+  expect(
+    await page.evaluate(() => document.fonts.check('600 32px Manrope')),
+  ).toBe(true);
+  await page
+    .getByRole('button', { name: 'Open accessibility options', exact: true })
+    .click();
+  expect(
+    await page
+      .getByRole('dialog')
+      .evaluate((e) => getComputedStyle(e).fontFamily),
+  ).toContain('Manrope');
+  await expect(
+    page.getByRole('dialog').locator('.accessiblit-brand'),
+  ).toHaveText('a11ylens');
+});

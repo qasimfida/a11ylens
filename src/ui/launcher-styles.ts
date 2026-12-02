@@ -4,7 +4,7 @@ export const LAUNCHER_CSS = `
   all:initial; --ui-bg:light-dark(#ffffff,#332118); --ui-ink:light-dark(#352017,#fff6ee); --ui-muted:light-dark(#684b3a,#e4cdbc); --ui-border:light-dark(#95745f,#ba9b85);
   --ui-quiet:light-dark(#fbecdb,#473126); --ui-body:light-dark(#fff5e9,#2a1a12); --ui-accent:light-dark(#ff7f00,#ffb274); --ui-accent-ink:#352017; --ui-focus:light-dark(#783611,#ffb274);
   position:fixed; display:block; box-sizing:border-box; margin:0; padding:0;
-  color:var(--ui-ink); background:var(--ui-bg); font:16px/1.5 "Avenir Next",Arial,system-ui,sans-serif;
+  color:var(--ui-ink); background:var(--ui-bg); font:16px/1.5 var(--accessiblit-font-family,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);
   color-scheme:var(--accessiblit-color-scheme,light dark); text-align:start; letter-spacing:normal; word-spacing:normal; text-transform:none; text-indent:0;
   pointer-events:auto; overflow-wrap:anywhere; animation:none; transition:none; scroll-behavior:auto;
 }

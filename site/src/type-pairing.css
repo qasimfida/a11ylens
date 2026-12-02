@@ -1,0 +1,35 @@
+/* One existing local text font complements the outlined Paytone One identity. */
+:root {
+  --font-reading: Manrope, Arial, sans-serif;
+  --font-code: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  font-family: var(--font-reading);
+}
+body :is(.marketing-main, .inner-main) h1 {
+  font-family: var(--font-reading);
+  font-weight: 500;
+}
+body :is(.marketing-main, .inner-main) :is(h2, h3, h4) {
+  font-family: var(--font-reading);
+  font-weight: 600;
+}
+nav,
+button,
+input,
+select,
+textarea,
+summary {
+  font-family: var(--font-reading);
+}
+main code,
+main pre {
+  font-family: var(--font-code);
+}
+[data-accessiblit-host] {
+  --accessiblit-font-family: Manrope, Arial, sans-serif;
+}
+
+nav a,
+button,
+summary {
+  font-weight: 600;
+}
