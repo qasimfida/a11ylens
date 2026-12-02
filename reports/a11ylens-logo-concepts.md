@@ -2,7 +2,7 @@
 
 Status: PASS (concept exploration; production branding unchanged)
 Date: 2026-12-02
-Base: `0890e89`
+Base: `9666d76`
 
 ## Summary
 
