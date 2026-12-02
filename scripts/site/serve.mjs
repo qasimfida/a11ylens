@@ -3,6 +3,8 @@ import { createReadStream } from 'node:fs';
 import { realpath, stat } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createGzip } from 'node:zlib';
+import { pipeline } from 'node:stream';
 
 const root = resolve(
   fileURLToPath(new URL('../../site/dist/', import.meta.url)),
@@ -71,12 +73,24 @@ export function createSiteServer() {
       file = resolve(root, '404.html');
       code = 404;
     }
+    const extension = extname(file);
+    const compressible = ['.html', '.css', '.js', '.svg', '.xml'].includes(
+      extension,
+    );
+    const gzip =
+      compressible &&
+      request.headers['accept-encoding']?.split(',').some((coding) => {
+        const [name, weight = 'q=1'] = coding.trim().toLowerCase().split(';');
+        return name.trim() === 'gzip' && Number(weight.trim().slice(2)) > 0;
+      });
+    // Match the compression Pages applies to text assets during cold loads.
+    if (compressible) response.setHeader('Vary', 'Accept-Encoding');
+    if (gzip) response.setHeader('Content-Encoding', 'gzip');
     response.writeHead(code, {
-      'Content-Type': `${types[extname(file)]}; charset=utf-8`,
+      'Content-Type': `${types[extension]}; charset=utf-8`,
     });
     if (request.method === 'HEAD') return response.end();
     const stream = createReadStream(file);
-    stream.on('error', () => response.destroy());
-    stream.pipe(response);
+    pipeline(stream, ...(gzip ? [createGzip()] : []), response, () => {});
   });
 }
