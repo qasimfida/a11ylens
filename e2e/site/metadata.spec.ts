@@ -85,4 +85,13 @@ test('catalogue, public options and search metadata describe the actual build', 
   expect((await request.get('og.png')).headers()['content-type']).toContain(
     'image/png',
   );
+  await loadSite(page, 'faq/');
+  for (const name of [
+    'AccessiblitWidget',
+    'useAccessiblit',
+    'AccessiblitDyslexia',
+  ])
+    await expect(page.getByRole('main')).toContainText(name);
+  await loadSite(page, 'options/');
+  await expect(page.getByRole('main')).toContainText('AccessiblitDyslexia');
 });
