@@ -8,7 +8,7 @@
   letter-spacing: 0;
 }
 .marketing-footer :focus-visible {
-  outline-color: #a4d4ff;
+  outline-color: #ffc99f;
 }
 .marketing-footer > nav {
   margin-block-start: 1.5rem;

@@ -174,8 +174,8 @@
   margin-block-end: 1.5rem;
 }
 .choice-art {
-  background: #0755e8;
-  background-image: linear-gradient(140deg, #4299f4, #0755e8);
+  background: #ad4200;
+  background-image: linear-gradient(140deg, #bf5815, #ad4200);
   color: #fff;
 }
 .sample-aa {
@@ -206,7 +206,7 @@
 }
 .blue-band {
   padding-block: 4rem;
-  background: #004cde;
+  background: #a63e00;
   color: #fff;
 }
 .band-layout {

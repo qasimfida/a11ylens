@@ -9,8 +9,8 @@ copy, assets, certifications or compliance claims.
 
 Inspect https://accessibe.com/accesswidget in a browser at 1440 × 1000 before
 making visual changes. The 2026-11-21 inspection found a 50 px / 60 px regular
-hero heading, 36 px section headings, 12 px action corners, navy #0a2540, blue
-#0047d8 and warm-white hero surfaces. Use our local Manrope as an original
+hero heading, 36 px section headings, 12 px action corners, navy #0a2540, burnt orange
+#a63e00 and warm-white hero surfaces. Use our local Manrope as an original
 geometric alternative; do not download or copy proprietary font files or assets.
 
 The marketing site intentionally keeps this light brand presentation even when
@@ -22,7 +22,7 @@ page backgrounds in both OS appearances.
 
 ## Art direction
 
-Use warm paper, deep ink and a deliberate electric-blue accent. Pair spacious,
+Use warm paper, deep ink and a deliberate burnt-orange accent. Pair spacious,
 balanced headlines with small editorial labels and generous reading measures.
 Prefer asymmetric product compositions, fine rules and soft, tactile surfaces to
 repeated generic cards. Use the existing locally hosted Manrope on the website;
@@ -30,7 +30,7 @@ the drop-in toolkit keeps its system font and makes no network requests.
 
 - Light surfaces: paper #faf8f5, white, pale blue #e9f0fa.
 - Text: existing ink/muted tokens; maintain measured AA contrast.
-- Primary action: existing accessible blue; one dominant action per section.
+- Primary action: burnt orange; one dominant action per section.
 - Shapes: framed browser surfaces and restrained outlined orbits. Use static, low-opacity dot textures and outlined abstract orbits at hero edges,
   keeping the reading area quiet and text on a measured opaque surface. Decorative layers
   are non-interactive and never the source of meaning.
@@ -79,7 +79,7 @@ Keep existing published-package availability warnings accurate.
 
 ## Toolkit
 
-Use the home page's #0a2540 ink, #0047d8 blue, #faf8f5 paper and white cards.
+Use the home page's #0a2540 ink, #a63e00 burnt orange, #faf8f5 paper and white cards.
 Use 12 px action corners, 20 px cards, a 24 px panel frame and regular-weight
 heading typography. Keep the header flat rather than using a decorative gradient. Group labels,
 visible descriptions and native controls remain central. Express selection with
@@ -101,7 +101,7 @@ results and remaining human screen-reader checks. Keep the core API unchanged.
 The About reference (https://accessibe.com/about, inspected 21 November 2026)
 provides composition cues, not reusable content or assets: centred 50/60 px
 regular-weight desktop heroes, generous white space, a staggered mosaic,
-broad blue story sections and a structured navy footer. Use original product
+broad orange story sections and a structured navy footer. Use original product
 facts and locally owned toolkit images. Never invent customers, awards or team
 photographs. Keep the existing home composition intact.
 
@@ -137,7 +137,7 @@ through registry metadata: Dark mode, High contrast, Reading guide, Reading mask
 highlight. These are shortcuts to the same store, respect feature exclusions and
 are prepared on first open. Names distinguish shortcuts from the full controls.
 
-Close has no outline, border or hover frame. Its solid 3 px icon becomes blue on
+Close has no outline, border or hover frame. Its solid 3 px icon becomes orange on
 hover/focus; contrast is measured for the painted icon rather than an absent ring.
 Keep its 44 px hit area and preserve Escape focus return. Forced colours always
 use the operating system palette.
@@ -173,7 +173,7 @@ Angular and Vue. No runtime request is needed to render shared content.
 
 Toolkit, Documentation, Contact and FAQ heroes use the homepage's warm paper,
 centred eyebrow, balanced regular-weight headline, generous reading measure and
-blue action treatment. Documentation uses a clearly grouped contents rail,
+orange action treatment. Documentation uses a clearly grouped contents rail,
 numbered integration steps and distinct code surfaces without hiding content
 behind JavaScript. FAQ and home share the same native disclosure component,
 chevron, separator and answer spacing.
@@ -221,7 +221,7 @@ content. Use the same warm paper, dot texture and orbital placement across
 routes, including About, Options and the error page. Never use viewport-width
 breakout tricks that introduce horizontal scrolling.
 
-Original CSS sculptures express depth through three translucent blue planes and
+Original CSS sculptures express depth through three translucent orange planes and
 fine elliptical orbits at the hero edge. On entry their layers assemble once,
 with staggered perspective transforms, then settle. Scrolling may gently rotate
 the decorative sculpture; it never moves text, steals scroll, hides content or
@@ -234,7 +234,7 @@ composition remains the complete fallback.
 
 Keep the existing popup header, branding, close action and shortcut row unchanged.
 The body uses a pale neutral canvas, two columns of centred white cards, circular
-icon wells, round blue stepper buttons and clear group headings. Descriptions
+icon wells, round orange stepper buttons and clear group headings. Descriptions
 remain visible and native labels, button names and radio semantics remain intact.
 Range and ordinal-stepper features occupy one tile; option groups span both
 columns. Binary tiles retain inset switches and never repaint the complete card.

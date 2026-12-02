@@ -25,7 +25,7 @@ export const CARD_CSS = `
  .accessiblit-surface button:hover,.accessiblit-choice:hover { border-color:var(--ui-focus); box-shadow:inset 0 0 0 1px var(--ui-focus); }
 }
 @media (hover:hover) and (forced-colors:none) {
- .accessiblit-surface .accessiblit-reset:hover,.accessiblit-surface .accessiblit-step:not([aria-disabled=true]):hover { background:light-dark(#0038ac,#b8dcff); color:var(--ui-accent-ink); }
+ .accessiblit-surface .accessiblit-reset:hover,.accessiblit-surface .accessiblit-step:not([aria-disabled=true]):hover { background:light-dark(#7d2e00,#ffd2ad); color:var(--ui-accent-ink); }
 }
 .accessiblit-binary-feature { grid-column:auto; grid-template-columns:28px minmax(0,1fr); gap:6px 8px; grid-template-rows:auto 1fr auto; padding:12px; text-align:start; }
 .accessiblit-binary-feature .accessiblit-feature-icon { grid-column:1; grid-row:1; }

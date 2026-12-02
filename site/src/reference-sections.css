@@ -130,7 +130,7 @@
   font-size: 0.85rem;
 }
 .demo-band {
-  background: #004cde;
+  background: #a63e00;
   color: #fff;
   padding-block: 3rem;
 }
@@ -160,7 +160,7 @@
   inline-size: 10rem;
   block-size: auto;
   border-radius: 0.5rem;
-  box-shadow: 0 12px 25px #002a8a40;
+  box-shadow: 0 12px 25px #6b240040;
 }
 .free-plan {
   max-inline-size: 62rem;

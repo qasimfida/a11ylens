@@ -148,7 +148,7 @@
   box-shadow: 0 10px 30px #123f7133;
 }
 .floating-setting > span {
-  color: #004cde;
+  color: #a63e00;
   font-size: 1.25rem;
 }
 .product-stage .hero-caption {
@@ -214,7 +214,7 @@
   inset-inline-end: 1rem;
   padding: 0.4rem 0.75rem;
   outline: 2px solid #fff;
-  border: 2px solid #0755e8;
+  border: 2px solid #ad4200;
   background: #fff;
   color: #153450;
   font-size: 0.8rem;
@@ -225,10 +225,10 @@
   position: absolute;
   border: 1px solid #bfd6ff;
   border-radius: 1rem;
-  background: #0755e8;
+  background: #ad4200;
   color: #fff;
   padding: 1rem 1.5rem;
-  box-shadow: 0 12px 25px #002a8a40;
+  box-shadow: 0 12px 25px #6b240040;
   font-size: 2.25rem;
   line-height: 1.1;
 }

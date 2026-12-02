@@ -15,21 +15,21 @@
 .sculpture-plane {
   position: absolute;
   inset: 80px 70px;
-  border: 1px solid #76a5e8;
+  border: 1px solid #d38b57;
   border-radius: 48px;
-  background: linear-gradient(135deg, #eaf5ff 4%, #9fc7ff 50%, #3675db 100%);
+  background: linear-gradient(135deg, #fff3e9 4%, #f7b582 50%, #bd5517 100%);
   box-shadow:
     inset 0 2px 2px #fff,
-    inset 0 -6px 2px #2356a969,
-    0 22px 36px #0047d81c;
+    inset 0 -6px 2px #8b350869,
+    0 22px 36px #a63e001c;
   transform: rotateX(54deg) rotateZ(-32deg) translateZ(-70px);
 }
 .sculpture-plane:nth-child(2) {
-  background: linear-gradient(135deg, #fff, #cde2fb 42%, #78a7ed);
+  background: linear-gradient(135deg, #fff, #ffddc1 42%, #e59a62);
   transform: rotateX(54deg) rotateZ(-32deg);
 }
 .sculpture-plane:nth-child(3) {
-  background: linear-gradient(135deg, #f8fcff, #a6c7ff 55%, #0047d8);
+  background: linear-gradient(135deg, #fffaf5, #f8ba89 55%, #a63e00);
   transform: rotateX(54deg) rotateZ(-32deg) translateZ(70px);
 }
 .sculpture-plane::after {
@@ -43,7 +43,7 @@
   content: '';
   position: absolute;
   inset: 20px;
-  border: 1px solid #3273d754;
+  border: 1px solid #b4501454;
   border-radius: 50%;
   transform: rotateX(60deg) rotateZ(-25deg);
 }

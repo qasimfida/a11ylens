@@ -2,7 +2,7 @@
 export const LAUNCHER_CSS = `
 .accessiblit-surface {
   all:initial; --ui-bg:light-dark(#ffffff,#142331); --ui-ink:light-dark(#0a2540,#f5f8fc); --ui-muted:light-dark(#3c526b,#c4d2e1); --ui-border:light-dark(#698197,#91a8bc);
-  --ui-quiet:light-dark(#f6f8fb,#22384b); --ui-body:light-dark(#faf8f5,#101c28); --ui-accent:light-dark(#0047d8,#a5d0ff); --ui-accent-ink:light-dark(#ffffff,#142331); --ui-focus:light-dark(#0047d8,#a5d0ff);
+  --ui-quiet:light-dark(#f6f8fb,#22384b); --ui-body:light-dark(#faf8f5,#101c28); --ui-accent:light-dark(#a63e00,#ffbc86); --ui-accent-ink:light-dark(#ffffff,#142331); --ui-focus:light-dark(#a63e00,#ffbc86);
   position:fixed; display:block; box-sizing:border-box; margin:0; padding:0;
   color:var(--ui-ink); background:var(--ui-bg); font:16px/1.5 "Avenir Next",Arial,system-ui,sans-serif;
   color-scheme:var(--accessiblit-color-scheme,light dark); text-align:start; letter-spacing:normal; word-spacing:normal; text-transform:none; text-indent:0;

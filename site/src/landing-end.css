@@ -91,7 +91,7 @@
 }
 :root {
   --cream: #faf8f5;
-  --hero-glow: #eaf2ff;
+  --hero-glow: #fff0e3;
   --aqua: #e0f0f1;
 }
 @media (prefers-color-scheme: dark) {

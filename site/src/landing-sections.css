@@ -105,7 +105,7 @@ summary:hover {
   display: inline-block;
   padding: 0.5rem 0.8rem;
   margin-block-start: 1.5rem;
-  border: 3px solid #0755e8;
+  border: 3px solid #ad4200;
   outline: 3px solid #fff;
   outline-offset: 2px;
   border-radius: 0.5rem;
@@ -118,7 +118,7 @@ summary:hover {
   inline-size: fit-content;
   margin-block-start: 1.5rem;
   margin-inline-start: auto;
-  background: #0755e8;
+  background: #ad4200;
   color: #fff;
   border-radius: 0.5rem;
   padding: 0.4rem 1.25rem;
@@ -157,7 +157,7 @@ summary:hover {
   margin-inline-start: 0.75rem;
 }
 .feature-accordions details[open]:not(.full-catalogue) {
-  background: #004cde;
+  background: #a63e00;
   color: #fff;
 }
 .feature-detail {
