@@ -1,5 +1,5 @@
 import { createQuickActions } from './quick-actions';
-import { createBrand } from './brand';
+import { BRAND_NAME, createBrand, createWordmark } from './brand';
 import { createOptionStepper } from './option-stepper';
 import { createIcon } from './icon';
 import { createReporter } from '../core/diagnostics';
@@ -75,7 +75,10 @@ export function createPanel(
   emblem.setAttribute('aria-hidden', 'true');
   const brand = doc.createElement('span');
   brand.className = 'accessiblit-brand';
-  brand.textContent = 'Accessibility';
+  const brandName = doc.createElement('span');
+  brandName.className = 'accessiblit-step-text';
+  brandName.textContent = BRAND_NAME;
+  brand.append(brandName);
   brand.setAttribute('translate', 'no');
   header.append(emblem, closeButton, title, brand);
   const intro = doc.createElement('p');
@@ -99,6 +102,7 @@ export function createPanel(
     if (prepared || !scope.active) return;
     prepared = true;
     emblem.append(createBrand(doc));
+    brand.append(createWordmark(doc));
     quick = createQuickActions(doc, features, messages, actions);
     scope.add(quick.destroy);
     header.append(quick.element);

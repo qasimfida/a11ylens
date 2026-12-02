@@ -11,9 +11,7 @@ for (const width of [320, 440])
       .getByRole('button', { name: 'Open accessibility options', exact: true })
       .click();
     const panel = page.getByRole('dialog');
-    await expect(panel.locator('.accessiblit-brand')).toHaveText(
-      'Accessibility',
-    );
+    await expect(panel.locator('.accessiblit-brand')).toHaveText('a11ylens');
     const shortcuts = panel.getByRole('group', {
       name: 'Quick controls',
       exact: true,
