@@ -1,6 +1,6 @@
-# Accessibility
+# a11ylens
 
-Accessibility is a dependency-free accessibility personalisation widget with eighteen controls for text, colour and navigation. The prepared package name is **`@widgets/accessibility`** (not yet published; npm organization access is pending); the browser global remains `Accessiblit`. Personalisation does not make a website WCAG compliant. See the [accessibility report](https://github.com/qasimfida/accessibility/blob/main/docs/ACCESSIBILITY.md) for tested scope and remaining manual checks.
+a11ylens is a dependency-free accessibility personalisation widget with eighteen controls for text, colour and navigation. The prepared package name is **`@widgets/accessibility`** (not yet published; npm organization access is pending); the browser global remains `Accessiblit`. Personalisation does not make a website WCAG compliant. See the [accessibility report](https://github.com/qasimfida/accessibility/blob/main/docs/ACCESSIBILITY.md) for tested scope and remaining manual checks.
 
 ## CDN
 
@@ -46,7 +46,7 @@ Version 0.1.1 corrects the React helper’s package imports and declarations. Th
 import { useEffect } from 'react';
 import { init } from '@widgets/accessibility';
 
-export default function Accessibility() {
+export default function A11yLensDemo() {
   useEffect(() => {
     const widget = init({ position: 'bottom-right' });
     return () => widget.destroy();

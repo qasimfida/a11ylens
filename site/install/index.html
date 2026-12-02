@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>Install Accessibility — script, npm, React and Next.js</title>
+    <title>Install a11ylens — script, npm, React and Next.js</title>
     <meta
       name="description"
       content="Install the accessibility personalisation widget with a script tag, npm, React, Next.js, self-hosted assets or a private package."
@@ -16,10 +16,10 @@
       href="https://qasimfida.github.io/accessibility/install/"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Accessibility" />
+    <meta property="og:site_name" content="a11ylens" />
     <meta
       property="og:title"
-      content="Install Accessibility — script, npm, React and Next.js"
+      content="Install a11ylens — script, npm, React and Next.js"
     />
     <meta
       property="og:description"
@@ -37,7 +37,7 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Accessibility: text, colour and navigation controls"
+      content="a11ylens: text, colour and navigation controls"
     />
 
     <meta name="color-scheme" content="light" />
@@ -277,7 +277,7 @@ const widget = init({ position: &#x27;bottom-left&#x27; });
                 <pre><code data-snippet="react" data-language="tsx">import { useEffect } from &#x27;react&#x27;;
 import { init } from &#x27;@widgets/accessibility&#x27;;
 
-export default function Accessibility() {
+export default function A11yLensDemo() {
   useEffect(() =&gt; {
     const widget = init({ position: &#x27;bottom-right&#x27; });
     return () =&gt; widget.destroy();
@@ -302,7 +302,7 @@ export default function Accessibility() {
 import { useEffect } from &#x27;react&#x27;;
 import { init } from &#x27;@widgets/accessibility&#x27;;
 
-export default function Accessibility() {
+export default function A11yLensDemo() {
   useEffect(() =&gt; {
     const widget = init({ position: &#x27;bottom-right&#x27; });
     return () =&gt; widget.destroy();
@@ -371,7 +371,7 @@ onBeforeUnmount(() =&gt; { widget?.destroy(); });
 import { init } from &#x27;@widgets/accessibility&#x27;;
 
 @Component({ selector: &#x27;app-accessibility&#x27;, standalone: true, template: &#x27;&#x27; })
-export class AccessibilityComponent {
+export class A11yLensComponent {
   private readonly destroyRef = inject(DestroyRef);
   constructor() {
     afterNextRender(() =&gt; {
