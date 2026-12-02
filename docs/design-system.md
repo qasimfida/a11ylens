@@ -1,6 +1,6 @@
 # Design system — Reference-aligned product presentation
 
-This is the visual and interaction contract for the Accessibility website and
+This is the visual and interaction contract for the a11ylens website and
 shadow-root toolkit. Product truth and AGENTS.md accessibility/privacy gates take
 precedence. The supplied reference informs space, rhythm and composition, never
 copy, assets, certifications or compliance claims.
