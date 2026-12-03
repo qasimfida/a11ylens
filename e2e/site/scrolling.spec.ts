@@ -26,9 +26,7 @@ test('fragment scrolling is smooth, while motion preferences retain priority', a
   await expect(page.locator('html')).toHaveCSS('scroll-behavior', 'auto');
   await page.emulateMedia({ forcedColors: 'none' });
   await page.evaluate(() =>
-    Reflect.get(window, 'Accessiblit')
-      .init()
-      .setFeature('stopAnimations', true),
+    Reflect.get(window, 'A11yLens').init().setFeature('stopAnimations', true),
   );
   await expect(page.locator('html')).toHaveCSS('scroll-behavior', 'auto');
 });

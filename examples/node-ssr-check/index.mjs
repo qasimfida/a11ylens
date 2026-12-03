@@ -8,8 +8,8 @@ Object.defineProperty(globalThis, 'window', {
     throw new Error('Import touched window');
   },
 });
-const esm = await import('@widgets/accessibility');
-const cjs = createRequire(import.meta.url)('@widgets/accessibility');
+const esm = await import('@widgets/a11ylens');
+const cjs = createRequire(import.meta.url)('@widgets/a11ylens');
 delete globalThis.window;
 assert.equal(typeof document, 'undefined');
 for (const api of [esm, cjs]) {

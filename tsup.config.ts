@@ -18,19 +18,19 @@ export default defineConfig([
     ...shared,
     entry: { react: 'src/react/index.ts' },
     format: ['esm', 'cjs'],
-    external: ['react', '@widgets/accessibility'],
+    external: ['react', '@widgets/a11ylens'],
     banner: { js: '"use client";' },
     dts: true,
     outExtension: ({ format }) => ({ js: format === 'cjs' ? '.cjs' : '.mjs' }),
   },
   {
     ...shared,
-    entry: { accessiblit: 'src/index.ts' },
+    entry: { a11ylens: 'src/index.ts' },
     format: ['iife'],
-    globalName: 'Accessiblit',
+    globalName: 'A11yLens',
     // A repeated classic script must release its earlier private module graph.
     banner: {
-      js: 'try{if(typeof Accessiblit!=="undefined"&&typeof Accessiblit.destroy==="function")Accessiblit.destroy()}catch{}',
+      js: 'try{if(typeof A11yLens!=="undefined"&&typeof A11yLens.destroy==="function")A11yLens.destroy()}catch{}',
     },
     outExtension: () => ({ js: '.min.js' }),
   },

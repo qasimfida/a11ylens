@@ -1,2 +1,2 @@
-import { init } from '@widgets/accessibility';
+import { init } from '@widgets/a11ylens';
 init({ position: 'bottom-left' });

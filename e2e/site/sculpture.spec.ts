@@ -69,9 +69,7 @@ test('Stop animations removes active sculpture transforms', async ({
 }) => {
   await page.goto('toolkit/');
   await page.evaluate(() =>
-    Reflect.get(window, 'Accessiblit')
-      .init()
-      .setFeature('stopAnimations', true),
+    Reflect.get(window, 'A11yLens').init().setFeature('stopAnimations', true),
   );
   await expect
     .poll(() =>

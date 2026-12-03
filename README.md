@@ -1,6 +1,6 @@
 # a11ylens
 
-a11ylens is a dependency-free accessibility personalisation widget with eighteen controls for text, colour and navigation. The prepared package name is **`@widgets/accessibility`** (not yet published; npm organization access is pending); the browser global remains `Accessiblit`. Personalisation does not make a website WCAG compliant. See the [accessibility report](https://github.com/qasimfida/accessibility/blob/main/docs/ACCESSIBILITY.md) for tested scope and remaining manual checks.
+a11ylens is a dependency-free accessibility personalisation widget with eighteen controls for text, colour and navigation. The prepared package name is **`@widgets/a11ylens`** (not yet published; npm organization access is pending); the browser global remains `A11yLens`. Personalisation does not make a website WCAG compliant. See the [accessibility report](https://github.com/qasimfida/accessibility/blob/main/docs/ACCESSIBILITY.md) for tested scope and remaining manual checks.
 
 ## CDN
 
@@ -17,17 +17,17 @@ The CDN snippet below remains the last published release, `@qasimfida/accessibil
 </script>
 ```
 
-The hash is for the exact published IIFE, not a future build. `node scripts/sri.mjs` prints the hash of your local build; compare bytes before substituting a different version. For strict CSP, authorize the script source and your init script, and pass your nonce with `Accessiblit.init({ nonce })` for fallback style elements.
+The hash is for the exact published IIFE, not a future build. `node scripts/sri.mjs` prints the hash of your local build; compare bytes before substituting a different version. For strict CSP, authorize the script source and your init script, and pass your nonce with `A11yLens.init({ nonce })` for fallback style elements.
 
 ## npm
 
 ```sh
 # After the new organization package is published:
-npm install @widgets/accessibility@0.1.1
+npm install @widgets/a11ylens@0.1.1
 ```
 
 ```ts
-import { init } from '@widgets/accessibility';
+import { init } from '@widgets/a11ylens';
 
 const widget = init({ position: 'bottom-left' });
 // When this integration is removed:
@@ -40,11 +40,11 @@ Version 0.1.1 fixes scaling for text filled into existing empty nodes and reconc
 
 ## React and Next.js
 
-Version 0.1.1 corrects the React helper’s package imports and declarations. The optional `@widgets/accessibility/react` entry exports `AccessiblitWidget` and `useAccessiblit`. The core effect below also works without using the helper.
+Version 0.1.1 corrects the React helper’s package imports and declarations. The optional `@widgets/a11ylens/react` entry exports `A11yLensWidget` and `useA11yLens`. The core effect below also works without using the helper.
 
 ```tsx
 import { useEffect } from 'react';
-import { init } from '@widgets/accessibility';
+import { init } from '@widgets/a11ylens';
 
 export default function A11yLensDemo() {
   useEffect(() => {

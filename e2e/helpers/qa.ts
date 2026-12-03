@@ -2,8 +2,8 @@ import { readFileSync } from 'node:fs';
 import { expect } from '@playwright/test';
 import type { Page } from '@playwright/test';
 import type {
-  AccessiblitInstance,
-  AccessiblitOptions,
+  A11yLensInstance,
+  A11yLensOptions,
   ChangeEvent,
 } from '../../src/core/types';
 import { uiEvidence } from './ui-evidence';
@@ -11,8 +11,8 @@ import AxeBuilder from '@axe-core/playwright';
 import { authorizeAuditCopies } from './csp-audit';
 declare global {
   interface Window {
-    qaInstance: AccessiblitInstance;
-    qaInit: (options?: AccessiblitOptions) => AccessiblitInstance;
+    qaInstance: A11yLensInstance;
+    qaInit: (options?: A11yLensOptions) => A11yLensInstance;
     qaChanges: ChangeEvent[];
   }
 }

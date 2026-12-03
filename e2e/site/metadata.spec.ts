@@ -86,12 +86,8 @@ test('catalogue, public options and search metadata describe the actual build', 
     'image/png',
   );
   await loadSite(page, 'faq/');
-  for (const name of [
-    'AccessiblitWidget',
-    'useAccessiblit',
-    'AccessiblitDyslexia',
-  ])
+  for (const name of ['A11yLensWidget', 'useA11yLens', 'A11yLensDyslexia'])
     await expect(page.getByRole('main')).toContainText(name);
   await loadSite(page, 'options/');
-  await expect(page.getByRole('main')).toContainText('AccessiblitDyslexia');
+  await expect(page.getByRole('main')).toContainText('A11yLensDyslexia');
 });

@@ -157,7 +157,7 @@ copies or mock panel illustrations that drift from the working widget.
 
 ## Public name and integration marks
 
-The visible product name is **a11ylens**. Keep `Accessiblit`, package paths,
+The visible product name is **a11ylens**. Keep `A11yLens`, package paths,
 TypeScript symbols and the storage key stable for existing integrations. Use the
 Paytone One outline wordmark and lens-framed lowercase l monogram in site
 headers/footers, the popup, launcher, favicon and social artwork. Integration marks are locally authored inline SVGs;
@@ -260,7 +260,7 @@ The hosted widget may use that already-loaded DM Sans through a CSS font-family
 hook; standalone embeds retain a system fallback and never fetch fonts.
 
 Update visible product names, metadata, logo assets, favicon, social artwork and
-current user documentation. Preserve Accessiblit globals/types, React helper
+current user documentation. Preserve A11yLens globals/types, React helper
 exports, package paths, URLs, selectors and the storage key for compatibility.
 Generic accessibility terminology and historical reports are not product names.
 This rebrand supersedes prior instructions to retain the old header branding;

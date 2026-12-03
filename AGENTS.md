@@ -1,4 +1,4 @@
-# AGENTS.md — Accessiblit (accessibility personalisation widget)
+# AGENTS.md — A11yLens (accessibility personalisation widget)
 
 > Read this whole file at the start of every session. Every phase prompt assumes it. If a prompt and this file disagree, this file wins, and you must say so in the report.
 
@@ -67,10 +67,10 @@ scripts/              build helpers (sri.mjs, etc.)
 ## 5. Public API contract
 
 ```ts
-init(options?: AccessiblitOptions): AccessiblitInstance
+init(options?: A11yLensOptions): A11yLensInstance
 destroy(): void
 
-interface AccessiblitOptions {
+interface A11yLensOptions {
   position?: 'bottom-right' | 'bottom-left' | 'top-right' | 'top-left'; // default bottom-right
   features?: FeatureId[];       // allowlist, default all 18
   exclude?: FeatureId[];
@@ -85,7 +85,7 @@ interface AccessiblitOptions {
   onChange?: (e: ChangeEvent) => void; // opt-in hook, never receives personal data
 }
 
-interface AccessiblitInstance {
+interface A11yLensInstance {
   open(): void; close(): void; toggle(): void; reset(): void;
   getState(): Record<FeatureId, unknown>;
   setFeature(id: FeatureId, value: unknown): void;
@@ -93,8 +93,8 @@ interface AccessiblitInstance {
 }
 ```
 
-- CDN: `Accessiblit.init()` and `Accessiblit.destroy()` on the global.
-- React entry (`PKG_NAME/react`): `AccessiblitWidget` component and `useAccessiblit` hook. `react` is an optional peer dependency (>=17).
+- CDN: `A11yLens.init()` and `A11yLens.destroy()` on the global.
+- React entry (`PKG_NAME/react`): `A11yLensWidget` component and `useA11yLens` hook. `react` is an optional peer dependency (>=17).
 - `init` is **idempotent**: calling it again destroys the previous instance and creates a new one (safe under React StrictMode).
 - `init` and every import must be **SSR-safe**: importing in Node must not touch `window` or `document`; `init` is a no-op without a DOM.
 - `destroy` must leave **zero residue**: no DOM nodes, styles, classes, attributes or listeners.

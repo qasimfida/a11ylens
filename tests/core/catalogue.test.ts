@@ -1,6 +1,6 @@
 import { afterEach, expect, it, vi } from 'vitest';
 import { createLifecycle } from '../../src/core/lifecycle';
-import type { AccessiblitOptions } from '../../src/core/types';
+import type { A11yLensOptions } from '../../src/core/types';
 import { testFeatures } from '../helpers/features';
 const cleanups: (() => void)[] = [];
 afterEach(() => {
@@ -9,7 +9,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 it('constructs a fresh catalogue from validated options for every init', () => {
-  const provider = vi.fn((options: AccessiblitOptions) =>
+  const provider = vi.fn((options: A11yLensOptions) =>
     options.persist ? [] : testFeatures(),
   );
   const engine = createLifecycle(provider);

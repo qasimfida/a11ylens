@@ -1,10 +1,10 @@
 import type { Page } from '@playwright/test';
-import type { AccessiblitInstance } from '../../src/core/types';
+import type { A11yLensInstance } from '../../src/core/types';
 import type { init } from '../../src/index';
 
 declare global {
   interface Window {
-    contentInstance: AccessiblitInstance;
+    contentInstance: A11yLensInstance;
     contentInit: typeof init;
   }
 }

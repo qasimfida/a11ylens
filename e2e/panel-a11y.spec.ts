@@ -1,11 +1,11 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { uiEvidence } from './helpers/ui-evidence';
-import type { AccessiblitInstance } from '../src/core/types';
+import type { A11yLensInstance } from '../src/core/types';
 
 declare global {
   interface Window {
-    panelInstance: AccessiblitInstance;
+    panelInstance: A11yLensInstance;
   }
 }
 

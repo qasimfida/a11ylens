@@ -260,7 +260,7 @@
                 <td><code>Not set</code></td>
                 <td>
                   An optional owner font reference, never fetched by the widget.
-                  Preload and register AccessiblitDyslexia faces before init.
+                  Preload and register A11yLensDyslexia faces before init.
                 </td>
               </tr>
               <tr>
@@ -281,7 +281,7 @@
             Calling init again destroys the previous instance. Imports are
             SSR-safe, and init is inert without a DOM.
           </p>
-          <pre><code data-snippet="lifecycle" data-language="ts">import { init } from &#x27;@widgets/accessibility&#x27;;
+          <pre><code data-snippet="lifecycle" data-language="ts">import { init } from &#x27;@widgets/a11ylens&#x27;;
 
 const widget = init({ position: &#x27;bottom-right&#x27; });
 widget.open();

@@ -53,7 +53,7 @@ export interface ChangeEvent {
 }
 
 /** Allows host configuration without requiring any runtime dependencies. */
-export interface AccessiblitOptions {
+export interface A11yLensOptions {
   position?: 'bottom-right' | 'bottom-left' | 'top-right' | 'top-left';
   features?: FeatureId[];
   exclude?: FeatureId[];
@@ -69,7 +69,7 @@ export interface AccessiblitOptions {
 }
 
 /** An explicit lifecycle makes cleanup possible in framework integrations. */
-export interface AccessiblitInstance {
+export interface A11yLensInstance {
   open(): void;
   close(): void;
   toggle(): void;

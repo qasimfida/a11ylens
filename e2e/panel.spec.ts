@@ -1,11 +1,11 @@
 import { expect, test } from '@playwright/test';
 import type { createLifecycle } from '../src/core/lifecycle';
-import type { AccessiblitInstance } from '../src/core/types';
+import type { A11yLensInstance } from '../src/core/types';
 
 declare global {
   interface Window {
     panelFixture: ReturnType<typeof createLifecycle>;
-    panelInstance: AccessiblitInstance;
+    panelInstance: A11yLensInstance;
   }
 }
 

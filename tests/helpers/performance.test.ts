@@ -1,11 +1,11 @@
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { measureTransitions } from '../../e2e/helpers/performance';
 import { DEFAULT_STATE } from '../../src/core/schema';
-import type { AccessiblitInstance } from '../../src/core/types';
+import type { A11yLensInstance } from '../../src/core/types';
 
 let clock = 0;
 let frames: FrameRequestCallback[];
-let change: ReturnType<typeof vi.fn<AccessiblitInstance['setFeature']>>;
+let change: ReturnType<typeof vi.fn<A11yLensInstance['setFeature']>>;
 
 beforeEach(() => {
   clock = 0;
@@ -15,7 +15,7 @@ beforeEach(() => {
     frames.push(callback);
     return frames.length;
   });
-  change = vi.fn<AccessiblitInstance['setFeature']>(() => {
+  change = vi.fn<A11yLensInstance['setFeature']>(() => {
     clock += 2;
   });
   window.contentInstance = {

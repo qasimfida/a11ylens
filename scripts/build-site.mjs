@@ -11,7 +11,7 @@ try {
   await cp(new URL('../site/public/', import.meta.url), assets, {
     recursive: true,
   });
-  for (const name of ['accessiblit.min.js', 'accessiblit.min.js.map'])
+  for (const name of ['a11ylens.min.js', 'a11ylens.min.js.map'])
     await cp(new URL(`../dist/${name}`, import.meta.url), join(assets, name));
   await compile({
     config: false,
@@ -34,7 +34,7 @@ try {
   // This is a site entry only; the distributable widget and its SRI remain unchanged.
   await writeFile(
     join(assets, 'widget-bootstrap.js'),
-    (await readFile(join(assets, 'accessiblit.min.js'), 'utf8')) +
+    (await readFile(join(assets, 'a11ylens.min.js'), 'utf8')) +
       '\n' +
       (await readFile(join(assets, 'bootstrap.js'), 'utf8')),
   );

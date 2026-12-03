@@ -5,7 +5,7 @@ import { ROOT_SELECTOR, textElements } from './dom';
 import { createEffect } from './effect';
 import { createMarks } from './marks';
 import { observeContent } from './observe';
-const OWNER = 'AccessiblitDyslexia';
+const OWNER = 'A11yLensDyslexia';
 const READABLE =
   'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
 const FALLBACK = 'ui-rounded, system-ui, sans-serif';
@@ -63,7 +63,7 @@ export function createReadableFont(dyslexiaFontUrl?: string): Feature {
           }
           report(
             'font-unavailable',
-            'Preload and register every AccessiblitDyslexia font face before init; the widget makes no font requests. Using the system fallback.',
+            'Preload and register every A11yLensDyslexia font face before init; the widget makes no font requests. Using the system fallback.',
           );
         }
         return FALLBACK;

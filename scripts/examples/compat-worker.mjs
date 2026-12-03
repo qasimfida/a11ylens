@@ -15,7 +15,7 @@ export async function reactCompatibility(folder) {
       JSON.stringify({
         private: true,
         dependencies: {
-          '@widgets/accessibility': 'file:../accessiblit.tgz',
+          '@widgets/a11ylens': 'file:../accessiblit.tgz',
           react: version,
           'react-dom': version,
         },
@@ -45,7 +45,7 @@ export async function reactCompatibility(folder) {
     });
     try {
       const React = require('react');
-      const { AccessiblitWidget } = require('@widgets/accessibility/react');
+      const { A11yLensWidget } = require('@widgets/a11ylens/react');
       const act = React.act ?? require('react-dom/test-utils').act;
       const container = dom.window.document.getElementById('root');
       const before = dom.window.document.documentElement.outerHTML;
@@ -56,7 +56,7 @@ export async function reactCompatibility(folder) {
         const tree = React.createElement(
           React.StrictMode,
           null,
-          React.createElement(AccessiblitWidget, { persist: false }),
+          React.createElement(A11yLensWidget, { persist: false }),
         );
         if (root) root.render(tree);
         else require('react-dom').render(tree, container);
@@ -72,7 +72,7 @@ export async function reactCompatibility(folder) {
       assert.equal(dom.window.document.documentElement.outerHTML, before);
       assert.equal(
         require('react-dom/server').renderToString(
-          React.createElement(AccessiblitWidget, {}),
+          React.createElement(A11yLensWidget, {}),
         ),
         '',
       );

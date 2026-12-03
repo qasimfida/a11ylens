@@ -6,7 +6,7 @@ test('serves a semantic host fixture without axe violations', async ({
 }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-    'Accessiblit test fixture',
+    'A11yLens test fixture',
   );
   await page.keyboard.press('Tab');
   await page.keyboard.press('Shift+Tab');

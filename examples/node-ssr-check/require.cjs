@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
-const { init, destroy } = require('@widgets/accessibility');
-const metadata = require('@widgets/accessibility/package.json');
-assert.equal(metadata.name, '@widgets/accessibility');
+const { init, destroy } = require('@widgets/a11ylens');
+const metadata = require('@widgets/a11ylens/package.json');
+assert.equal(metadata.name, '@widgets/a11ylens');
 assert.equal(typeof document, 'undefined');
 init({ position: 'bottom-left' }).destroy();
 destroy();

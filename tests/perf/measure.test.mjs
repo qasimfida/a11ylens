@@ -6,7 +6,7 @@ test('five warmups and thirty samples time init only and clean up every run', as
   let clock = 0,
     calls = 0,
     mounted = false;
-  const originals = ['document', 'Accessiblit', 'requestAnimationFrame'].map(
+  const originals = ['document', 'A11yLens', 'requestAnimationFrame'].map(
     (key) => [key, Object.getOwnPropertyDescriptor(globalThis, key)],
   );
   t.mock.method(globalThis.performance, 'now', () => clock);
@@ -16,7 +16,7 @@ test('five warmups and thirty samples time init only and clean up every run', as
       clock += 20;
       callback();
     },
-    Accessiblit: {
+    A11yLens: {
       destroy() {
         clock += 100;
         mounted = false;

@@ -1,20 +1,20 @@
 # Delivery and integration contracts
 
-The prepared package is `@widgets/accessibility@0.1.1` (not yet published; organization access is pending) and has zero runtime dependencies. Its core exports `init`, `destroy` and TypeScript types; React is an optional peer (`>=17`) needed only for `/react`. The 0.1.1 React helper and declarations resolve the corrected package name and were previously checked from a fresh registry installation of `@qasimfida/accessibility-widget@0.1.1`; the renamed package must be checked again after publication. Choose one core delivery format per document. The React entry imports that core rather than embedding another engine.
+The prepared package is `@widgets/a11ylens@0.1.1` (not yet published; organization access is pending) and has zero runtime dependencies. Its core exports `init`, `destroy` and TypeScript types; React is an optional peer (`>=17`) needed only for `/react`. The 0.1.1 React helper and declarations resolve the corrected package name and were previously checked from a fresh registry installation of `@qasimfida/accessibility-widget@0.1.1`; the renamed package must be checked again after publication. Choose one core delivery format per document. The React entry imports that core rather than embedding another engine.
 
-| Consumer       | Entry                                           | Declarations             |
-| -------------- | ----------------------------------------------- | ------------------------ |
-| ESM            | `dist/index.mjs`                                | `dist/index.d.ts`        |
-| CommonJS       | `dist/index.cjs`                                | `dist/index.d.cts`       |
-| Classic script | `dist/accessiblit.min.js`, global `Accessiblit` | core types for authoring |
-| React ESM      | `dist/react.mjs`                                | `dist/react.d.ts`        |
-| React CommonJS | `dist/react.cjs`                                | `dist/react.d.cts`       |
+| Consumer       | Entry                                     | Declarations             |
+| -------------- | ----------------------------------------- | ------------------------ |
+| ESM            | `dist/index.mjs`                          | `dist/index.d.ts`        |
+| CommonJS       | `dist/index.cjs`                          | `dist/index.d.cts`       |
+| Classic script | `dist/a11ylens.min.js`, global `A11yLens` | core types for authoring |
+| React ESM      | `dist/react.mjs`                          | `dist/react.d.ts`        |
+| React CommonJS | `dist/react.cjs`                          | `dist/react.d.cts`       |
 
-All JavaScript files have adjacent sourcemaps. Both React files start with a `"use client"` banner. Conditional exports select types before the runtime target within each import/require branch. A typesVersions mapping also supports legacy resolution of `/react`. Package metadata is available at `@widgets/accessibility/package.json`.
+All JavaScript files have adjacent sourcemaps. Both React files start with a `"use client"` banner. Conditional exports select types before the runtime target within each import/require branch. A typesVersions mapping also supports legacy resolution of `/react`. Package metadata is available at `@widgets/a11ylens/package.json`.
 
 ## Classic script and integrity
 
-Load the local build as demonstrated in `examples/html/index.html`, then call `Accessiblit.init()`. Loading a second copy releases the old global instance; call init on the new namespace to mount it. Loading after DOMContentLoaded is supported. The script creates only the Accessiblit window namespace and never mounts automatically.
+Load the local build as demonstrated in `examples/html/index.html`, then call `A11yLens.init()`. Loading a second copy releases the old global instance; call init on the new namespace to mount it. Loading after DOMContentLoaded is supported. The script creates only the A11yLens window namespace and never mounts automatically.
 
 Run `node scripts/sri.mjs` after building to get the SHA-384 integrity value for that exact IIFE. Paste it into the script tag's integrity attribute; cross-origin script tags also need `crossorigin="anonymous"` and a server that permits the request. Pin a package version in any CDN URL. The historical `@qasimfida/accessibility-widget@0.1.1` release was verified from the registry and both real version-pinned CDNs. This does not attest to registry availability of the new organization package. The CDN-shaped test in `test:examples` still intercepts its URL to exercise the local tarball; `test:site-snippets` and the post-publish CDN checks separately load actual published bytes without interception.
 
@@ -22,7 +22,7 @@ For strict CSP, supply the owner's nonce to init for fallback style elements and
 
 ## React ownership
 
-Mount one AccessiblitWidget per document, or call useAccessiblit from one owner. The component renders null on the server and mounts after commit. It memoizes unchanged props so an unrelated parent rerender preserves an open panel. Keep nested options (arrays, message objects and callbacks) stable when their meaning has not changed.
+Mount one A11yLensWidget per document, or call useA11yLens from one owner. The component renders null on the server and mounts after commit. It memoizes unchanged props so an unrelated parent rerender preserves an open panel. Keep nested options (arrays, message objects and callbacks) stable when their meaning has not changed.
 
 The hook returns a ref whose current value is null before its effect commits and after cleanup. Read it in handlers/effects; changing a ref does not cause a render. Memoize the options object passed to the hook. A changed options identity deliberately replaces the instance. Cleanup destroys the instance owned by that effect, so stale cleanup cannot destroy a later instance. These patterns follow [React's effect lifecycle](https://react.dev/reference/react/useEffect); real StrictMode and renderer checks cover React 17, 18 and 19.
 

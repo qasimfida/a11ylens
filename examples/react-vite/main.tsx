@@ -1,7 +1,7 @@
 import React, { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { init, destroy } from '@widgets/accessibility';
-import { AccessiblitWidget } from '@widgets/accessibility/react';
+import { init, destroy } from '@widgets/a11ylens';
+import { A11yLensWidget } from '@widgets/a11ylens/react';
 
 // The brief's effect pattern also works without the convenience component.
 function EffectSnippet() {
@@ -20,7 +20,7 @@ function App() {
       <button onClick={() => setMode('component')}>Component example</button>
       <button onClick={() => setMode('effect')}>Effect snippet</button>
       <button onClick={() => setMode('off')}>Unmount widget</button>
-      {mode === 'component' && <AccessiblitWidget persist={false} />}
+      {mode === 'component' && <A11yLensWidget persist={false} />}
       {mode === 'effect' && <EffectSnippet />}
     </main>
   );

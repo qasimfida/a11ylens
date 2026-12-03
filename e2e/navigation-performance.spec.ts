@@ -4,7 +4,7 @@ import type { Page } from '@playwright/test';
 import { ALL_FEATURES } from './helpers/all-features';
 import './helpers/content';
 const bundle = readFileSync(
-  new URL('../dist/accessiblit.min.js', import.meta.url),
+  new URL('../dist/a11ylens.min.js', import.meta.url),
   'utf8',
 );
 const html = readFileSync(
@@ -12,7 +12,7 @@ const html = readFileSync(
   'utf8',
 ).replace(
   '<script type="module" src="/content.mjs"></script>',
-  '<script src="/navigation-runtime.js"></script><script>window.contentInit=Accessiblit.init;window.contentInstance=Accessiblit.init({persist:false});</script>',
+  '<script src="/navigation-runtime.js"></script><script>window.contentInit=A11yLens.init;window.contentInstance=A11yLens.init({persist:false});</script>',
 );
 async function load(page: Page) {
   await page.route('**/navigation-runtime.js', (route) =>

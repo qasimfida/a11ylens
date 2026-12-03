@@ -32,7 +32,7 @@ export default tseslint.config(
       '@typescript-eslint/no-require-imports': [
         'error',
         {
-          allow: ['^node:', '^@widgets/accessibility(?:/package\\.json)?$'],
+          allow: ['^node:', '^@widgets/a11ylens(?:/package\\.json)?$'],
         },
       ],
     },

@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { AccessiblitWidget } from '@widgets/accessibility/react';
+import { A11yLensWidget } from '@widgets/a11ylens/react';
 /** A client boundary owns browser effects; unmounting releases the singleton. */
 export default function Widget() {
   const [enabled, setEnabled] = useState(true);
@@ -9,7 +9,7 @@ export default function Widget() {
       <button onClick={() => setEnabled(!enabled)}>
         {enabled ? 'Unmount widget' : 'Mount widget'}
       </button>
-      {enabled && <AccessiblitWidget persist={false} />}
+      {enabled && <A11yLensWidget persist={false} />}
     </>
   );
 }

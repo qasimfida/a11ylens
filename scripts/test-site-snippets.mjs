@@ -39,7 +39,7 @@ try {
       private: true,
       type: 'module',
       dependencies: {
-        '@widgets/accessibility': `file:./${packed.filename}`,
+        '@widgets/a11ylens': `file:./${packed.filename}`,
         react: versions.react,
         'react-dom': versions['react-dom'],
         '@types/react': versions['@types/react'],
@@ -53,9 +53,7 @@ try {
     folder,
   );
   assert.equal(
-    lstatSync(
-      join(folder, 'node_modules/@widgets/accessibility'),
-    ).isSymbolicLink(),
+    lstatSync(join(folder, 'node_modules/@widgets/a11ylens')).isSymbolicLink(),
     false,
   );
   for (const id of ['esm', 'lifecycle', 'react', 'next'])
@@ -161,7 +159,7 @@ try {
   });
   assert.ok(
     inputs.some((path) =>
-      path.includes('node_modules/@widgets/accessibility/dist/index.mjs'),
+      path.includes('node_modules/@widgets/a11ylens/dist/index.mjs'),
     ),
   );
   assert.ok(
@@ -170,8 +168,8 @@ try {
   );
   mkdirSync(join(output, 'vendor'));
   copyFileSync(
-    join(folder, 'node_modules/@widgets/accessibility/dist/accessiblit.min.js'),
-    join(output, 'vendor/accessiblit.min.js'),
+    join(folder, 'node_modules/@widgets/a11ylens/dist/a11ylens.min.js'),
+    join(output, 'vendor/a11ylens.min.js'),
   );
   for (const id of [
     'cdn',

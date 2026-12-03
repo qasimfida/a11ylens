@@ -1,9 +1,9 @@
-import { init, destroy } from '@widgets/accessibility';
+import { init, destroy } from '@widgets/a11ylens';
 import type {
   FeatureId,
-  AccessiblitOptions,
+  A11yLensOptions,
   ChangeEvent,
-} from '@widgets/accessibility';
+} from '@widgets/a11ylens';
 const features: FeatureId[] = [
   'fontSize',
   'lineHeight',
@@ -24,7 +24,7 @@ const features: FeatureId[] = [
   'stopAnimations',
   'focusHighlight',
 ];
-const options: AccessiblitOptions = {
+const options: A11yLensOptions = {
   position: 'bottom-left',
   features,
   shortcut: false,

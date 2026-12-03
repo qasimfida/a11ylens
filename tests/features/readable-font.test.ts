@@ -37,8 +37,8 @@ it('uses system stacks, excludes code and restores exact page markup', () => {
 it('waits for all owner faces to be loaded without calling a loader', () => {
   vi.spyOn(console, 'warn').mockImplementation(() => {});
   const faces = [
-    { family: '"AccessiblitDyslexia"', status: 'loaded' },
-    { family: 'accessiblitdyslexia', status: 'unloaded' },
+    { family: '"A11yLensDyslexia"', status: 'loaded' },
+    { family: 'a11ylensdyslexia', status: 'unloaded' },
   ];
   const fonts = Object.assign(new EventTarget(), {
     load: vi.fn(),
@@ -57,14 +57,14 @@ it('waits for all owner faces to be loaded without calling a loader', () => {
     document.documentElement.style.getPropertyValue(
       '--accessiblit-readable-family',
     ),
-  ).not.toContain('AccessiblitDyslexia');
+  ).not.toContain('A11yLensDyslexia');
   faces[1]!.status = 'loaded';
   fonts.dispatchEvent(new Event('loadingdone'));
   expect(
     document.documentElement.style.getPropertyValue(
       '--accessiblit-readable-family',
     ),
-  ).toContain('AccessiblitDyslexia');
+  ).toContain('A11yLensDyslexia');
   expect(fonts.load).not.toHaveBeenCalled();
   engine.set('off');
   fonts.dispatchEvent(new Event('loadingdone'));

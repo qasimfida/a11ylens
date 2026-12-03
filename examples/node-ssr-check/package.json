@@ -6,6 +6,6 @@
     "test": "node index.mjs && node require.cjs"
   },
   "dependencies": {
-    "@widgets/accessibility": "file:../accessiblit.tgz"
+    "@widgets/a11ylens": "file:../accessiblit.tgz"
   }
 }

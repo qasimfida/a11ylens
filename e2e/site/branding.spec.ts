@@ -89,7 +89,7 @@ test('wordmark contrast follows page colour features', async ({ page }) => {
   for (const id of ['darkMode', 'highContrast'] as const) {
     await page.evaluate(
       (id) =>
-        Reflect.get(window, 'Accessiblit')
+        Reflect.get(window, 'A11yLens')
           .init({ persist: false })
           .setFeature(id, true),
       id,
@@ -124,7 +124,7 @@ test('wordmark contrast follows page colour features', async ({ page }) => {
       expect(colours).toBeGreaterThanOrEqual(4.5);
     }
   }
-  await page.evaluate(() => Reflect.get(window, 'Accessiblit').destroy());
+  await page.evaluate(() => Reflect.get(window, 'A11yLens').destroy());
   await page.emulateMedia({ media: 'print' });
   const logo = page.locator('footer .a11ylens-wordmark');
   await expect(logo.locator('path').nth(4)).toHaveCSS(

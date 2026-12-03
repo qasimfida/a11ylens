@@ -1,15 +1,12 @@
 import { createReporter } from './diagnostics';
 import { FEATURE_IDS, isFeatureId, isRecord } from './schema';
-import type { AccessiblitOptions, Messages } from './types';
+import type { A11yLensOptions, Messages } from './types';
 
 /** Concrete defaults remove optional-value branches from the runtime. */
 export type ResolvedOptions = Required<
-  Omit<
-    AccessiblitOptions,
-    'nonce' | 'dyslexiaFontUrl' | 'onChange' | 'messages'
-  >
+  Omit<A11yLensOptions, 'nonce' | 'dyslexiaFontUrl' | 'onChange' | 'messages'>
 > &
-  Pick<AccessiblitOptions, 'nonce' | 'dyslexiaFontUrl' | 'onChange'> & {
+  Pick<A11yLensOptions, 'nonce' | 'dyslexiaFontUrl' | 'onChange'> & {
     messages: Messages;
   };
 

@@ -31,7 +31,7 @@ test('uses an owner-loaded face without requesting the configured URL', async ({
   await loadContent(page, 'article');
   await page.evaluate(async () => {
     const face = new FontFace(
-      'accessiblitdyslexia',
+      'a11ylensdyslexia',
       'local("Arial"), local("Liberation Sans"), local("DejaVu Sans")',
     );
     await face.load();
@@ -50,7 +50,7 @@ test('uses an owner-loaded face without requesting the configured URL', async ({
     await page
       .locator('[data-content-probe]')
       .evaluate((e) => getComputedStyle(e).fontFamily),
-  ).toContain('AccessiblitDyslexia');
+  ).toContain('A11yLensDyslexia');
   expect(requests).toEqual([]);
 });
 
@@ -61,14 +61,14 @@ test('does not load an unprepared owner variant', async ({ page }) => {
   page.on('request', (request) => requests.push(request.url()));
   const result = await page.evaluate(async () => {
     const regular = new FontFace(
-      'AccessiblitDyslexia',
+      'A11yLensDyslexia',
       'local("Arial"), local("Liberation Sans"), local("DejaVu Sans")',
       { weight: '400' },
     );
     await regular.load();
     document.fonts.add(regular);
     const bold = new FontFace(
-      'accessiblitdyslexia',
+      'a11ylensdyslexia',
       'url("https://owner.invalid/not-preloaded.woff2")',
       { weight: '700' },
     );
@@ -87,7 +87,7 @@ test('does not load an unprepared owner variant', async ({ page }) => {
       status: bold.status,
     };
   });
-  expect(result.family).not.toContain('AccessiblitDyslexia');
+  expect(result.family).not.toContain('A11yLensDyslexia');
   expect(result.family).toContain('ui-rounded');
   expect(result.status).toBe('unloaded');
   expect(requests).toEqual([]);

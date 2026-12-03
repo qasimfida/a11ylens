@@ -12,12 +12,12 @@ import { createScope } from './scope';
 import { createStorage } from './storage';
 import { createStore } from './store';
 import { createStyles } from './styles';
-import type { AccessiblitInstance, AccessiblitOptions, Feature } from './types';
+import type { A11yLensInstance, A11yLensOptions, Feature } from './types';
 import type { ResolvedOptions } from './options';
 
 let uiSequence = 0;
 const noop = () => {};
-function inert(): AccessiblitInstance {
+function inert(): A11yLensInstance {
   return {
     open: noop,
     close: noop,
@@ -35,9 +35,9 @@ export function createLifecycle(
     | readonly Feature[]
     | ((options: ResolvedOptions) => readonly Feature[]) = [],
 ) {
-  let current: AccessiblitInstance | undefined;
+  let current: A11yLensInstance | undefined;
   return {
-    init(input?: AccessiblitOptions): AccessiblitInstance {
+    init(input?: A11yLensOptions): A11yLensInstance {
       current?.destroy();
       current = undefined;
       if (typeof window === 'undefined' || typeof document === 'undefined')
@@ -61,7 +61,7 @@ export function createLifecycle(
         if (announcer) announcer.announce(message);
         else pending = message;
       };
-      const instance: AccessiblitInstance = {
+      const instance: A11yLensInstance = {
         open() {
           if (active) {
             pendingOpen = true;

@@ -170,13 +170,12 @@
         <aside class="notice" aria-label="Release availability">
           <p>
             <strong
-              >Prepared package: @widgets/accessibility (not yet
-              published).</strong
+              >Prepared package: @widgets/a11ylens (not yet published).</strong
             >
-            The browser global is Accessiblit. The redesigned demo uses the
-            local build. The pinned CDN example loads the previous published
-            package; the new organization package and React integrations are
-            tested from a locally packed tarball, not from the registry.
+            The browser global is A11yLens. The redesigned demo uses the local
+            build. The pinned CDN example loads the previous published package;
+            the new organization package and React integrations are tested from
+            a locally packed tarball, not from the registry.
           </p>
         </aside>
         <div class="docs-layout">
@@ -218,8 +217,9 @@
             <section aria-labelledby="cdn">
               <h2 id="cdn">CDN script tag</h2>
               <p>
-                Place the script before the init call. The library exposes the
-                Accessiblit global and can wait for the document body.
+                The previous published release below exposes Accessiblit. New
+                local builds expose A11yLens and use a11ylens.min.js. Both can
+                wait for the document body.
               </p>
               <figure class="code-sample">
                 <figcaption>HTML<span>Integration example</span></figcaption>
@@ -245,13 +245,13 @@
                 <figcaption>
                   Terminal<span>Integration example</span>
                 </figcaption>
-                <pre><code data-snippet="npm-install" data-language="sh">npm install @widgets/accessibility@0.1.1</code></pre>
+                <pre><code data-snippet="npm-install" data-language="sh">npm install @widgets/a11ylens@0.1.1</code></pre>
               </figure>
               <figure class="code-sample">
                 <figcaption>
                   TypeScript<span>Integration example</span>
                 </figcaption>
-                <pre><code data-snippet="esm" data-language="ts">import { init } from &#x27;@widgets/accessibility&#x27;;
+                <pre><code data-snippet="esm" data-language="ts">import { init } from &#x27;@widgets/a11ylens&#x27;;
 
 const widget = init({ position: &#x27;bottom-left&#x27; });
 // Call widget.destroy() when removing this integration.</code></pre>
@@ -268,14 +268,14 @@ const widget = init({ position: &#x27;bottom-left&#x27; });
                 <figcaption>
                   Terminal<span>Integration example</span>
                 </figcaption>
-                <pre><code data-snippet="react-install" data-language="sh">npm install @widgets/accessibility@0.1.1 react react-dom</code></pre>
+                <pre><code data-snippet="react-install" data-language="sh">npm install @widgets/a11ylens@0.1.1 react react-dom</code></pre>
               </figure>
               <figure class="code-sample">
                 <figcaption>
                   React / TSX<span>Integration example</span>
                 </figcaption>
                 <pre><code data-snippet="react" data-language="tsx">import { useEffect } from &#x27;react&#x27;;
-import { init } from &#x27;@widgets/accessibility&#x27;;
+import { init } from &#x27;@widgets/a11ylens&#x27;;
 
 export default function A11yLensDemo() {
   useEffect(() =&gt; {
@@ -300,7 +300,7 @@ export default function A11yLensDemo() {
                 <pre><code data-snippet="next" data-language="tsx">&#x27;use client&#x27;;
 
 import { useEffect } from &#x27;react&#x27;;
-import { init } from &#x27;@widgets/accessibility&#x27;;
+import { init } from &#x27;@widgets/a11ylens&#x27;;
 
 export default function A11yLensDemo() {
   useEffect(() =&gt; {
@@ -323,7 +323,7 @@ export default function A11yLensDemo() {
                 <figcaption>
                   Code example<span>Integration example</span>
                 </figcaption>
-                <pre><code>&lt;script defer src=&quot;/assets/accessiblit.min.js&quot;&gt;&lt;/script&gt;
+                <pre><code>&lt;script defer src=&quot;/assets/a11ylens.min.js&quot;&gt;&lt;/script&gt;
 &lt;script defer src=&quot;/assets/accessibility-init.js&quot;&gt;&lt;/script&gt;</code></pre>
               </figure>
               <p>In <code>accessibility-init.js</code>:</p>
@@ -331,7 +331,7 @@ export default function A11yLensDemo() {
                 <figcaption>
                   Code example<span>Integration example</span>
                 </figcaption>
-                <pre><code>const widget = Accessiblit.init({ position: &#x27;bottom-right&#x27; });
+                <pre><code>const widget = A11yLens.init({ position: &#x27;bottom-right&#x27; });
 // Before removing this integration: widget.destroy();</code></pre>
               </figure>
             </section>
@@ -348,8 +348,8 @@ export default function A11yLensDemo() {
                 </figcaption>
                 <pre><code>&lt;script setup lang=&quot;ts&quot;&gt;
 import { onMounted, onBeforeUnmount } from &#x27;vue&#x27;;
-import { init, type AccessiblitInstance } from &#x27;@widgets/accessibility&#x27;;
-let widget: AccessiblitInstance | undefined;
+import { init, type A11yLensInstance } from &#x27;@widgets/a11ylens&#x27;;
+let widget: A11yLensInstance | undefined;
 onMounted(() =&gt; { widget = init(); });
 onBeforeUnmount(() =&gt; { widget?.destroy(); });
 &lt;/script&gt;
@@ -368,7 +368,7 @@ onBeforeUnmount(() =&gt; { widget?.destroy(); });
                   Code example<span>Integration example</span>
                 </figcaption>
                 <pre><code>import { Component, DestroyRef, afterNextRender, inject } from &#x27;@angular/core&#x27;;
-import { init } from &#x27;@widgets/accessibility&#x27;;
+import { init } from &#x27;@widgets/a11ylens&#x27;;
 
 @Component({ selector: &#x27;app-accessibility&#x27;, standalone: true, template: &#x27;&#x27; })
 export class A11yLensComponent {
@@ -397,7 +397,7 @@ export class A11yLensComponent {
                 </figcaption>
                 <pre><code>add_action(&#x27;wp_enqueue_scripts&#x27;, function () {
     $assets = get_stylesheet_directory_uri() . &#x27;/assets/&#x27;;
-    wp_enqueue_script(&#x27;accessiblit&#x27;, $assets . &#x27;accessiblit.min.js&#x27;, array(), &#x27;0.1.1&#x27;, true);
+    wp_enqueue_script(&#x27;accessiblit&#x27;, $assets . &#x27;a11ylens.min.js&#x27;, array(), &#x27;0.1.1&#x27;, true);
     wp_enqueue_script(&#x27;accessiblit-init&#x27;, $assets . &#x27;accessibility-init.js&#x27;, array(&#x27;accessiblit&#x27;), &#x27;0.1.1&#x27;, true);
 });</code></pre>
               </figure>
@@ -412,7 +412,7 @@ export class A11yLensComponent {
               <h2 id="shopify">Shopify</h2>
               <p>
                 This is a manual Online Store theme integration, not an App
-                Store app. In a duplicate theme, upload accessiblit.min.js and
+                Store app. In a duplicate theme, upload a11ylens.min.js and
                 accessibility-init.js to Assets. Use the initialization file
                 shown above. Add these tags once in layout/theme.liquid before
                 the closing body tag, preview and test before publishing the
@@ -422,7 +422,7 @@ export class A11yLensComponent {
                 <figcaption>
                   Code example<span>Integration example</span>
                 </figcaption>
-                <pre><code>&lt;script defer src=&quot;{{ &#x27;accessiblit.min.js&#x27; | asset_url }}&quot;&gt;&lt;/script&gt;
+                <pre><code>&lt;script defer src=&quot;{{ &#x27;a11ylens.min.js&#x27; | asset_url }}&quot;&gt;&lt;/script&gt;
 &lt;script defer src=&quot;{{ &#x27;accessibility-init.js&#x27; | asset_url }}&quot;&gt;&lt;/script&gt;</code></pre>
               </figure>
               <p>
@@ -436,17 +436,16 @@ export class A11yLensComponent {
             <section aria-labelledby="self-hosted">
               <h2 id="self-hosted">Self-hosted file</h2>
               <p>
-                Copy dist/accessiblit.min.js from your built package to your own
+                Copy dist/a11ylens.min.js from your built package to your own
                 static assets. This example assumes you serve it at
-                /vendor/accessiblit.min.js. A strict CSP must also authorise
-                your script and supply an owner nonce when fallback styles need
-                one.
+                /vendor/a11ylens.min.js. A strict CSP must also authorise your
+                script and supply an owner nonce when fallback styles need one.
               </p>
               <figure class="code-sample">
                 <figcaption>HTML<span>Integration example</span></figcaption>
-                <pre><code data-snippet="self-hosted" data-language="html">&lt;script src=&quot;/vendor/accessiblit.min.js&quot;&gt;&lt;/script&gt;
+                <pre><code data-snippet="self-hosted" data-language="html">&lt;script src=&quot;/vendor/a11ylens.min.js&quot;&gt;&lt;/script&gt;
 &lt;script&gt;
-  Accessiblit.init({ position: &#x27;bottom-right&#x27; });
+  A11yLens.init({ position: &#x27;bottom-right&#x27; });
 &lt;/script&gt;</code></pre>
               </figure>
             </section>
@@ -497,7 +496,7 @@ npm pack</code></pre>
                 <figcaption>
                   Terminal<span>Integration example</span>
                 </figcaption>
-                <pre><code data-snippet="private-registry" data-language="sh">npm install @widgets/accessibility --registry=https://registry.example.invalid</code></pre>
+                <pre><code data-snippet="private-registry" data-language="sh">npm install @widgets/a11ylens --registry=https://registry.example.invalid</code></pre>
               </figure>
             </section>
           </div>

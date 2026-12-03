@@ -84,7 +84,7 @@ test('Stop animations cancels site motion and prevents later entries', async ({
 }) => {
   await loadSite(page, '');
   await page.evaluate(() => {
-    const api = Reflect.get(window, 'Accessiblit');
+    const api = Reflect.get(window, 'A11yLens');
     api.init().setFeature('stopAnimations', true);
   });
   await expect(page.locator('html')).toHaveClass(/accessiblit-stop-animations/);

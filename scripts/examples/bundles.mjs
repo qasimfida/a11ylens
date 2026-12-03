@@ -8,10 +8,10 @@ import { build } from 'vite';
 
 /** Source-map ranges attribute raw bytes; gzip belongs to the whole bundle, not additive parts. */
 export async function auditBundles(directory) {
-  const dist = join(directory, 'node_modules/@widgets/accessibility/dist');
+  const dist = join(directory, 'node_modules/@widgets/a11ylens/dist');
   const read = (name) => readFileSync(join(dist, name), 'utf8');
-  const code = read('accessiblit.min.js');
-  const payload = JSON.parse(read('accessiblit.min.js.map'));
+  const code = read('a11ylens.min.js');
+  const payload = JSON.parse(read('a11ylens.min.js.map'));
   const map = new SourceMap(payload);
   const groups = {};
   let line = 0,
@@ -50,8 +50,8 @@ export async function auditBundles(directory) {
     ),
     false,
   );
-  assert.match(read('react.mjs'), /from["']@widgets\/accessibility["']/);
-  assert.match(read('react.cjs'), /require\(["']@widgets\/accessibility["']\)/);
+  assert.match(read('react.mjs'), /from["']@widgets\/a11ylens["']/);
+  assert.match(read('react.cjs'), /require\(["']@widgets\/a11ylens["']\)/);
   for (const name of ['react.mjs', 'react.cjs'])
     assert.ok(read(name).startsWith('"use client";'));
   const compile = async (name, content) => {
@@ -79,7 +79,7 @@ export async function auditBundles(directory) {
   };
   const unused = await compile(
     'tree-unused',
-    'import { init } from "@widgets/accessibility"; import { AccessiblitWidget } from "@widgets/accessibility/react"; export const retained = 1;',
+    'import { init } from "@widgets/a11ylens"; import { A11yLensWidget } from "@widgets/a11ylens/react"; export const retained = 1;',
   );
   assert.deepEqual(unused.exports, ['retained']);
   // Vite's ES library output preserves source-path and sourceMappingURL comments.
@@ -95,13 +95,13 @@ export async function auditBundles(directory) {
   assert.equal(unusedExecutable.includes('accessiblit'), false);
   const used = await compile(
     'tree-used',
-    'export { init, destroy } from "@widgets/accessibility"; export { AccessiblitWidget, useAccessiblit } from "@widgets/accessibility/react";',
+    'export { init, destroy } from "@widgets/a11ylens"; export { A11yLensWidget, useA11yLens } from "@widgets/a11ylens/react";',
   );
   const coreModules = used.moduleIds.filter((id) =>
-    id.endsWith('/@widgets/accessibility/dist/index.mjs'),
+    id.endsWith('/@widgets/a11ylens/dist/index.mjs'),
   );
   const reactModules = used.moduleIds.filter((id) =>
-    id.endsWith('/@widgets/accessibility/dist/react.mjs'),
+    id.endsWith('/@widgets/a11ylens/dist/react.mjs'),
   );
   assert.equal(coreModules.length, 1);
   assert.equal(reactModules.length, 1);

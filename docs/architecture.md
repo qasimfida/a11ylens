@@ -88,7 +88,7 @@ Alignment excludes navigation, controls and flex/grid containers. It also exclud
 
 Reset removes the last owned page sheet and restores raw html attribute serialization when no independent owner edit prevents it. A subsequent enable creates a new sheet. Detached elements have their private markers restored before references are released.
 
-See ADRs [0001](adr/0001-font-scaling.md), [0002](adr/0002-content-scaling.md), and [0003](adr/0003-owner-font-preloading.md) for measured alternatives, specificity and cross-site limits. The owner must finish loading every AccessiblitDyslexia face; the widget only inspects loaded faces and never fetches the configured reference. An early blocking head script after owner styles is tested for adjusted content on the first rendered probe frame. Loading the widget after first paint cannot remove a flash that already occurred.
+See ADRs [0001](adr/0001-font-scaling.md), [0002](adr/0002-content-scaling.md), and [0003](adr/0003-owner-font-preloading.md) for measured alternatives, specificity and cross-site limits. The owner must finish loading every A11yLensDyslexia face; the widget only inspects loaded faces and never fetches the configured reference. An early blocking head script after owner styles is tested for adjusted content on the first rendered probe frame. Loading the widget after first paint cannot remove a flash that already occurred.
 
 ## Colour paint boundaries
 

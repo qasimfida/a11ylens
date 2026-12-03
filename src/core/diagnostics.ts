@@ -5,7 +5,7 @@ export function createReporter(): (key: string, message: string) => void {
     if (seen.has(key)) return;
     seen.add(key);
     try {
-      console.warn(`[Accessiblit] ${message}`);
+      console.warn(`[A11yLens] ${message}`);
     } catch {
       /* A host may replace console. */
     }

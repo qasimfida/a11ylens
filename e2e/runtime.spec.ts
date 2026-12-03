@@ -6,11 +6,11 @@ import type { init, destroy } from '../src/index';
 
 declare global {
   interface Window {
-    Accessiblit: { init: typeof init; destroy: typeof destroy };
+    A11yLens: { init: typeof init; destroy: typeof destroy };
   }
 }
 const bundle = readFileSync(
-  new URL('../dist/accessiblit.min.js', import.meta.url),
+  new URL('../dist/a11ylens.min.js', import.meta.url),
   'utf8',
 );
 const html =
@@ -27,7 +27,7 @@ async function loadBundle(page: Page, policy?: string) {
     }),
   );
   await page.goto('/runtime-probe');
-  await page.waitForFunction(() => !!window.Accessiblit);
+  await page.waitForFunction(() => !!window.A11yLens);
 }
 
 for (const fallback of [false, true]) {
@@ -54,7 +54,7 @@ for (const fallback of [false, true]) {
     );
     await page.evaluate(() => {
       (Reflect.get(globalThis, 'cspViolations') as string[]).length = 0;
-      window.Accessiblit.init({ nonce: 'test-owner', persist: false });
+      window.A11yLens.init({ nonce: 'test-owner', persist: false });
     });
     const style = await page
       .locator('[data-accessiblit-host]')
@@ -87,7 +87,7 @@ for (const fallback of [false, true]) {
       await page.evaluate(() => Reflect.get(globalThis, 'cspViolations')),
     ).toEqual([]);
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-    await page.evaluate(() => window.Accessiblit.destroy());
+    await page.evaluate(() => window.A11yLens.destroy());
     await expect(page.locator('[data-accessiblit-host]')).toHaveCount(0);
   });
 }
@@ -117,7 +117,7 @@ test('production init causes no layout shift or requests and restores DOM', asyn
       new Promise<void>((resolve) => requestAnimationFrame(() => resolve()));
     for (let i = 0; i < 10; i++) {
       const started = performance.now();
-      const instance = window.Accessiblit.init({
+      const instance = window.A11yLens.init({
         storageKey: 'e2e:performance',
       });
       times.push(performance.now() - started);
@@ -158,7 +158,7 @@ test('isolates the invisible mount from aggressive host CSS', async ({
       'div { position:static!important; padding:20px!important; margin:20px!important; min-width:200px!important; min-height:100px!important; border:3px solid red!important; }',
   });
   const before = await page.evaluate(() => document.documentElement.outerHTML);
-  await page.evaluate(() => window.Accessiblit.init({ persist: false }));
+  await page.evaluate(() => window.A11yLens.init({ persist: false }));
   const size = await page
     .locator('[data-accessiblit-host]')
     .evaluate((host) => {
@@ -171,7 +171,7 @@ test('isolates the invisible mount from aggressive host CSS', async ({
     });
   expect(size).toEqual({ width: 0, height: 0, position: 'fixed' });
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-  await page.evaluate(() => window.Accessiblit.destroy());
+  await page.evaluate(() => window.A11yLens.destroy());
   expect(await page.evaluate(() => document.documentElement.outerHTML)).toBe(
     before,
   );
@@ -189,11 +189,11 @@ test('late duplicate script loading adds only its namespace and releases the ear
       Object.getOwnPropertyNames(window).filter((key) => !before.includes(key)),
     keys,
   );
-  expect(added).toEqual(['Accessiblit']);
+  expect(added).toEqual(['A11yLens']);
   await firstScript.evaluate((node) => node.parentNode?.removeChild(node));
   const before = await page.locator('html').evaluate((node) => node.outerHTML);
   await page.evaluate(() => {
-    window.Accessiblit.init({ persist: false });
+    window.A11yLens.init({ persist: false });
   });
   await expect(page.locator('[data-accessiblit-host]')).toHaveCount(1);
   const secondScript = await page.addScriptTag({ content: bundle });
@@ -203,12 +203,12 @@ test('late duplicate script loading adds only its namespace and releases the ear
     before,
   );
   await page.evaluate(() =>
-    window.Accessiblit.init({ persist: false, position: 'top-left' }),
+    window.A11yLens.init({ persist: false, position: 'top-left' }),
   );
   await expect(
     page.getByRole('button', { name: 'Open accessibility options' }),
   ).toBeVisible();
-  await page.evaluate(() => window.Accessiblit.destroy());
+  await page.evaluate(() => window.A11yLens.destroy());
   expect(await page.locator('html').evaluate((node) => node.outerHTML)).toBe(
     before,
   );
@@ -220,5 +220,5 @@ test('late duplicate script loading adds only its namespace and releases the ear
         ),
       keys,
     ),
-  ).toEqual(['Accessiblit']);
+  ).toEqual(['A11yLens']);
 });

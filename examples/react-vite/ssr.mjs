@@ -7,11 +7,10 @@ Object.defineProperty(globalThis, 'window', {
 });
 const React = await import('react');
 const { renderToString } = await import('react-dom/server');
-const { AccessiblitWidget, useAccessiblit } =
-  await import('@widgets/accessibility/react');
-assert.equal(renderToString(React.createElement(AccessiblitWidget, {})), '');
+const { A11yLensWidget, useA11yLens } = await import('@widgets/a11ylens/react');
+assert.equal(renderToString(React.createElement(A11yLensWidget, {})), '');
 function HookConsumer() {
-  assert.equal(useAccessiblit().current, null);
+  assert.equal(useA11yLens().current, null);
   return null;
 }
 assert.equal(renderToString(React.createElement(HookConsumer)), '');

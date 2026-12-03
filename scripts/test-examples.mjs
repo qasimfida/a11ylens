@@ -62,7 +62,7 @@ try {
     );
     assert.equal(
       lstatSync(
-        join(directory, 'node_modules/@widgets/accessibility'),
+        join(directory, 'node_modules/@widgets/a11ylens'),
       ).isSymbolicLink(),
       false,
     );
@@ -94,10 +94,7 @@ try {
   run('npm', ['run', 'build'], installed['react-vite']);
   run('npm', ['run', 'build'], installed.nextjs);
   const bundle = readFileSync(
-    join(
-      installed.html,
-      'node_modules/@widgets/accessibility/dist/accessiblit.min.js',
-    ),
+    join(installed.html, 'node_modules/@widgets/a11ylens/dist/a11ylens.min.js'),
     'utf8',
   );
   const sri = 'sha384-' + createHash('sha384').update(bundle).digest('base64');

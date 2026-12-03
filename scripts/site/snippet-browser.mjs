@@ -89,7 +89,10 @@ export async function checkSnippetBrowsers(url) {
               .click();
             await page.evaluate((id) => {
               if (id === 'cdn' || id === 'self-hosted')
-                globalThis.Accessiblit.destroy();
+                Reflect.get(
+                  globalThis,
+                  id === 'cdn' ? 'Accessiblit' : 'A11yLens',
+                ).destroy();
               else Reflect.get(globalThis, '__snippetUnmount')();
             }, id);
             await page.waitForFunction(

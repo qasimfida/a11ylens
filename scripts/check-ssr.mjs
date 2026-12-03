@@ -14,8 +14,10 @@ const cjs = createRequire(import.meta.url)('../dist/index.cjs');
 const reactEsm = await import('../dist/react.mjs');
 const reactCjs = createRequire(import.meta.url)('../dist/react.cjs');
 for (const api of [reactEsm, reactCjs]) {
-  assert.ok('AccessiblitWidget' in api);
-  assert.equal(typeof api.useAccessiblit, 'function');
+  assert.ok('A11yLensWidget' in api);
+  assert.equal(typeof api.useA11yLens, 'function');
+  assert.equal(api.AccessiblitWidget, api.A11yLensWidget);
+  assert.equal(api.useAccessiblit, api.useA11yLens);
 }
 delete globalThis.window;
 assert.equal(typeof document, 'undefined');

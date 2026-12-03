@@ -83,7 +83,7 @@ if (values.ci && !baseline && !values['record-ci-baseline'])
   throw new Error('CI requires a committed baseline.');
 if (baseline && values.ci) assertComparable(baseline, report);
 const bundle = await readFile(
-  new URL('../dist/accessiblit.min.js', import.meta.url),
+  new URL('../dist/a11ylens.min.js', import.meta.url),
   'utf8',
 );
 let failed = false;

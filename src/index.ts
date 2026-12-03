@@ -1,14 +1,14 @@
 import { createFeatures } from './features/index';
 import { createLifecycle } from './core/lifecycle';
-import type { AccessiblitOptions, AccessiblitInstance } from './core/types';
+import type { A11yLensOptions, A11yLensInstance } from './core/types';
 
 export type {
   FeatureId,
   Feature,
   FeatureApi,
   FeatureControl,
-  AccessiblitOptions,
-  AccessiblitInstance,
+  A11yLensOptions,
+  A11yLensInstance,
   ChangeEvent,
   Messages,
 } from './core/types';
@@ -16,7 +16,7 @@ export type {
 const lifecycle = createLifecycle(createFeatures);
 
 /** Replaces an earlier instance so repeated framework mounts cannot leak resources. */
-export function init(options?: AccessiblitOptions): AccessiblitInstance {
+export function init(options?: A11yLensOptions): A11yLensInstance {
   return lifecycle.init(options);
 }
 
@@ -24,3 +24,9 @@ export function init(options?: AccessiblitOptions): AccessiblitInstance {
 export function destroy(): void {
   lifecycle.destroy();
 }
+
+/** Compatibility names for integrations written before the package rename. */
+export type {
+  A11yLensOptions as AccessiblitOptions,
+  A11yLensInstance as AccessiblitInstance,
+} from './core/types';

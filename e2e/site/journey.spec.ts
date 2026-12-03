@@ -74,7 +74,7 @@ for (const preference of ['print', 'stopAnimations'] as const) {
     if (preference === 'print') await page.emulateMedia({ media: 'print' });
     else
       await page.evaluate(() =>
-        Reflect.get(window, 'Accessiblit')
+        Reflect.get(window, 'A11yLens')
           .init()
           .setFeature('stopAnimations', true),
       );

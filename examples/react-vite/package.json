@@ -7,7 +7,7 @@
     "dev": "vite"
   },
   "dependencies": {
-    "@widgets/accessibility": "file:../accessiblit.tgz",
+    "@widgets/a11ylens": "file:../accessiblit.tgz",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },

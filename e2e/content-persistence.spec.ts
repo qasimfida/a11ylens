@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 import './helpers/content';
 
 const bundle = readFileSync(
-  new URL('../dist/accessiblit.min.js', import.meta.url),
+  new URL('../dist/a11ylens.min.js', import.meta.url),
   'utf8',
 );
 const article = readFileSync(
@@ -11,7 +11,7 @@ const article = readFileSync(
   'utf8',
 ).replace(
   '<script type="module" src="/content.mjs"></script>',
-  '<script src="/content-bundle.js"></script><script>window.contentInit=Accessiblit.init;window.contentInstance=Accessiblit.init({storageKey:"phase3:paint"});</script>',
+  '<script src="/content-bundle.js"></script><script>window.contentInit=A11yLens.init;window.contentInstance=A11yLens.init({storageKey:"phase3:paint"});</script>',
 );
 test('restores persisted content before the first rendered probe frame', async ({
   page,
