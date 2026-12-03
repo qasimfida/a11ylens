@@ -39,7 +39,9 @@ jobs:
   browsers:
     name: browsers (${{ matrix.node }}, ${{ matrix.target.project }})
     runs-on: ${{ matrix.target.runner }}
-    timeout-minutes: 20
+    # Provisioning consumed almost 18 minutes on the Dec 2 hosted runner.
+    # Keep per-test timeouts and product performance gates unchanged.
+    timeout-minutes: 35
     strategy:
       fail-fast: false
       matrix:
@@ -95,7 +97,9 @@ jobs:
   site:
     name: site (22)
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Allow OS dependencies, all five sequential projects and snippet consumers.
+    # The job allowance is separate from unchanged test/performance thresholds.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

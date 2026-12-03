@@ -27,9 +27,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # Setup plus the complete five-project site suite exceeds 20 minutes on shared runners.
-    # This is an orchestration allowance; all test and product performance gates remain intact.
-    timeout-minutes: 35
+    # The Dec 2 run spent almost 18 minutes provisioning browser dependencies.
+    # Allow setup, all five projects and snippets without changing test gates.
+    timeout-minutes: 60
     permissions:
       contents: read
       pages: read
