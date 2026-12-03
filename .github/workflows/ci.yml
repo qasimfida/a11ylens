@@ -49,9 +49,6 @@ jobs:
         target:
           - { project: chromium, runner: ubuntu-latest }
           - { project: firefox, runner: ubuntu-latest }
-          # Preserve the original Apple Silicon platform with an explicit OS image.
-          - { project: webkit, runner: macos-26 }
-          - { project: iphone, runner: macos-latest }
           - { project: pixel, runner: ubuntu-latest }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -73,26 +70,128 @@ jobs:
       - if: ${{ !cancelled() && (success() || steps.timing.outcome == 'failure') }}
         run: npx playwright test --project=${{ matrix.target.project }} --grep-invert '5000-(node|element) toggle budget' --workers=1
 
-  performance:
-    name: init trend (${{ matrix.node }})
+  native:
+    name: native macOS (Node 20 and 22, WebKit and init)
     runs-on: macos-26
-    timeout-minutes: 10
-    strategy:
-      fail-fast: false
-      matrix:
-        node: [20, 22]
+    # Reuse one VM: two former 35-minute browser + 10-minute performance jobs.
+    timeout-minutes: 90
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - name: Set up Node 20
+        id: node20
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: ${{ matrix.node }}
+          node-version: 20
           cache: npm
-      - run: npm ci
-      - run: npx playwright install chromium webkit
-      # Absolute times are reported; a median regression above 50% fails this job.
-      - run: npm run perf -- --ci --baseline reports/perf-ci-node${{ matrix.node }}-baseline.json --output reports/perf-ci-node${{ matrix.node }}.json
+      - id: dependencies20
+        if: ${{ !cancelled() && steps.node20.outcome == 'success' }}
+        run: npm ci
+      - id: build20
+        if: ${{ !cancelled() && steps.dependencies20.outcome == 'success' }}
+        run: npm run build
+      - id: browsers20
+        if: ${{ !cancelled() && steps.build20.outcome == 'success' }}
+        run: npx playwright install --with-deps chromium webkit
+      - name: Init regression guard on Node 20
+        if: ${{ !cancelled() && steps.browsers20.outcome == 'success' }}
+        timeout-minutes: 10
+        run: npm run perf -- --ci --baseline reports/perf-ci-node20-baseline.json --output reports/perf-ci-node20.json
+      # Preserve the historical report-only toggle timing, not the init guard.
+      - id: timing20
+        continue-on-error: true
+        if: ${{ !cancelled() && steps.browsers20.outcome == 'success' }}
+        run: npx playwright test --project=webkit --grep '5000-(node|element) toggle budget' --workers=1
+      - name: webkit functional tests on Node 20
+        if: ${{ !cancelled() && steps.browsers20.outcome == 'success' }}
+        timeout-minutes: 35
+        run: npx playwright test --project=webkit --grep-invert '5000-(node|element) toggle budget' --workers=1
+      - name: Set up Node 22
+        id: node22
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - id: dependencies22
+        if: ${{ !cancelled() && steps.node22.outcome == 'success' }}
+        run: npm ci
+      - id: build22
+        if: ${{ !cancelled() && steps.dependencies22.outcome == 'success' }}
+        run: npm run build
+      - id: browsers22
+        if: ${{ !cancelled() && steps.build22.outcome == 'success' }}
+        run: npx playwright install --with-deps chromium webkit
+      - name: Init regression guard on Node 22
+        if: ${{ !cancelled() && steps.browsers22.outcome == 'success' }}
+        timeout-minutes: 10
+        run: npm run perf -- --ci --baseline reports/perf-ci-node22-baseline.json --output reports/perf-ci-node22.json
+      # Preserve the historical report-only toggle timing, not the init guard.
+      - id: timing22
+        continue-on-error: true
+        if: ${{ !cancelled() && steps.browsers22.outcome == 'success' }}
+        run: npx playwright test --project=webkit --grep '5000-(node|element) toggle budget' --workers=1
+      - name: webkit functional tests on Node 22
+        if: ${{ !cancelled() && steps.browsers22.outcome == 'success' }}
+        timeout-minutes: 35
+        run: npx playwright test --project=webkit --grep-invert '5000-(node|element) toggle budget' --workers=1
+
+  iphone:
+    name: native iPhone (Node 20 and 22)
+    # Only request the second Mac after the first is released. Preserve both OS images.
+    needs: native
+    if: ${{ !cancelled() }}
+    runs-on: macos-latest
+    # Two former 35-minute iPhone jobs share their runner and browser cache.
+    timeout-minutes: 70
+    steps:
+      - id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node 20
+        id: node20
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 20
+          cache: npm
+      - id: dependencies20
+        if: ${{ !cancelled() && steps.node20.outcome == 'success' }}
+        run: npm ci
+      - id: build20
+        if: ${{ !cancelled() && steps.dependencies20.outcome == 'success' }}
+        run: npm run build
+      - id: browsers20
+        if: ${{ !cancelled() && steps.build20.outcome == 'success' }}
+        run: npx playwright install --with-deps webkit
+      - name: iphone functional tests on Node 20
+        if: ${{ !cancelled() && steps.browsers20.outcome == 'success' }}
+        timeout-minutes: 35
+        run: npx playwright test --project=iphone --grep-invert '5000-(node|element) toggle budget' --workers=1
+      - name: Set up Node 22
+        id: node22
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - id: dependencies22
+        if: ${{ !cancelled() && steps.node22.outcome == 'success' }}
+        run: npm ci
+      - id: build22
+        if: ${{ !cancelled() && steps.dependencies22.outcome == 'success' }}
+        run: npm run build
+      - id: browsers22
+        if: ${{ !cancelled() && steps.build22.outcome == 'success' }}
+        run: npx playwright install --with-deps webkit
+      - name: iphone functional tests on Node 22
+        if: ${{ !cancelled() && steps.browsers22.outcome == 'success' }}
+        timeout-minutes: 35
+        run: npx playwright test --project=iphone --grep-invert '5000-(node|element) toggle budget' --workers=1
 
   site:
     name: site (22)

@@ -28,7 +28,8 @@ jobs:
   ci:
     name: Require successful CI for this commit
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    # Aggregated native jobs retain their budgets; wait for both and runner queues.
+    timeout-minutes: 220
     permissions:
       actions: read
     steps:
