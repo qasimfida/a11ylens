@@ -1,0 +1,380 @@
+[
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 4.8409083016794385,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "install/",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 5.6893868923283,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "options/",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 11.75262025432266,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "faq/",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 5.6893868923283,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "about/",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 6.126331458926024,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "contact/",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 5.367532506911577,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "toolkit/",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 5.367532506911577,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_AXE",
+    "data": {
+      "project": "chromium",
+      "path": "404.html",
+      "profile": "light",
+      "site": {
+        "minimumTextContrast": 6.126331458926024,
+        "lowContrastText": [],
+        "minimumTarget": 44
+      },
+      "widget": {
+        "minimumTextContrast": 5.231689198889921,
+        "minimumTarget": 24
+      },
+      "closed": 0,
+      "open": 0,
+      "incomplete": {
+        "closed": ["color-contrast"],
+        "open": ["color-contrast"]
+      }
+    }
+  },
+  {
+    "kind": "SITE_REQUESTS",
+    "data": {
+      "project": "chromium",
+      "urls": [
+        "http://127.0.0.1:4175/a11ylens/",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css",
+        "http://127.0.0.1:4175/a11ylens/images/editorial-demo-768.webp",
+        "http://127.0.0.1:4175/a11ylens/images/toolkit-white.webp",
+        "http://127.0.0.1:4175/a11ylens/images/editorial-demo.webp",
+        "http://127.0.0.1:4175/a11ylens/install/",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css",
+        "http://127.0.0.1:4175/a11ylens/options/",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css",
+        "http://127.0.0.1:4175/a11ylens/faq/",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css",
+        "http://127.0.0.1:4175/a11ylens/about/",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css",
+        "http://127.0.0.1:4175/a11ylens/images/toolkit-white.webp",
+        "http://127.0.0.1:4175/a11ylens/contact/",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css",
+        "http://127.0.0.1:4175/a11ylens/toolkit/",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css",
+        "http://127.0.0.1:4175/a11ylens/images/toolkit-white.webp",
+        "http://127.0.0.1:4175/a11ylens/404.html",
+        "http://127.0.0.1:4175/a11ylens/fonts/plus-jakarta-sans-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/fonts/a11ylens-display-latin.woff2",
+        "http://127.0.0.1:4175/a11ylens/widget-bootstrap.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-CESdDP6U.js",
+        "http://127.0.0.1:4175/a11ylens/assets/main-HYOxUaKi.css"
+      ],
+      "thirdParty": []
+    }
+  },
+  {
+    "kind": "SITE_KEYBOARD",
+    "data": {
+      "project": "chromium",
+      "tab": "Tab",
+      "path": [
+        "Skip to main content",
+        "Main",
+        "Open live demo options",
+        "Close",
+        "Increase Font size",
+        "Reset all",
+        "Launcher focus restored",
+        "Shift+Tab back to the header",
+        "Documentation",
+        "Toolkit",
+        "About",
+        "Contact",
+        "FAQ",
+        "Home"
+      ],
+      "errors": []
+    }
+  },
+  {
+    "kind": "SITE_LINKS",
+    "data": {
+      "checked": 39,
+      "destinations": 12,
+      "broken": 0
+    }
+  },
+  {
+    "kind": "SITE_STREAMED_FRAME",
+    "data": {
+      "project": "chromium",
+      "shell": {
+        "text": "",
+        "fontSize": 19.2,
+        "sampled": []
+      },
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    }
+  },
+  {
+    "kind": "SITE_KEYBOARD",
+    "data": {
+      "project": "firefox",
+      "tab": "Tab",
+      "path": [
+        "Skip to main content",
+        "Main",
+        "Open live demo options",
+        "Close",
+        "Increase Font size",
+        "Reset all",
+        "Launcher focus restored",
+        "Shift+Tab back to the header",
+        "Documentation",
+        "Toolkit",
+        "About",
+        "Contact",
+        "FAQ",
+        "Home"
+      ],
+      "errors": []
+    }
+  },
+  {
+    "kind": "SITE_LINKS",
+    "data": {
+      "checked": 39,
+      "destinations": 12,
+      "broken": 0
+    }
+  },
+  {
+    "kind": "SITE_STREAMED_FRAME",
+    "data": {
+      "project": "firefox",
+      "shell": {
+        "text": "",
+        "fontSize": 19.2,
+        "sampled": []
+      },
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    }
+  },
+  {
+    "kind": "SITE_KEYBOARD",
+    "data": {
+      "project": "webkit",
+      "tab": "Alt+Tab",
+      "path": [
+        "Skip to main content",
+        "Main",
+        "Open live demo options",
+        "Close",
+        "Increase Font size",
+        "Reset all",
+        "Launcher focus restored",
+        "Shift+Tab back to the header",
+        "Documentation",
+        "Toolkit",
+        "About",
+        "Contact",
+        "FAQ",
+        "Home"
+      ],
+      "errors": []
+    }
+  },
+  {
+    "kind": "SITE_LINKS",
+    "data": {
+      "checked": 39,
+      "destinations": 12,
+      "broken": 0
+    }
+  },
+  {
+    "kind": "SITE_STREAMED_FRAME",
+    "data": {
+      "project": "webkit",
+      "shell": {
+        "text": "",
+        "fontSize": 19.200001,
+        "sampled": []
+      },
+      "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+    }
+  }
+]
