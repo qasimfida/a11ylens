@@ -1,7 +1,7 @@
 # Lifecycle heap probe and deployment gate fix
 
 Status: PASS WITH NOTES
-Date: 2026-12-03. Baseline: `0cca6cb`; fixes `f6a8e2e` and `d692af2` on main.
+Date: 2026-12-03. Baseline: `0cca6cb`; fixes `f6a8e2e`, `d692af2` and `8b3dba4` on main.
 
 ## Summary
 
@@ -41,9 +41,16 @@ This is an unnumbered maintenance fix. Main was up to date after
   `gh run watch --exit-status`. Deployment needs both the audited build and
   successful CI. Failed, cancelled, skipped, mismatched, missing or unreadable CI
   cannot authorize deployment. Existing build/test/size/timing gates remain intact.
-- `tests/pages-gate.test.ts`: execute the real shell block with a mocked CLI,
-  validate its syntax and verify both deployment dependencies. Ten cases cover
-  success and fail-closed paths without credentials or network access.
+- `tests/pages-gate.test.ts`: execute the real shell block with mocked API
+  responses and actual jq filtering, validate its syntax and verify both
+  deployment dependencies. Thirteen cases cover completed/queued success,
+  wrong SHA/event/branch and fail-closed outcomes without credentials/network.
+- `8b3dba4`: the first hosted gate exposed a GitHub API discovery issue. The
+  server-side SHA query omitted queued CI even while the unfiltered recent-run
+  list contained it. Fetch recent CI workflow runs without those filters, then
+  match exact SHA, push event and main locally. Keep fail-closed watching.
+  Explicit Bash enables pipefail, and the JSON-backed regression includes the
+  queued response plus a newer, unrelated run.
 
 ## Diagnosis and evidence
 
@@ -79,7 +86,7 @@ adding large heap graphs to the repository.
 
 - Before each fix commit: `npm run lint`, `npm run typecheck` and relevant unit
   checks passed. `actionlint` accepted the updated workflow.
-- Trend and deployment-gate unit tests: **13 passed in two files**. The original
+- Trend and deployment-gate unit tests: **16 passed in two files**. The original
   failing samples remain a negative test, not an accepted noise tolerance.
 - `npx playwright test e2e/qa-heap.spec.ts --repeat-each=3 --workers=1`:
   **six passed, nine existing repeated capability skips, 55.5s**. Chromium and
@@ -97,7 +104,7 @@ adding large heap graphs to the repository.
   the detector as required. The separate 200-loop lifecycle check matched
   **9,800 listener additions/removals**, recorded zero residue in every loop,
   and restored the original DOM and adopted stylesheets.
-- `npm run verify` passed: **214 unit tests in 65 files**, seven performance-helper
+- `npm run verify` passed: **217 unit tests in 65 files**, seven performance-helper
   tests, lint/format, strict types, SSR imports, all builds, size-limit, publint
   and Are The Types Wrong. Core coverage: **98.63% lines / 97.96% branches**.
 - Full and runtime-only npm audit: **zero vulnerabilities**. No dependencies,
@@ -107,17 +114,28 @@ Evidence: [repeated probes](assets/heap-ci-fix/local-heap.json),
 [full Pixel run](assets/heap-ci-fix/pixel-suite.json),
 [dependency audit](assets/heap-ci-fix/dependency-audit.json).
 
-Hosted CI is assessed after pushing this report with the fixes; local results
-are not a claim that the hosted matrix has already completed. The final handoff
-must check the new CI and Pages runs rather than treating a queued run as passing.
+The first hosted fix run (`264c83d`) confirmed **both Node 20 and Node 22 Pixel
+jobs pass**, with zero primary slope/lower95 and the positive controls still at
+**+19.652282811 lower95**. The fetched
+[CI heap logs](assets/heap-ci-fix/ci-heap-passed.json) retain the real samples.
+That run's new Pages gate correctly blocked deployment because discovery failed;
+it is not described as a successful complete deployment.
+
+For H-4, the SHA-filtered workflow endpoint returned **zero runs**, while the
+unfiltered endpoint contained queued run **47117097263** for the same SHA. The
+corrected local filter found that exact run. See
+[discovery evidence](assets/heap-ci-fix/queued-discovery.json). This was a lookup
+problem, not a reason to accept unverified or different-SHA CI. The final handoff
+checks the next full CI and Pages runs after pushing this correction.
 
 ## Review findings and fixes
 
 | Severity | Finding                                                                                              | Fix                                                                                                                                       | Status                                               |
 | -------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
 | High     | H-1: heuristic V8 descriptor slack can trip the strict raw-heap trend gate by 12 bytes               | `f6a8e2e`: deterministic stackless-GC descriptor trimming, unchanged numerical gate, exact-failure unit case and actual-retention control | Fixed locally; full hosted verification follows push |
-| High     | H-2: Pages could deploy despite failing runtime CI                                                   | `d692af2`: same-SHA successful-CI prerequisite and fail-closed regression cases                                                           | Fixed; actionlint and ten gate cases pass            |
+| High     | H-2: Pages could deploy despite failing runtime CI                                                   | `d692af2`: same-SHA successful-CI prerequisite and fail-closed regression cases                                                           | Fixed; actionlint and thirteen gate cases pass       |
 | Medium   | Measurement instrumentation must not inject its selector engine halfway through the positive control | `f6a8e2e`: install helpers before warmup and perform selector assertions after both intervals; protocol exceptions fail explicitly        | Fixed before commit                                  |
+| High     | H-4: server-side SHA filtering omitted queued CI and blocked the new deployment gate                 | `8b3dba4`: discover recent runs and filter locally by SHA/event/main; queued JSON regression with real jq                                 | Fixed locally; next hosted run must confirm          |
 
 ## Audits
 
@@ -164,4 +182,6 @@ can deploy; no release token or manual bypass was added.
 ```text
 f6a8e2e Fix: Stabilize lifecycle heap measurements
 d692af2 Fix: Require successful CI before Pages deployment
+264c83d Docs: Record heap diagnosis and deployment safeguards
+8b3dba4 Fix: Discover queued CI runs before deployment
 ```

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "headSha": "264c83d98ceb6ee2b713ac8065d803af2ee24b43",
+  "filteredEndpointTotal": 0,
+  "unfilteredMatchingRuns": [
+    {
+      "id": 47117097263,
+      "head_sha": "264c83d98ceb6ee2b713ac8065d803af2ee24b43",
+      "head_branch": "main",
+      "event": "push",
+      "status": "queued"
+    }
+  ],
+  "gateFailure": "Run discovery exhausted 30 attempts although the queued CI run existed. Deployment was correctly blocked.",
+  "fix": "8b3dba4 lists recent CI workflow runs without server-side SHA/event filters, and matches SHA/event/main using jq before watching success."
+}
