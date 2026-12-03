@@ -2,8 +2,8 @@
 
 The identity uses **Paytone One** outlines for the lowercase **a11ylens** wordmark
 and the matching lowercase **l** monogram. Original lens corners frame the l.
-The wordmark l uses the primary orange rather than the darker link colour. Paytone One is not loaded as
-a runtime font: the logo is editable vector artwork.
+The wordmark l uses the primary teal rather than the darker link colour. The logo itself is editable vector artwork; only the website loads the local
+Paytone display font. Standalone widgets never request fonts.
 
 ## Single editable source
 
@@ -22,38 +22,37 @@ URLs and markup are rejected by the asset synchronisation helper.
 
 The source font is [Paytone One from Google Fonts](https://github.com/google/fonts/tree/main/ofl/paytoneone).
 Its original [OFL license](../reports/assets/a11ylens-concepts/licenses/paytoneone-OFL.txt)
-is retained with the concept provenance. Artwork contains outlines, not a shipped
-Paytone font file.
+is retained with the concept provenance. Artwork contains outlines; the separately licensed display font is website-only.
 
 ## Pairing and hierarchy
 
 | Use                    | Family               | Weight                |
 | ---------------------- | -------------------- | --------------------- |
 | Logo and monogram      | Paytone One outlines | Original regular face |
-| Website hero headings  | DM Sans              | 500                   |
-| Section headings       | DM Sans              | 600                   |
-| Navigation and actions | DM Sans              | 600                   |
-| Reading text           | DM Sans              | 400                   |
+| Website hero headings  | Paytone One          | 400                   |
+| Section headings       | Paytone One          | 400                   |
+| Navigation and actions | Plus Jakarta Sans    | 600                   |
+| Reading text           | Plus Jakarta Sans    | 400                   |
 | Code                   | Native UI monospace  | Inherited code weight |
 
-The site uses a local variable DM Sans WOFF2 and its OFL notice.
+The site uses a local variable Plus Jakarta Sans WOFF2 and its OFL notice.
 The hosted popup uses the same already-loaded font through the CSS custom property
 below. Standalone widgets use native system fonts by default and fetch no fonts.
 A site owner can opt into a font that they have already loaded:
 
 ```css
 [data-accessiblit-host] {
-  --accessiblit-font-family: 'DM Sans', Arial, sans-serif;
+  --accessiblit-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
 }
 ```
 
 This does not add a JavaScript option or bundle a font. Visitor preferences,
 forced colours, reduced motion and page-level readability controls keep priority.
-The wordmark l and lens corners use the website primary orange, including the
+The wordmark l and lens corners use the website primary teal, including the
 footer and popup wordmark. Other letters use currentColor. Page colour features,
 forced colours and print retain their stronger palette overrides. Functional
-launcher/emblem marks retain contrasting ink against orange; the standalone
-monogram is orange and the favicon uses orange against cocoa.
+launcher/emblem marks retain white ink against teal in light mode; the standalone
+monogram and favicon use teal against quiet ivory.
 
 ## Regenerate assets
 
@@ -83,18 +82,19 @@ shortcuts intact when changing branding.
 
 ## Compatibility
 
-The public product name is a11ylens. Existing `A11yLens` globals, types,
-`A11yLensWidget`, `useA11yLens`, package paths, repository/site URLs,
-selectors and `accessiblit:v1` remain stable. The owner-preloaded dyslexia face
-remains named `A11yLensDyslexia`. Historical reports retain their original
-branding as evidence of the build that was tested.
+The public product name is a11ylens. New integrations use `@widgets/a11ylens`,
+`A11yLens`, `A11yLensWidget` and `useA11yLens`. Legacy exported type and React
+helper names remain aliases. Private selectors, events and the single
+`accessiblit:v1` storage key remain stable, preserving visitor preferences.
+Repository/site URLs stay unchanged. The owner-preloaded dyslexia face is named
+`A11yLensDyslexia`. Historical reports retain the identity actually tested.
 
 ## Reading-font provenance
 
 Website display headings use Paytone One (400); reading text, navigation and
 controls use Plus Jakarta Sans (400–800). Both are self-hosted Latin subsets
 with font-display: swap and font preloads. Standalone widgets never fetch fonts.
-The former DM Sans binary is removed. Code keeps its native monospace stack.
+The former Plus Jakarta Sans binary is removed. Code keeps its native monospace stack.
 
 Official sources: [Plus Jakarta Sans](https://github.com/google/fonts/tree/main/ofl/plusjakartasans)
 and [Paytone One](https://github.com/google/fonts/tree/main/ofl/paytoneone).

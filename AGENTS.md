@@ -1,4 +1,4 @@
-# AGENTS.md — A11yLens (accessibility personalisation widget)
+# AGENTS.md — a11ylens (accessibility personalisation widget)
 
 > Read this whole file at the start of every session. Every phase prompt assumes it. If a prompt and this file disagree, this file wins, and you must say so in the report.
 
