@@ -25,16 +25,19 @@ describe('Pages requires successful CI for its exact commit', () => {
     ).not.toThrow();
     const deploy = workflow.split('\n  deploy:\n')[1]!;
     expect(deploy).toMatch(/needs: \[build, ci\]/);
-    expect(deploy).not.toMatch(/if:.*(?:always|failure|cancelled)\(/);
+    expect(deploy).not.toMatch(/^ {4}if:/m);
   });
 
   for (const scenario of [
     'success',
+    'queued-success',
     'failure',
     'cancelled',
     'skipped',
     'timed-out',
     'wrong-sha',
+    'wrong-event',
+    'wrong-run-branch',
     'missing',
     'other-branch',
     'api-error',
@@ -43,22 +46,41 @@ describe('Pages requires successful CI for its exact commit', () => {
       const folder = mkdtempSync(join(tmpdir(), 'a11ylens-ci-gate-'));
       folders.push(folder);
       const log = join(folder, 'calls.txt');
+      const sha = 'a'.repeat(40);
+      const candidate = {
+        id: 42,
+        head_sha: scenario === 'wrong-sha' ? 'b'.repeat(40) : sha,
+        event: scenario === 'wrong-event' ? 'pull_request' : 'push',
+        head_branch: scenario === 'wrong-run-branch' ? 'other' : 'main',
+        status: scenario === 'queued-success' ? 'queued' : 'completed',
+      };
+      const response = join(folder, 'response.json');
+      writeFileSync(
+        response,
+        JSON.stringify({
+          workflow_runs:
+            scenario === 'missing'
+              ? []
+              : [{ ...candidate, id: 99, head_sha: 'c'.repeat(40) }, candidate],
+        }),
+      );
       writeFileSync(
         join(folder, 'gh'),
-        `#!/usr/bin/env node
-const fs = require('node:fs');
-const args = process.argv.slice(2), scenario = process.env.GATE_CASE;
-fs.appendFileSync(process.env.GATE_LOG, args.join(' ') + '\\n');
-if (args[0] === 'api') {
-  if (!args.includes('head_sha=' + process.env.GITHUB_SHA) ||
-      !args.includes('event=push') || !args.includes('GET')) process.exit(9);
-  if (scenario === 'api-error') process.exit(1);
-  if (scenario !== 'missing')
-    console.log('42\\t' + (scenario === 'wrong-sha' ? 'wrong' : process.env.GITHUB_SHA));
-} else if (args[0] === 'run' && args[1] === 'watch') {
-  if (!args.includes('--exit-status') || !args.includes('--repo')) process.exit(9);
-  process.exit(['failure', 'cancelled', 'skipped', 'timed-out'].includes(scenario) ? 1 : 0);
-} else process.exit(9);
+        `#!/bin/sh
+printf '%s\\n' "$*" >> "$GATE_LOG"
+case "$1" in
+  api)
+    [ "$GATE_CASE" != 'api-error' ] || exit 1
+    cat "$GATE_RESPONSE"
+    ;;
+  run)
+    case "$GATE_CASE" in
+      failure|cancelled|skipped|timed-out) exit 1 ;;
+      *) exit 0 ;;
+    esac
+    ;;
+  *) exit 9 ;;
+esac
 `,
         { mode: 0o755 },
       );
@@ -71,21 +93,35 @@ if (args[0] === 'api') {
         env: {
           PATH: folder + delimiter + process.env.PATH,
           GITHUB_REPOSITORY: 'owner/project',
-          GITHUB_SHA: 'a'.repeat(40),
+          GITHUB_SHA: sha,
           GITHUB_REF:
             scenario === 'other-branch'
               ? 'refs/heads/other'
               : 'refs/heads/main',
           GATE_CASE: scenario,
           GATE_LOG: log,
+          GATE_RESPONSE: response,
         },
       });
       expect(result.error).toBeUndefined();
-      expect(result.status).toBe(scenario === 'success' ? 0 : 1);
+      const success = ['success', 'queued-success'].includes(scenario);
+      expect(result.status).toBe(success ? 0 : 1);
       const calls =
         scenario === 'other-branch' ? '' : readFileSync(log, 'utf8');
+      expect(calls).not.toContain('head_sha=');
+      if (success) {
+        expect(calls).toContain('run watch 42');
+        expect(calls).toContain('--exit-status');
+      }
       if (
-        ['wrong-sha', 'missing', 'other-branch', 'api-error'].includes(scenario)
+        [
+          'wrong-sha',
+          'wrong-event',
+          'wrong-run-branch',
+          'missing',
+          'other-branch',
+          'api-error',
+        ].includes(scenario)
       )
         expect(calls).not.toContain('run watch');
     });

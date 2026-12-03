@@ -33,6 +33,7 @@ jobs:
       actions: read
     steps:
       - name: Wait for the matching CI run
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -42,9 +43,12 @@ jobs:
           fi
           # Run discovery can race the push event; this does not retry failed tests.
           for task_ci_attempt in {1..30}; do
+            # GitHub's server-side SHA filter can omit queued runs. Match the
+            # unfiltered recent workflow runs locally, including queued CI.
             task_ci_result="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs" \
-              --method GET -f head_sha="$GITHUB_SHA" -f event=push \
-              --jq '(.workflow_runs[0] // empty) | [.id, .head_sha] | @tsv')"
+              --method GET -f per_page=100 | \
+              jq -r --arg sha "$GITHUB_SHA" \
+                'first(.workflow_runs[] | select(.head_sha == $sha and .event == "push" and .head_branch == "main")) | [.id, .head_sha] | @tsv')"
             IFS=$'\t' read -r task_ci_run task_ci_sha <<< "$task_ci_result"
             if [ -n "$task_ci_run" ]; then
               if [ "$task_ci_sha" != "$GITHUB_SHA" ]; then
