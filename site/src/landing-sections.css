@@ -21,7 +21,7 @@
   margin-block-end: 0;
 }
 .deep-card {
-  background: #452b17;
+  background: #223a30;
   color: #fff;
 }
 .aqua-card {
@@ -61,15 +61,15 @@ summary:hover {
   align-items: center;
   justify-content: center;
   padding: 3rem;
-  background: #130b06;
+  background: #09100d;
 }
 .focus-scene {
   position: relative;
   inline-size: min(100%, 26rem);
   padding: 2rem;
-  background: #d5c1aa;
+  background: #b5cac1;
   border-radius: 1rem;
-  color: #442d1b;
+  color: #17342d;
 }
 .scene-label {
   display: block;
@@ -80,7 +80,7 @@ summary:hover {
   border-radius: 0.8rem;
   padding: 1.5rem;
   background: #fff;
-  box-shadow: 0 20px 40px #422e1d33;
+  box-shadow: 0 20px 40px #26393133;
 }
 .scene-kicker {
   font-size: 0.7rem;
@@ -95,7 +95,7 @@ summary:hover {
 .scene-rule {
   display: block;
   block-size: 0.4rem;
-  background: #e3d5c6;
+  background: #cddcd6;
   margin-block: 0.6rem;
 }
 .scene-rule.short {
@@ -105,11 +105,11 @@ summary:hover {
   display: inline-block;
   padding: 0.5rem 0.8rem;
   margin-block-start: 1.5rem;
-  border: 3px solid #af4d1c;
+  border: 3px solid #236d60;
   outline: 3px solid #fff;
   outline-offset: 2px;
   border-radius: 0.5rem;
-  background: #442d1b;
+  background: #17342d;
   color: #fff;
   font-size: 0.85rem;
 }
@@ -118,7 +118,7 @@ summary:hover {
   inline-size: fit-content;
   margin-block-start: 1.5rem;
   margin-inline-start: auto;
-  background: #af4d1c;
+  background: #236d60;
   color: #fff;
   border-radius: 0.5rem;
   padding: 0.4rem 1.25rem;
@@ -209,12 +209,12 @@ summary:hover {
   font-size: 0.95rem;
 }
 .privacy-section {
-  background: #130b06;
+  background: #09100d;
   color: #fff;
   padding-block: 6rem;
 }
 .privacy-section .eyebrow {
-  color: #efd1b4;
+  color: #c3e0d4;
 }
 .privacy-visual {
   text-align: center;

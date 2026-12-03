@@ -71,7 +71,7 @@
     border: 1px solid var(--border);
     border-radius: 16px;
     background: var(--surface);
-    box-shadow: 0 12px 30px #3520171a;
+    box-shadow: 0 12px 30px #17342d1a;
   }
   .site-header .mobile-menu nav a {
     min-block-size: 44px;

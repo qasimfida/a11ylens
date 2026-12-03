@@ -5,7 +5,7 @@ import type { placeUI } from './placement';
 
 /** Panel rules are installed synchronously on first open, before exposing the dialog. */
 export const UI_CSS = `${LAUNCHER_CSS}
-.accessiblit-panel { display:flex; flex-direction:column; padding:0; border:1px solid var(--ui-border); border-radius:24px; box-shadow:0 16px 48px #30211626; overflow:hidden; }
+.accessiblit-panel { display:flex; flex-direction:column; padding:0; border:1px solid var(--ui-border); border-radius:24px; box-shadow:0 16px 48px #1d2a2426; overflow:hidden; }
 .accessiblit-header { flex:none; display:grid; grid-template-columns:32px minmax(0,1fr) 44px; gap:2px 8px; padding:12px; color:var(--ui-ink); background:var(--ui-body); border-block-end:1px solid var(--ui-border); }
 .accessiblit-emblem { grid-column:1; grid-row:1/3; display:flex; align-items:center; justify-content:center; inline-size:32px; block-size:32px; border:1px solid transparent; border-radius:12px; color:var(--ui-accent-ink); background:var(--ui-accent); }
 .accessiblit-emblem svg { inline-size:24px; block-size:24px; }

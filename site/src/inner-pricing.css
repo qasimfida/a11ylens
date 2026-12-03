@@ -4,20 +4,20 @@
   gap: 3rem;
   padding: clamp(1.5rem, 5vw, 4rem);
   border-radius: 24px;
-  background: #ffe9d8;
-  color: #352017;
+  background: #e5f2ed;
+  color: #17342d;
   align-items: center;
 }
 .donate-button {
-  background: #352017;
+  background: #17342d;
   color: white;
-  border: 1px solid #352017;
+  border: 1px solid #17342d;
   min-block-size: 48px;
   padding: 0.75rem 2rem;
   cursor: help;
 }
 .donate-button[aria-disabled='true']:hover {
-  background: #352017;
+  background: #17342d;
   color: white;
   transform: none;
 }

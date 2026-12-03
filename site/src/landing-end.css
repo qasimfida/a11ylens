@@ -47,12 +47,12 @@
   padding-block: 4rem;
 }
 .marketing-footer {
-  background: #130b06;
-  color: #ecdccd;
+  background: #09100d;
+  color: #d5e4de;
   padding-block: 4rem 2rem;
 }
 .marketing-footer a {
-  color: #ecdccd;
+  color: #d5e4de;
 }
 .marketing-footer .brand {
   color: #fff;
@@ -80,7 +80,7 @@
   text-decoration: underline;
 }
 .footer-bottom {
-  border-block-start: 1px solid #8f6847;
+  border-block-start: 1px solid #597d6e;
   margin-block-start: 3rem;
   padding-block-start: 1.5rem;
   display: flex;
@@ -90,15 +90,15 @@
   font-size: 0.8rem;
 }
 :root {
-  --cream: #fff5e9;
-  --hero-glow: #ffead4;
-  --aqua: #f2ece5;
+  --cream: #f8faf7;
+  --hero-glow: #e3efe5;
+  --aqua: #e8efec;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --cream: #312115;
-    --hero-glow: #513824;
-    --aqua: #4a3523;
+    --cream: #1c2a24;
+    --hero-glow: #2f463c;
+    --aqua: #2d4038;
   }
 }
 @media (max-width: 64rem) {

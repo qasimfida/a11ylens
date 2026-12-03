@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import { loadSite, siteMetrics } from './helpers';
 import { uiEvidence } from '../helpers/ui-evidence';
 
-test('renders the matching orange in sRGB and Display P3', async ({
+test('renders the matching teal in sRGB and Display P3', async ({
   page,
   browserName,
 }) => {
@@ -14,15 +14,15 @@ test('renders the matching orange in sRGB and Display P3', async ({
     name: 'Open accessibility options',
   });
   for (const [gamut, fill] of [
-    ['srgb', 'rgb(255, 127, 0)'],
-    ['p3', 'color(display-p3 0.937 0.5254 0.196)'],
+    ['srgb', 'rgb(35, 109, 96)'],
+    ['p3', 'rgb(35, 109, 96)'],
   ] as const) {
     await session.send('Emulation.setEmulatedMedia', {
       features: [{ name: 'color-gamut', value: gamut }],
     });
     await expect(action).toHaveCSS('background-color', fill);
     await expect(launcher).toHaveCSS('background-color', fill);
-    await expect(action).toHaveCSS('color', 'rgb(53, 32, 23)');
+    await expect(action).toHaveCSS('color', 'rgb(255, 255, 255)');
     expect(
       (await siteMetrics(page)).minimumTextContrast,
     ).toBeGreaterThanOrEqual(4.5);
@@ -107,7 +107,7 @@ test('hosted demo stays light with the brand under a dark OS', async ({
   await loadSite(page, '', 'dark');
   await expect(page.locator('body')).toHaveCSS(
     'background-color',
-    'rgb(255, 245, 233)',
+    'rgb(248, 250, 247)',
   );
   await expect(page.locator('h1')).toHaveCSS('font-weight', '400');
   await page.keyboard.press('Alt+KeyA');

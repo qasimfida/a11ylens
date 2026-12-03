@@ -52,11 +52,11 @@ button {
 }
 @media (prefers-color-scheme: light) and (forced-colors: none) {
   :root {
-    --accent: #783611;
-    --accent-hover: #ffad63;
+    --accent: #236d60;
+    --accent-hover: #19584d;
     --background: #ffffff;
-    --soft: #f9f6f3;
-    --ink: #442d1b;
-    --muted: #684b3a;
+    --soft: #f4f8f6;
+    --ink: #17342d;
+    --muted: #536860;
   }
 }

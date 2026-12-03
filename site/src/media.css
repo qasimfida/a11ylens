@@ -1,15 +1,15 @@
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #20160d;
-    --surface: #312115;
-    --soft: #3e2b1c;
-    --ink: #f9f3ed;
-    --muted: #dccbb9;
-    --accent: #ffb274;
+    --background: #121b17;
+    --surface: #1c2a24;
+    --soft: #24352e;
+    --ink: #f0f6f3;
+    --muted: #c2d3cc;
+    --accent: #a6d7c4;
     --accent-fill: var(--accent);
-    --accent-ink: #20160d;
-    --accent-hover: #f5d8bc;
-    --border: #b5916a;
+    --accent-ink: #121b17;
+    --accent-hover: #cce5db;
+    --border: #7da293;
   }
 }
 @media (prefers-reduced-motion: reduce) {

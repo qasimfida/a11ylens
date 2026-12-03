@@ -16,7 +16,7 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background-image: radial-gradient(#91694721 0.7px, transparent 0.7px);
+  background-image: radial-gradient(#5a7e6f21 0.7px, transparent 0.7px);
   background-size: 18px 18px;
   mask-image: linear-gradient(110deg, #0008, transparent 45%, #0005);
 }
@@ -30,11 +30,11 @@
   aspect-ratio: 1;
   inset-inline-end: -20%;
   inset-block-start: 48px;
-  border: 1px solid #91694721;
+  border: 1px solid #5a7e6f21;
   border-radius: 50%;
   box-shadow:
-    0 0 0 40px #91694708,
-    0 0 0 80px #91694706;
+    0 0 0 40px #5a7e6f08,
+    0 0 0 80px #5a7e6f06;
 }
 @media (forced-colors: active), print {
   .product-hero::before,

@@ -91,7 +91,7 @@
   gap: 2.5rem;
 }
 .page-install .on-this-page {
-  border: 1px solid #e8dcd0;
+  border: 1px solid #d6e2dd;
   background: var(--surface);
   border-radius: 16px;
   padding: 0.75rem;
@@ -116,7 +116,7 @@
 .docs-start {
   padding: clamp(1.25rem, 3vw, 2rem);
   margin-block: 0 1.5rem;
-  border: 1px solid #e8dcd0;
+  border: 1px solid #d6e2dd;
   border-radius: 20px;
   background: var(--surface);
 }
@@ -149,11 +149,11 @@
 }
 .code-sample {
   margin: 1.5rem 0;
-  border: 1px solid #59412c;
+  border: 1px solid #374e44;
   border-radius: 12px;
   overflow: hidden;
-  background: #352017;
-  color: #fbefe4;
+  background: #17342d;
+  color: #ebf4f0;
 }
 .code-sample figcaption {
   display: flex;
@@ -161,7 +161,7 @@
   justify-content: space-between;
   gap: 0.5rem;
   padding: 0.75rem 1rem;
-  border-block-end: 1px solid #7c5a3d;
+  border-block-end: 1px solid #4d6c5f;
   font-size: 0.875rem;
   font-weight: 600;
 }

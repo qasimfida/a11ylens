@@ -14,22 +14,22 @@
   justify-content: space-between;
   margin: 0;
   block-size: 360px;
-  color: #352017;
+  color: #17342d;
 }
 .mosaic-lime {
-  background: #ffd09e;
+  background: #bfded1;
   block-size: 420px;
 }
 .mosaic-pink {
-  background: #f8ddc9;
+  background: #d7eae2;
   block-size: 340px;
 }
 .mosaic-aqua {
-  background: #ffe9d8;
+  background: #e5f2ed;
   block-size: 340px;
 }
 .mosaic-navy {
-  background: #422a17;
+  background: #22372e;
   color: #ffffff;
   block-size: 420px;
 }
@@ -78,7 +78,7 @@
   display: block;
   inline-size: 5rem;
   block-size: 5rem;
-  border: 2px solid #ffd09e;
+  border: 2px solid #bfded1;
   border-radius: 50%;
   box-shadow: 0 0 0 12px #ffffff15;
   align-self: end;

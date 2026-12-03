@@ -4,18 +4,18 @@
     color-scheme: light;
     --background: #ffffff;
     --surface: #ffffff;
-    --soft: #fbecdb;
-    --cream: #fff5e9;
-    --aqua: #fae5d0;
-    --hero-glow: #ffead4;
-    --ink: #352017;
-    --muted: #684b3a;
-    --accent: #783611;
-    --accent-fill: var(--brand-orange);
-    --accent-ink: #352017;
-    --accent-hover: #ffad63;
+    --soft: #eaf2eb;
+    --cream: #f8faf7;
+    --aqua: #dcebe2;
+    --hero-glow: #e3efe5;
+    --ink: #17342d;
+    --muted: #536860;
+    --accent: #236d60;
+    --accent-fill: var(--brand-primary);
+    --accent-ink: #ffffff;
+    --accent-hover: #19584d;
     --accent-hover-ink: var(--accent-ink);
-    --border: #95745f;
+    --border: #71867e;
   }
 }
 .site-header,

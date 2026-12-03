@@ -1,8 +1,8 @@
 /** Shared launcher foundation and system appearance are sufficient before the panel opens. */
 export const LAUNCHER_CSS = `
 .accessiblit-surface {
-  all:initial; --ui-bg:light-dark(#ffffff,#332118); --ui-ink:light-dark(#352017,#fff6ee); --ui-muted:light-dark(#684b3a,#e4cdbc); --ui-border:light-dark(#95745f,#ba9b85);
-  --ui-quiet:light-dark(#fbecdb,#473126); --ui-body:light-dark(#fff5e9,#2a1a12); --ui-accent:light-dark(#ff7f00,#ffb274); --ui-accent-ink:#352017; --ui-focus:light-dark(#783611,#ffb274);
+  all:initial; --ui-bg:light-dark(#ffffff,#142925); --ui-ink:light-dark(#17342d,#eff6f1); --ui-muted:light-dark(#536860,#b8cfc6); --ui-border:light-dark(#71867e,#6e998b);
+  --ui-quiet:light-dark(#eaf2eb,#223e35); --ui-body:light-dark(#f8faf7,#10221e); --ui-accent:light-dark(#236d60,#a6d7c4); --ui-accent-ink:light-dark(#ffffff,#142925); --ui-focus:light-dark(#236d60,#a6d7c4);
   position:fixed; display:block; box-sizing:border-box; margin:0; padding:0;
   color:var(--ui-ink); background:var(--ui-bg); font:16px/1.5 var(--accessiblit-font-family,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);
   color-scheme:var(--accessiblit-color-scheme,light dark); text-align:start; letter-spacing:normal; word-spacing:normal; text-transform:none; text-indent:0;
@@ -20,15 +20,13 @@ export const LAUNCHER_CSS = `
 .accessiblit-surface button[aria-disabled=true] { color:var(--ui-muted); background:var(--ui-quiet); cursor:default; }
 .accessiblit-launcher {
   display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid transparent;
-  border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #30211633; cursor:pointer;
+  border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #1d2a2433; cursor:pointer;
 }
 .accessiblit-launcher svg { display:block; flex:none; }
 @media (prefers-reduced-motion:reduce) {
   .accessiblit-surface, .accessiblit-surface * { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
 }
-@supports (color: color(display-p3 0.937 0.5254 0.196)) {
-  @media (color-gamut:p3) { .accessiblit-surface { --ui-accent:light-dark(color(display-p3 0.937 0.5254 0.196),#ffb274); } }
-}
+
 @media (forced-colors:active) {
   .accessiblit-surface { --ui-bg:Canvas; --ui-ink:CanvasText; --ui-muted:CanvasText; --ui-border:CanvasText; --ui-quiet:Canvas; --ui-body:Canvas; --ui-accent:CanvasText; --ui-accent-ink:Canvas; --ui-focus:CanvasText; color-scheme:light dark; forced-color-adjust:auto; box-shadow:none; }
   .accessiblit-surface button, .accessiblit-launcher { background:Canvas; color:CanvasText; border-color:CanvasText; }

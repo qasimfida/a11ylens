@@ -1,7 +1,7 @@
 /* Letterforms are outlines; no logo font or extra runtime request is needed. */
 .brand {
   color: var(--ink);
-  --a11ylens-accent: var(--brand-orange);
+  --a11ylens-accent: var(--brand-primary);
   gap: 0;
 }
 .brand .a11ylens-wordmark,
@@ -22,7 +22,7 @@
 }
 .marketing-footer .brand {
   color: inherit;
-  --a11ylens-accent: var(--brand-orange);
+  --a11ylens-accent: var(--brand-primary);
 }
 @media (forced-colors: active) {
   .brand,
@@ -41,5 +41,20 @@
   .brand,
   .marketing-footer .brand {
     --a11ylens-accent: currentColor;
+  }
+}
+
+@media (forced-colors: none) {
+  .marketing-footer {
+    background: var(--soft);
+    color: var(--ink);
+  }
+  .marketing-footer a,
+  .marketing-footer .brand,
+  .marketing-footer .footer-grid h2 {
+    color: var(--ink);
+  }
+  .marketing-footer :focus-visible {
+    outline-color: var(--accent);
   }
 }
