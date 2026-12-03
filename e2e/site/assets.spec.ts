@@ -7,7 +7,7 @@ test('local editorial media and typography load with their real content types', 
 }) => {
   const errors = await loadSite(page, '');
   for (const [path, mime] of [
-    ['fonts/manrope-latin.woff2', 'font/woff2'],
+    ['fonts/dm-sans-latin.woff2', 'font/woff2'],
     ['images/editorial-demo.webp', 'image/webp'],
     ['images/toolkit-white.webp', 'image/webp'],
   ]) {
@@ -17,7 +17,14 @@ test('local editorial media and typography load with their real content types', 
   }
   await page.evaluate(() => document.fonts.ready);
   expect(
-    await page.evaluate(() => document.fonts.check('500 48px Manrope')),
+    await page.evaluate(() =>
+      Array.from(document.fonts)
+        .filter((face) => face.family.replace(/["']/g, '') === 'DM Sans')
+        .map((face) => face.status),
+    ),
+  ).toEqual(['loaded']);
+  expect(
+    await page.evaluate(() => document.fonts.check('500 48px "DM Sans"')),
   ).toBe(true);
   expect(errors).toEqual([]);
 });

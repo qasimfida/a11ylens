@@ -12,6 +12,11 @@ test('all routes use the chosen outline wordmark and matching favicon', async ({
 }) => {
   for (const route of SITE_PAGES) {
     await page.goto(route || './');
+    expect(
+      await page
+        .locator('main')
+        .evaluate((e) => getComputedStyle(e).fontFamily),
+    ).toContain('DM Sans');
     await expect(page).toHaveTitle(new RegExp(BRAND_NAME));
     await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute(
       'content',
@@ -34,7 +39,7 @@ test('all routes use the chosen outline wordmark and matching favicon', async ({
   expect(icon).toContain('<title>a11ylens</title>');
 });
 
-test('reading text and the hosted widget share the local Manrope pairing', async ({
+test('reading text and the hosted widget share the local DM Sans pairing', async ({
   page,
 }) => {
   await page.goto('./');
@@ -42,9 +47,9 @@ test('reading text and the hosted widget share the local Manrope pairing', async
   await expect(page.locator('h1')).toHaveCSS('font-weight', '500');
   expect(
     await page.locator('h1').evaluate((e) => getComputedStyle(e).fontFamily),
-  ).toContain('Manrope');
+  ).toContain('DM Sans');
   expect(
-    await page.evaluate(() => document.fonts.check('600 32px Manrope')),
+    await page.evaluate(() => document.fonts.check('600 32px "DM Sans"')),
   ).toBe(true);
   await page
     .getByRole('button', { name: 'Open accessibility options', exact: true })
@@ -53,7 +58,7 @@ test('reading text and the hosted widget share the local Manrope pairing', async
     await page
       .getByRole('dialog')
       .evaluate((e) => getComputedStyle(e).fontFamily),
-  ).toContain('Manrope');
+  ).toContain('DM Sans');
   await expect(
     page.getByRole('dialog').locator('.accessiblit-brand'),
   ).toHaveText('a11ylens');
