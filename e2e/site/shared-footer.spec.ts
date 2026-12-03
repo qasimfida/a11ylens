@@ -4,6 +4,7 @@ import { SITE_PAGES } from './helpers';
 test('every route renders the same footer with working framework destinations', async ({
   page,
   request,
+  baseURL,
 }) => {
   let previous: string | undefined;
   for (const path of SITE_PAGES) {
@@ -45,7 +46,11 @@ test('every route renders the same footer with working framework destinations', 
     ]) {
       const link = integrations.getByRole('link', { name, exact: true });
       const href = await link.getAttribute('href');
-      expect(href).toMatch(/\/accessibility\/install\/#/);
+      const destination = new URL(href!, page.url());
+      const installation = new URL('install/', baseURL!);
+      expect(destination.origin).toBe(installation.origin);
+      expect(destination.pathname).toBe(installation.pathname);
+      expect(destination.hash).toMatch(/^#[a-z-]+$/);
       const response = await request.get(href!);
       expect(response.ok()).toBe(true);
     }
