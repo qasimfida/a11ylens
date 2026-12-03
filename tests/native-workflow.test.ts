@@ -123,3 +123,10 @@ it('cancels superseded runs without changing the deployment verification gate', 
   expect(pages.jobs.deploy.needs).toEqual(['build', 'ci']);
   expect(pages.jobs.deploy.if).toBeUndefined();
 });
+
+it('starts a fresh Pages validation when the CI definition is fixed', () => {
+  const pages = parse(readFileSync('.github/workflows/pages.yml', 'utf8')) as {
+    on: { push: { paths: string[] } };
+  };
+  expect(pages.on.push.paths).toContain('.github/workflows/ci.yml');
+});
