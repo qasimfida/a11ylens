@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-03",
+  "result": "6 passed, 9 existing capability skips (55.5s)",
+  "repeatEach": 3,
+  "retries": 0,
+  "notes": [
+    "Each Chromium/Pixel repetition retains the full original 1000 warmups and 200-cycle six-checkpoint probe.",
+    "Positive control adds another 200 cycles, retaining ordinary JS objects rather than instances or DOM nodes.",
+    "Firefox/WebKit/iPhone precise CDP heap skips remain unchanged; their lifecycle/listener tests are still required."
+  ],
+  "rows": [
+    {
+      "project": "chromium",
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    },
+    {
+      "project": "chromium",
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    },
+    {
+      "project": "chromium",
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    },
+    {
+      "project": "pixel",
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    },
+    {
+      "project": "pixel",
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    },
+    {
+      "project": "pixel",
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    }
+  ],
+  "positiveControls": [
+    {
+      "project": "chromium",
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1844292,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1845088,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1845960,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1846948,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1847588,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 23.17142857142857,
+      "standardError": 1.2675006205636556,
+      "lower95": 19.652282810967712
+    },
+    {
+      "project": "chromium",
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1844292,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1845088,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1845960,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1846948,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1847588,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 23.17142857142857,
+      "standardError": 1.2675006205636556,
+      "lower95": 19.652282810967712
+    },
+    {
+      "project": "chromium",
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1842868,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1844292,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1845088,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1845960,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1846948,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1847588,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 23.17142857142857,
+      "standardError": 1.2675006205636556,
+      "lower95": 19.652282810967712
+    },
+    {
+      "project": "pixel",
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1870420,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1871216,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1872088,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1873076,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1873716,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 23.17142857142857,
+      "standardError": 1.2675006205636556,
+      "lower95": 19.652282810967712
+    },
+    {
+      "project": "pixel",
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1870420,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1871216,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1872088,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1873076,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1873716,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 23.17142857142857,
+      "standardError": 1.2675006205636556,
+      "lower95": 19.652282810967712
+    },
+    {
+      "project": "pixel",
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1868996,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1870420,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1871216,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1872088,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1873076,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1873716,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 23.17142857142857,
+      "standardError": 1.2675006205636556,
+      "lower95": 19.652282810967712
+    }
+  ]
+}

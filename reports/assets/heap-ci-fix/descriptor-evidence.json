@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "source": "Local heap snapshots from the same pinned Playwright Chromium build",
+  "observations": [
+    {
+      "capture": "live-25.heapsnapshot",
+      "sha256": "33751c4fff903c7b3d4f753a717e80a76af60378c6cef3b248618ac5db6c4406",
+      "descriptors": [
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 40,
+          "keys": ["length"]
+        },
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 28,
+          "keys": ["length"]
+        }
+      ]
+    },
+    {
+      "capture": "live-30.heapsnapshot",
+      "sha256": "9864b86406187b54843680b9bcea5e70f8601f37f10939141c5459815b55a02d",
+      "descriptors": [
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 28,
+          "keys": ["length"]
+        },
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 28,
+          "keys": ["length"]
+        }
+      ]
+    },
+    {
+      "capture": "trim0-after.heapsnapshot",
+      "sha256": "1928fe53dee6e8dfa42175189726c18da9208fc1125de002e29fb009c0a142e8",
+      "descriptors": [
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 28,
+          "keys": ["length"]
+        },
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 28,
+          "keys": ["length"]
+        }
+      ]
+    },
+    {
+      "capture": "trim2-after.heapsnapshot",
+      "sha256": "527d452a6ddfca42a2b6f8fb7050e744eecbefa60f64113101fe0ff4d573a091",
+      "descriptors": [
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 28,
+          "keys": ["length"]
+        },
+        {
+          "owner": "NativeContext -> js_array_packed_elements_map -> descriptors",
+          "selfSizeBytes": 28,
+          "keys": ["length"]
+        }
+      ]
+    }
+  ],
+  "v8FlagSource": "https://github.com/v8/v8/blob/main/src/flags/flag-definitions.h",
+  "gcTrimSource": "https://github.com/v8/v8/blob/main/src/heap/mark-compact.cc",
+  "note": "Raw snapshots are diagnostic temporary files, not committed project artifacts. The same Array length descriptor has 28 or 40 bytes without a new logical property."
+}

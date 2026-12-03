@@ -1,0 +1,908 @@
+{
+  "date": "2026-12-03",
+  "cpuThrottle": 4,
+  "notes": [
+    "Profiling only; heap snapshots are not part of the acceptance measurement.",
+    "Control rows use a no-op lifecycle and the same measurement plumbing.",
+    "An additional GC pass did not remove the 12-byte fluctuation.",
+    "With stress-descriptor-array-trimming, the two real-widget runs were flat."
+  ],
+  "runs": {
+    "profile": [
+      {
+        "run": 0,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1973248,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1973248,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 1,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1973068,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      }
+    ],
+    "profile-live": [
+      {
+        "run": 0,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1974472,
+            "liveBytes": 1579496,
+            "numberBytes": 264,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1974460,
+            "liveBytes": 1579484,
+            "numberBytes": 264,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1974460,
+            "liveBytes": 1579484,
+            "numberBytes": 264,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1974460,
+            "liveBytes": 1579484,
+            "numberBytes": 264,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1974460,
+            "liveBytes": 1579484,
+            "numberBytes": 264,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1974460,
+            "liveBytes": 1579484,
+            "numberBytes": 264,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 1,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1430536,
+            "liveBytes": 1074860,
+            "numberBytes": 252,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1430536,
+            "liveBytes": 1074860,
+            "numberBytes": 252,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1430536,
+            "liveBytes": 1074860,
+            "numberBytes": 252,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1430536,
+            "liveBytes": 1074860,
+            "numberBytes": 252,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1430536,
+            "liveBytes": 1074860,
+            "numberBytes": 252,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1430536,
+            "liveBytes": 1074860,
+            "numberBytes": 252,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      }
+    ],
+    "profile-threeGC": [
+      {
+        "run": 0,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1973248,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1973248,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 1,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1435464,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1435464,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1435464,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1435464,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1435464,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1435464,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1973212,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 4,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1973292,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1973304,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1973292,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1973292,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1973292,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1973292,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 5,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      }
+    ],
+    "profile-trim": [
+      {
+        "run": 0,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1973236,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 1,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "control": false,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1973200,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "control": true,
+        "rows": [
+          {
+            "cycles": 0,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 40,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 80,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 120,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 160,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          },
+          {
+            "cycles": 200,
+            "bytes": 1430536,
+            "retained": 0,
+            "documents": 1,
+            "nodes": 38,
+            "jsEventListeners": 13
+          }
+        ]
+      }
+    ]
+  }
+}
