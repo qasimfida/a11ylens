@@ -134,3 +134,33 @@ test('wordmark contrast follows page colour features', async ({ page }) => {
     await logo.evaluate((e) => getComputedStyle(e).color),
   );
 });
+
+test('social artwork preserves the light identity and readable accent', async ({
+  page,
+}) => {
+  await page.goto('og.svg');
+  const colours = await page.evaluate(() => {
+    const background = getComputedStyle(document.querySelector('rect')!).fill;
+    const accent = getComputedStyle(
+      document.querySelector('g path:nth-child(5)')!,
+    ).fill;
+    const luminance = (rgb: string) =>
+      rgb
+        .match(/[\d.]+/g)!
+        .slice(0, 3)
+        .map(Number)
+        .map((v) => v / 255)
+        .map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+        .reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i]!, 0);
+    const a = luminance(background),
+      b = luminance(accent);
+    return {
+      background,
+      accent,
+      ratio: (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05),
+    };
+  });
+  expect(colours.background).toBe('rgb(248, 250, 247)');
+  expect(colours.accent).toBe('rgb(35, 109, 96)');
+  expect(colours.ratio).toBeGreaterThanOrEqual(4.5);
+});
