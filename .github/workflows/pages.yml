@@ -25,6 +25,40 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  ci:
+    name: Require successful CI for this commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    permissions:
+      actions: read
+    steps:
+      - name: Wait for the matching CI run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_REF" != 'refs/heads/main' ]; then
+            echo '::error::Pages deployment requires main and its successful CI run.'
+            exit 1
+          fi
+          # Run discovery can race the push event; this does not retry failed tests.
+          for task_ci_attempt in {1..30}; do
+            task_ci_result="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs" \
+              --method GET -f head_sha="$GITHUB_SHA" -f event=push \
+              --jq '(.workflow_runs[0] // empty) | [.id, .head_sha] | @tsv')"
+            IFS=$'\t' read -r task_ci_run task_ci_sha <<< "$task_ci_result"
+            if [ -n "$task_ci_run" ]; then
+              if [ "$task_ci_sha" != "$GITHUB_SHA" ]; then
+                echo '::error::The CI run does not match the Pages build commit.'
+                exit 1
+              fi
+              exec gh run watch "$task_ci_run" --repo "$GITHUB_REPOSITORY" --exit-status --interval 30
+            fi
+            printf 'Waiting for CI run discovery (%s/30).\n' "$task_ci_attempt"
+            sleep 2
+          done
+          echo '::error::No push CI run was found for the Pages build commit.'
+          exit 1
+
   build:
     runs-on: ubuntu-latest
     # The Dec 2 run spent almost 18 minutes provisioning browser dependencies.
@@ -64,7 +98,7 @@ jobs:
           path: site/dist
 
   deploy:
-    needs: build
+    needs: [build, ci]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
