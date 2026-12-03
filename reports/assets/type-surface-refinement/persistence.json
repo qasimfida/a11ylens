@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-03",
+  "result": "20 passed (19.6s)",
+  "records": [
+    {
+      "type": "SITE_PARSER_BOUNDARY",
+      "project": "chromium",
+      "fontSize": 19.2
+    },
+    {
+      "type": "SITE_FIRST_FRAME",
+      "project": "chromium",
+      "baseline": 16,
+      "expected": 19.2,
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2],
+      "emptyFrames": 0,
+      "diagnostics": [
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "loading",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "interactive",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        }
+      ]
+    },
+    {
+      "type": "SITE_STREAMED_FRAME",
+      "project": "chromium",
+      "shell": {
+        "text": "",
+        "fontSize": 19.2,
+        "sampled": []
+      },
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    },
+    {
+      "type": "SITE_TEXT_DATA_FRAME",
+      "project": "chromium",
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    },
+    {
+      "type": "SITE_PARSER_BOUNDARY",
+      "project": "firefox",
+      "fontSize": 19.2
+    },
+    {
+      "type": "SITE_FIRST_FRAME",
+      "project": "firefox",
+      "baseline": 16,
+      "expected": 19.2,
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2],
+      "emptyFrames": 0,
+      "diagnostics": [
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "interactive",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        }
+      ]
+    },
+    {
+      "type": "SITE_STREAMED_FRAME",
+      "project": "firefox",
+      "shell": {
+        "text": "",
+        "fontSize": 19.2,
+        "sampled": []
+      },
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    },
+    {
+      "type": "SITE_TEXT_DATA_FRAME",
+      "project": "firefox",
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    },
+    {
+      "type": "SITE_PARSER_BOUNDARY",
+      "project": "webkit",
+      "fontSize": 19.200001
+    },
+    {
+      "type": "SITE_FIRST_FRAME",
+      "project": "webkit",
+      "baseline": 16,
+      "expected": 19.2,
+      "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001],
+      "emptyFrames": 0,
+      "diagnostics": [
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "interactive",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        }
+      ]
+    },
+    {
+      "type": "SITE_STREAMED_FRAME",
+      "project": "webkit",
+      "shell": {
+        "text": "",
+        "fontSize": 19.200001,
+        "sampled": []
+      },
+      "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+    },
+    {
+      "type": "SITE_TEXT_DATA_FRAME",
+      "project": "webkit",
+      "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+    },
+    {
+      "type": "SITE_PARSER_BOUNDARY",
+      "project": "iphone",
+      "fontSize": 19.200001
+    },
+    {
+      "type": "SITE_FIRST_FRAME",
+      "project": "iphone",
+      "baseline": 16,
+      "expected": 19.2,
+      "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001],
+      "emptyFrames": 0,
+      "diagnostics": [
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "interactive",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.200001,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        }
+      ]
+    },
+    {
+      "type": "SITE_STREAMED_FRAME",
+      "project": "iphone",
+      "shell": {
+        "text": "",
+        "fontSize": 19.200001,
+        "sampled": []
+      },
+      "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+    },
+    {
+      "type": "SITE_TEXT_DATA_FRAME",
+      "project": "iphone",
+      "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+    },
+    {
+      "type": "SITE_PARSER_BOUNDARY",
+      "project": "pixel",
+      "fontSize": 19.2
+    },
+    {
+      "type": "SITE_FIRST_FRAME",
+      "project": "pixel",
+      "baseline": 16,
+      "expected": 19.2,
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2],
+      "emptyFrames": 0,
+      "diagnostics": [
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "loading",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "interactive",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        },
+        {
+          "fontSize": 19.2,
+          "persistedFontSize": 120,
+          "readyState": "complete",
+          "marker": "accessiblit-1-16",
+          "enabled": true,
+          "scale": "1.2",
+          "stylesheetsReady": [true]
+        }
+      ]
+    },
+    {
+      "type": "SITE_STREAMED_FRAME",
+      "project": "pixel",
+      "shell": {
+        "text": "",
+        "fontSize": 19.2,
+        "sampled": []
+      },
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    },
+    {
+      "type": "SITE_TEXT_DATA_FRAME",
+      "project": "pixel",
+      "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+    }
+  ]
+}

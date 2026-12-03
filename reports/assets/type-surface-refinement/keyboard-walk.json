@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "browser": "158.0.8127.18",
+  "driver": "Real Chromium keyboard via Playwright",
+  "sequence": [
+    "Alt+A opens popup",
+    "Tab to Increase Font size",
+    "Enter changes 100% to 110%",
+    "Tab to Reset all",
+    "Space restores 100%",
+    "Escape closes popup and restores launcher focus"
+  ],
+  "focusReturned": true,
+  "widgetFamily": "\"DM Sans\", Arial, sans-serif",
+  "typography": [
+    {
+      "text": "Home",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Toolkit",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Documentation",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "About",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "750"
+    },
+    {
+      "text": "Contact",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "FAQ",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Home",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Toolkit",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "Documentation",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "About",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "750"
+    },
+    {
+      "text": "Contact",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    },
+    {
+      "text": "FAQ",
+      "family": "\"DM Sans\", Arial, sans-serif",
+      "weight": "600"
+    }
+  ]
+}

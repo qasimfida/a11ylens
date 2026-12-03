@@ -1,0 +1,1165 @@
+{
+  "date": "2026-12-03",
+  "profiles": [
+    {
+      "profile": "chromium desktop light forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium desktop light forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium desktop light forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 13.994023083921398,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 13.994023083921398
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 13.994023083921398,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium desktop light forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 13.994023083921398,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 13.994023083921398
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 13.994023083921398,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium desktop dark forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium desktop dark forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium desktop dark forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 19.555999999999997,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 19.555999999999997
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 19.555999999999997,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium desktop dark forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 19.555999999999997,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 19.555999999999997
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 19.555999999999997,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "chromium 320x256 light forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "chromium 320x256 light forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "chromium 320x256 light forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 13.994023083921398,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 13.994023083921398
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 13.994023083921398,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "chromium 320x256 light forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 13.994023083921398,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 13.994023083921398
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 13.994023083921398,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "chromium 320x256 dark forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "chromium 320x256 dark forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "chromium 320x256 dark forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 19.555999999999997,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 19.555999999999997
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 19.555999999999997,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "chromium 320x256 dark forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 19.555999999999997,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 19.555999999999997
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 19.555999999999997,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox desktop light forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox desktop light forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox desktop light forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox desktop light forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox desktop dark forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox desktop dark forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox desktop dark forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox desktop dark forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "firefox 320x256 light forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox 320x256 light forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.047889334038136,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.047889334038136,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox 320x256 light forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox 320x256 light forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox 320x256 dark forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox 320x256 dark forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox 320x256 dark forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "firefox 320x256 dark forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit desktop light forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.055283166987187,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.055283166987187,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit desktop light forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.055283166987187,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.055283166987187,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit desktop light forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit desktop light forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit desktop dark forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit desktop dark forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit desktop dark forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.976929929999852,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 6.976929929999852
+      },
+      "iconRatio": 16.67115667431794,
+      "minimumBoundaryContrast": 6.976929929999852,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit desktop dark forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.976929929999852,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 6.976929929999852
+      },
+      "iconRatio": 16.67115667431794,
+      "minimumBoundaryContrast": 6.976929929999852,
+      "panel": {
+        "left": 864,
+        "right": 1264,
+        "top": 148,
+        "bottom": 828,
+        "width": 400,
+        "height": 680,
+        "scrollWidth": 398,
+        "clientWidth": 398,
+        "scrollHeight": 678,
+        "clientHeight": 678
+      }
+    },
+    {
+      "profile": "webkit 320x256 light forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.055283166987187,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.055283166987187,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit 320x256 light forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.055283166987187,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 8.348959858488518
+      },
+      "iconRatio": 6.055283166987187,
+      "minimumBoundaryContrast": 3.6676325325107078,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit 320x256 light forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit 320x256 light forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 9.397615840239814,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.397615840239814
+      },
+      "iconRatio": 21,
+      "minimumBoundaryContrast": 9.397615840239814,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit 320x256 dark forced=none motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit 320x256 dark forced=none motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 8.663709944492945,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 9.460487989098329
+      },
+      "iconRatio": 8.663709944492945,
+      "minimumBoundaryContrast": 4.676637149673439,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1022,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit 320x256 dark forced=active motion=no-preference",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.976929929999852,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 6.976929929999852
+      },
+      "iconRatio": 16.67115667431794,
+      "minimumBoundaryContrast": 6.976929929999852,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    },
+    {
+      "profile": "webkit 320x256 dark forced=active motion=reduce",
+      "minimumTarget": 24,
+      "minimumTextContrast": 6.976929929999852,
+      "focus": {
+        "width": 3,
+        "style": "solid",
+        "ratio": 6.976929929999852
+      },
+      "iconRatio": 16.67115667431794,
+      "minimumBoundaryContrast": 6.976929929999852,
+      "panel": {
+        "left": 8,
+        "right": 312,
+        "top": 8,
+        "bottom": 184,
+        "width": 304,
+        "height": 176,
+        "scrollWidth": 302,
+        "clientWidth": 302,
+        "scrollHeight": 1138,
+        "clientHeight": 174
+      }
+    }
+  ],
+  "minimumTarget": 24,
+  "minimumTextContrast": 6.047889334038136,
+  "minimumControlIndicatorContrast": 3.6676325325107078,
+  "minimumFocusContrast": 6.976929929999852,
+  "note": "Unpainted borders are assessed using the visible label/icon, at the unchanged 3:1 control threshold; text independently remains >=4.5:1. Borderless full-catalogue controls also pass ten separate five-project cases.",
+  "command": "caffeinate -i npx playwright test e2e/panel-a11y.spec.ts e2e/panel-design.spec.ts e2e/panel-layout.spec.ts e2e/panel.spec.ts e2e/qa-compact-ui.spec.ts e2e/qa-refined-ui.spec.ts e2e/qa-filled-controls.spec.ts e2e/focus-indicator.spec.ts e2e/qa-csp.spec.ts --workers=1",
+  "result": "159 passed, 2 skipped (2.6m)",
+  "skips": "Existing Firefox/WebKit CDP-only pinch zoom; 320px reflow still runs in all three engines."
+}
