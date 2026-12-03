@@ -16,7 +16,7 @@ test('all routes use the chosen outline wordmark and matching favicon', async ({
       await page
         .locator('main')
         .evaluate((e) => getComputedStyle(e).fontFamily),
-    ).toContain('DM Sans');
+    ).toContain('Plus Jakarta Sans');
     await expect(page).toHaveTitle(new RegExp(BRAND_NAME));
     await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute(
       'content',
@@ -39,17 +39,19 @@ test('all routes use the chosen outline wordmark and matching favicon', async ({
   expect(icon).toContain('<title>a11ylens</title>');
 });
 
-test('reading text and the hosted widget share the local DM Sans pairing', async ({
+test('reading text and the hosted widget share the local Plus Jakarta Sans pairing', async ({
   page,
 }) => {
   await page.goto('./');
   await page.evaluate(() => document.fonts.ready);
-  await expect(page.locator('h1')).toHaveCSS('font-weight', '500');
+  await expect(page.locator('h1')).toHaveCSS('font-weight', '400');
   expect(
     await page.locator('h1').evaluate((e) => getComputedStyle(e).fontFamily),
-  ).toContain('DM Sans');
+  ).toContain('Paytone One');
   expect(
-    await page.evaluate(() => document.fonts.check('600 32px "DM Sans"')),
+    await page.evaluate(() =>
+      document.fonts.check('600 32px "Plus Jakarta Sans"'),
+    ),
   ).toBe(true);
   await page
     .getByRole('button', { name: 'Open accessibility options', exact: true })
@@ -58,7 +60,7 @@ test('reading text and the hosted widget share the local DM Sans pairing', async
     await page
       .getByRole('dialog')
       .evaluate((e) => getComputedStyle(e).fontFamily),
-  ).toContain('DM Sans');
+  ).toContain('Plus Jakarta Sans');
   await expect(
     page.getByRole('dialog').locator('.accessiblit-brand'),
   ).toHaveText('a11ylens');

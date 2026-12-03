@@ -7,7 +7,8 @@ test('local editorial media and typography load with their real content types', 
 }) => {
   const errors = await loadSite(page, '');
   for (const [path, mime] of [
-    ['fonts/dm-sans-latin.woff2', 'font/woff2'],
+    ['fonts/plus-jakarta-sans-latin.woff2', 'font/woff2'],
+    ['fonts/paytone-one-latin.woff2', 'font/woff2'],
     ['images/editorial-demo.webp', 'image/webp'],
     ['images/toolkit-white.webp', 'image/webp'],
   ]) {
@@ -19,12 +20,16 @@ test('local editorial media and typography load with their real content types', 
   expect(
     await page.evaluate(() =>
       Array.from(document.fonts)
-        .filter((face) => face.family.replace(/["']/g, '') === 'DM Sans')
+        .filter(
+          (face) => face.family.replace(/["']/g, '') === 'Plus Jakarta Sans',
+        )
         .map((face) => face.status),
     ),
   ).toEqual(['loaded']);
   expect(
-    await page.evaluate(() => document.fonts.check('500 48px "DM Sans"')),
+    await page.evaluate(() =>
+      document.fonts.check('500 48px "Plus Jakarta Sans"'),
+    ),
   ).toBe(true);
   expect(errors).toEqual([]);
 });

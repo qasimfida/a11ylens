@@ -1,14 +1,17 @@
-/* One local reading font complements the outlined Paytone One identity. */
+/* Local display lettering pairs with a quieter geometric reading family. */
 :root {
-  --font-reading: 'DM Sans', Arial, sans-serif;
+  --font-reading: 'Plus Jakarta Sans', Arial, sans-serif;
+  --font-display: 'Paytone One', 'Plus Jakarta Sans', sans-serif;
   --font-code: ui-monospace, 'SFMono-Regular', Consolas, monospace;
   font-family: var(--font-reading);
 }
-body :is(.marketing-main, .inner-main) h1 {
-  font-family: var(--font-reading);
-  font-weight: 500;
+body :is(.marketing-main, .inner-main) h1,
+body :is(.marketing-main, .inner-main) h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
 }
-body :is(.marketing-main, .inner-main) :is(h2, h3, h4) {
+body :is(.marketing-main, .inner-main) :is(h3, h4) {
   font-family: var(--font-reading);
   font-weight: 600;
 }
@@ -25,7 +28,7 @@ main pre {
   font-family: var(--font-code);
 }
 [data-accessiblit-host] {
-  --accessiblit-font-family: 'DM Sans', Arial, sans-serif;
+  --accessiblit-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
 }
 
 nav a,

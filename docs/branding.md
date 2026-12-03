@@ -71,7 +71,7 @@ npm run verify
 
 The sync helper updates every header/footer wordmark, `logo.svg`, `monogram.svg`,
 the SVG favicon and SVG/PNG social artwork. The social SVG embeds the existing
-local DM Sans font for self-contained rendering; the public page uses its PNG.
+local Plus Jakarta Sans font for self-contained rendering; the public page uses its PNG.
 The capture helper refreshes the real 400 × 680 lossless WebP popup image rather
 than a separate illustrative mockup. It removes its temporary PNG after encoding.
 Normal builds and CI need no encoder because they consume the committed image.
@@ -91,25 +91,22 @@ branding as evidence of the build that was tested.
 
 ## Reading-font provenance
 
-DM Sans complements the heavier Paytone wordmark with open reading forms. The
-normal Latin variable WOFF2 is **26,408 bytes**. It retains weights 400–800,
-including the existing 650/750 labels, and pins the source optical-size axis at
-14 for a consistent family across headings and reading text. The font is
-preloaded once per page with `font-display: swap`; code uses native monospace.
-The previous Manrope binary is removed, so no extra family is downloaded.
+Website display headings use Paytone One (400); reading text, navigation and
+controls use Plus Jakarta Sans (400–800). Both are self-hosted Latin subsets
+with font-display: swap and font preloads. Standalone widgets never fetch fonts.
+The former DM Sans binary is removed. Code keeps its native monospace stack.
 
-Source: [Google Fonts at 5b35b720](https://github.com/google/fonts/tree/5b35b7208dd4100571326fdf37f030b32a524232/ofl/dmsans),
-`DMSans[opsz,wght].ttf`, SHA-256
-`8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d`.
-The original SIL OFL is retained at `site/public/fonts/OFL.txt`.
+Official sources: [Plus Jakarta Sans](https://github.com/google/fonts/tree/main/ofl/plusjakartasans)
+and [Paytone One](https://github.com/google/fonts/tree/main/ofl/paytoneone).
+SIL OFL licenses are retained in site/public/fonts/OFL.txt and
+site/public/fonts/Paytone-One-OFL.txt. FontTools/Brotli subsetting ran in a
+temporary environment and added no project dependencies. Latin, punctuation,
+combining marks and currency symbols are included; other scripts use fallbacks.
 
-The maintainer subset was produced with FontTools instancer/subset and Brotli
-in a temporary Python environment, with no repository dependencies. It retains
-Latin U+0020–00FF, U+0131, U+0152–0153, U+02BB–02BC, U+02C6, U+02DA, U+02DC,
-U+0300–0301, U+0304, U+0308, U+0329, U+2000–206F, U+20A0–20BF and U+2113,
-plus their layout dependencies. Other scripts use the declared native fallback.
-Output SHA-256:
-`f76b7ed646bb0d3e7db9da9f065595163d02dcb3010f0ac36dc437c48be60443`.
+| Font                          | Source SHA-256                                                     | Subset bytes | Subset SHA-256                                                     |
+| ----------------------------- | ------------------------------------------------------------------ | ------------ | ------------------------------------------------------------------ |
+| plus-jakarta-sans-latin.woff2 | `89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8` | 27224        | `dcc23e5ac2295ea4a9da24553f9b0a3c02e5e9b686ba27af023b24ab70855da3` |
+| paytone-one-latin.woff2       | `1c07073b0b578199b54c7866d55e2b631d285e8aa4bb4fbc08809d980cd49b14` | 24332        | `e05acc555053cf41ababdcbe15ddbab39055e6aad91c39001d1681091214f029` |
 
 ## Package rename
 

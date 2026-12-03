@@ -70,12 +70,14 @@ await writeFile(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><title>${name}</title><rect width="32" height="32" rx="8" fill="#352017"/><g transform="translate(4 4)" color="#ff7f00">${paths(markData, 'currentColor', '2.2')}</g></svg>\n`,
 );
 const font = (
-  await readFile(new URL('site/public/fonts/dm-sans-latin.woff2', root))
+  await readFile(
+    new URL('site/public/fonts/plus-jakarta-sans-latin.woff2', root),
+  )
 ).toString('base64');
 const ogUrl = new URL('site/public/og.svg', root);
 await writeFile(
   ogUrl,
-  `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><title>${name}: more ways to read</title><style>@font-face{font-family:'DM Sans';font-weight:400 800;src:url(data:font/woff2;base64,${font}) format('woff2')}text{font-family:'DM Sans',Arial,sans-serif}</style><rect width="1200" height="630" fill="#352017"/><rect x="64" y="64" width="12" height="502" rx="6" fill="#ff7f00"/><g transform="translate(116 88) scale(6.5)" color="#ffffff">${paths(wordData, '#ff7f00')}</g><g fill="#fff6ee"><text x="120" y="328" font-size="48" font-weight="500">More ways to read.</text><text x="120" y="396" font-size="32">Text. Colour. Navigation.</text><text x="120" y="540" font-size="27">18 controls · Zero runtime dependencies</text></g><g transform="translate(1030 72) scale(4)" color="#ff7f00">${paths(markData, 'currentColor', '1.6')}</g></svg>\n`,
+  `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><title>${name}: more ways to read</title><style>@font-face{font-family:'Plus Jakarta Sans';font-weight:400 800;src:url(data:font/woff2;base64,${font}) format('woff2')}text{font-family:'Plus Jakarta Sans',Arial,sans-serif}</style><rect width="1200" height="630" fill="#352017"/><rect x="64" y="64" width="12" height="502" rx="6" fill="#ff7f00"/><g transform="translate(116 88) scale(6.5)" color="#ffffff">${paths(wordData, '#ff7f00')}</g><g fill="#fff6ee"><text x="120" y="328" font-size="48" font-weight="500">More ways to read.</text><text x="120" y="396" font-size="32">Text. Colour. Navigation.</text><text x="120" y="540" font-size="27">18 controls · Zero runtime dependencies</text></g><g transform="translate(1030 72) scale(4)" color="#ff7f00">${paths(markData, 'currentColor', '1.6')}</g></svg>\n`,
 );
 const browser = await chromium.launch();
 try {

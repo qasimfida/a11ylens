@@ -109,7 +109,7 @@ test('hosted demo stays light with the brand under a dark OS', async ({
     'background-color',
     'rgb(255, 245, 233)',
   );
-  await expect(page.locator('h1')).toHaveCSS('font-weight', '500');
+  await expect(page.locator('h1')).toHaveCSS('font-weight', '400');
   await page.keyboard.press('Alt+KeyA');
   await expect(page.getByRole('dialog')).toHaveCSS(
     'background-color',
