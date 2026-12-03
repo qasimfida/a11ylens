@@ -1,7 +1,7 @@
 /* Letterforms are outlines; no logo font or extra runtime request is needed. */
 .brand {
   color: var(--ink);
-  --a11ylens-accent: var(--accent);
+  --a11ylens-accent: var(--brand-orange);
   gap: 0;
 }
 .brand .a11ylens-wordmark,
@@ -22,7 +22,7 @@
 }
 .marketing-footer .brand {
   color: inherit;
-  --a11ylens-accent: #ffb274;
+  --a11ylens-accent: var(--brand-orange);
 }
 @media (forced-colors: active) {
   .brand,

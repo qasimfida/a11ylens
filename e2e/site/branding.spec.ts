@@ -59,6 +59,26 @@ test('reading text and the hosted widget share the local Manrope pairing', async
   ).toHaveText('a11ylens');
 });
 
+test('the logo l and lens corners match the primary action colour', async ({
+  page,
+}) => {
+  await page.goto('./');
+  const primary = await page
+    .getByRole('link', { name: 'Explore the live demo', exact: true })
+    .evaluate((e) => getComputedStyle(e).backgroundColor);
+  for (const region of ['header', 'footer']) {
+    const logo = page.locator(`${region} .a11ylens-wordmark`);
+    await expect(logo.locator('path').nth(4)).toHaveCSS('fill', primary);
+    await expect(logo.locator('path').last()).toHaveCSS('stroke', primary);
+  }
+  await page
+    .getByRole('button', { name: 'Open accessibility options', exact: true })
+    .click();
+  const logo = page.getByRole('dialog').locator('.a11ylens-wordmark');
+  await expect(logo.locator('.a11ylens-letter')).toHaveCSS('fill', primary);
+  await expect(logo.locator('.a11ylens-lens')).toHaveCSS('stroke', primary);
+});
+
 test('wordmark contrast follows page colour features', async ({ page }) => {
   await page.goto('./');
   for (const id of ['darkMode', 'highContrast'] as const) {

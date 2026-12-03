@@ -12,8 +12,8 @@ export const UI_CSS = `${LAUNCHER_CSS}
 .accessiblit-header h2 { grid-column:2; grid-row:1; margin:0; align-self:end; min-inline-size:0; font-size:20px; line-height:1.4; font-weight:400; text-wrap:balance; letter-spacing:-.015em; }
 .accessiblit-brand { display:flex; align-items:center; grid-column:2; grid-row:2; color:var(--ui-muted); font-size:13px; font-weight:500; }
 .accessiblit-brand .a11ylens-wordmark { inline-size:88px; block-size:20px; color:var(--ui-ink); }
-.accessiblit-brand .a11ylens-letter { fill:var(--ui-focus); }
-.accessiblit-brand .a11ylens-lens { stroke:var(--ui-focus); }
+.accessiblit-brand .a11ylens-letter { fill:var(--ui-accent); }
+.accessiblit-brand .a11ylens-lens { stroke:var(--ui-accent); }
 .accessiblit-surface .accessiblit-close { grid-column:3; grid-row:1/3; display:flex; align-items:center; justify-content:center; min-inline-size:44px; inline-size:44px; block-size:44px; padding:0; border:1px solid var(--ui-border); border-radius:12px; color:var(--ui-ink); background:var(--ui-bg); }
 .accessiblit-intro { grid-column:1/-1; margin:6px 0 0; color:var(--ui-muted); font-size:13px; line-height:1.5; }
 .accessiblit-body { flex:1; min-block-size:0; padding:12px 12px 0; container-type:inline-size; background:var(--ui-body); overflow:auto; overscroll-behavior:contain; scroll-padding:12px; }
