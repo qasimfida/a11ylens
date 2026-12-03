@@ -24,7 +24,7 @@ export default defineConfig({
     },
   ],
   // PAGES_URL is a project site, so assets must work beneath the repository path.
-  base: '/accessibility/',
+  base: '/a11ylens/',
   appType: 'mpa',
   build: {
     target: 'es2019',

@@ -7,12 +7,12 @@
   "author": "Qasim Fida <qasimfida0054@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/qasimfida/accessibility.git"
+    "url": "git+https://github.com/qasimfida/a11ylens.git"
   },
   "bugs": {
-    "url": "https://github.com/qasimfida/accessibility/issues"
+    "url": "https://github.com/qasimfida/a11ylens/issues"
   },
-  "homepage": "https://qasimfida.github.io/accessibility/",
+  "homepage": "https://qasimfida.github.io/a11ylens/",
   "engines": {
     "node": ">=20.19.0"
   },

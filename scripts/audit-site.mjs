@@ -45,7 +45,7 @@ if (server)
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
 const base = values.url
   ? new URL(values.url.endsWith('/') ? values.url : values.url + '/')
-  : new URL(`http://127.0.0.1:${server.address().port}/accessibility/`);
+  : new URL(`http://127.0.0.1:${server.address().port}/a11ylens/`);
 if (!['http:', 'https:'].includes(base.protocol))
   throw new Error('Expected an HTTP(S) URL.');
 const originalChrome = process.env.CHROME_PATH;

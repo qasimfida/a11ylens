@@ -101,7 +101,7 @@ test('keyboard visits every content page and operates the real demo', async ({
     // After entering a disclosure, advance through its links; reverse Tab leaves it.
     await tabTo(page, link, mobile ? tab : navigationKey);
     await page.keyboard.press('Enter');
-    await expect(page).toHaveURL(new RegExp(`/accessibility/${route}$`));
+    await expect(page).toHaveURL(new RegExp(`/a11ylens/${route}$`));
     path.push(label);
     await expect(page.locator('main h1')).toBeVisible();
   }

@@ -86,7 +86,7 @@ The public product name is a11ylens. New integrations use `@widgets/a11ylens`,
 `A11yLens`, `A11yLensWidget` and `useA11yLens`. Legacy exported type and React
 helper names remain aliases. Private selectors, events and the single
 `accessiblit:v1` storage key remain stable, preserving visitor preferences.
-Repository/site URLs stay unchanged. The owner-preloaded dyslexia face is named
+Repository/site URLs now use qasimfida/a11ylens and /a11ylens/. The owner-preloaded dyslexia face is named
 `A11yLensDyslexia`; already-loaded legacy `AccessiblitDyslexia` faces remain
 a fallback without triggering a request. Historical reports retain the identity actually tested.
 
@@ -116,8 +116,7 @@ exposes `A11yLens`. React consumers use `A11yLensWidget` and `useA11yLens`.
 `A11yLensOptions` and `A11yLensInstance` are the canonical public types. Legacy
 exported type/React names remain aliases. The private `accessiblit:v1` key stays
 unchanged to preserve visitor preferences, and private CSS/event identifiers
-remain stable. Repository and Pages URLs still use the actual accessibility
-repository. The old published CDN release retains its original global and hash;
+remain stable. Repository and Pages URLs follow the renamed a11ylens repository. The old published CDN release retains its original global and hash;
 it is not the newly named package. Publication is reserved for the maintainer.
 
 ## Reserved font name handling

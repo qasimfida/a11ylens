@@ -121,7 +121,8 @@ The visible name is a11ylens. Package: @widgets/a11ylens. Browser global:
 A11yLens. Canonical types and React helpers use A11yLens. Legacy exported type
 and React names remain aliases. Keep private selectors/events and the single
 accessiblit:v1 storage key stable so existing preferences survive. Actual
-repository/Pages URLs and historical evidence retain their original identifiers.
+repository/Pages URLs follow qasimfida/a11ylens and /a11ylens/. Historical
+evidence retains the identifiers recorded when it was collected.
 Never describe the prepared package as already published.
 
 The authoritative Paytone outline wordmark and lowercase l monogram live in

@@ -10,7 +10,7 @@ const root = resolve(
   fileURLToPath(new URL('../../site/dist/', import.meta.url)),
 );
 const inside = (file) => file === root || file.startsWith(root + sep);
-const base = '/accessibility/';
+const base = '/a11ylens/';
 const types = {
   '.html': 'text/html',
   '.js': 'text/javascript',
@@ -44,7 +44,7 @@ export function createSiteServer() {
     } catch {
       return send(400);
     }
-    if (path === '/' || path === '/accessiblit') {
+    if (path === '/' || path === base.slice(0, -1)) {
       response.writeHead(308, { Location: base });
       response.end();
       return;
