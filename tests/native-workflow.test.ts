@@ -103,3 +103,23 @@ it('preserves both strict regression guards and every committed baseline', () =>
       ),
   ).toBe(true);
 });
+
+it('cancels superseded runs without changing the deployment verification gate', () => {
+  const ci = parse(readFileSync('.github/workflows/ci.yml', 'utf8')) as {
+    concurrency: unknown;
+  };
+  const pages = parse(readFileSync('.github/workflows/pages.yml', 'utf8')) as {
+    concurrency: unknown;
+    jobs: { deploy: { needs: string[]; if?: string } };
+  };
+  expect(ci.concurrency).toEqual({
+    group: 'ci-${{ github.workflow }}-${{ github.ref }}',
+    'cancel-in-progress': true,
+  });
+  expect(pages.concurrency).toEqual({
+    group: 'pages',
+    'cancel-in-progress': true,
+  });
+  expect(pages.jobs.deploy.needs).toEqual(['build', 'ci']);
+  expect(pages.jobs.deploy.if).toBeUndefined();
+});
