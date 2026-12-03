@@ -89,3 +89,31 @@ it('falls back if font APIs are blocked', () => {
     ),
   ).toContain('ui-rounded');
 });
+
+it('preserves a loaded legacy owner font and prefers the new alias when ready', () => {
+  vi.spyOn(console, 'warn').mockImplementation(() => {});
+  const faces = [
+    { family: 'A11yLensDyslexia', status: 'unloaded' },
+    { family: 'AccessiblitDyslexia', status: 'loaded' },
+  ];
+  const fonts = Object.assign(new EventTarget(), {
+    load: vi.fn(),
+    [Symbol.iterator]: () => faces[Symbol.iterator](),
+  });
+  Object.defineProperty(document, 'fonts', {
+    configurable: true,
+    value: fonts,
+  });
+  const engine = featureEngine(createReadableFont('/owner-font.woff2'));
+  cleanups.push(engine.destroy);
+  engine.set('dyslexia-friendly');
+  const family = () =>
+    document.documentElement.style.getPropertyValue(
+      '--accessiblit-readable-family',
+    );
+  expect(family()).toContain('AccessiblitDyslexia');
+  faces[0]!.status = 'loaded';
+  fonts.dispatchEvent(new Event('loadingdone'));
+  expect(family()).toContain('A11yLensDyslexia');
+  expect(fonts.load).not.toHaveBeenCalled();
+});

@@ -87,7 +87,8 @@ The public product name is a11ylens. New integrations use `@widgets/a11ylens`,
 helper names remain aliases. Private selectors, events and the single
 `accessiblit:v1` storage key remain stable, preserving visitor preferences.
 Repository/site URLs stay unchanged. The owner-preloaded dyslexia face is named
-`A11yLensDyslexia`. Historical reports retain the identity actually tested.
+`A11yLensDyslexia`; already-loaded legacy `AccessiblitDyslexia` faces remain
+a fallback without triggering a request. Historical reports retain the identity actually tested.
 
 ## Reading-font provenance
 

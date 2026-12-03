@@ -5,7 +5,8 @@ import { ROOT_SELECTOR, textElements } from './dom';
 import { createEffect } from './effect';
 import { createMarks } from './marks';
 import { observeContent } from './observe';
-const OWNER = 'A11yLensDyslexia';
+// Owner CSS may predate the package rename; inspect either alias without loading.
+const OWNERS = ['A11yLensDyslexia', 'AccessiblitDyslexia'];
 const READABLE =
   'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
 const FALLBACK = 'ui-rounded, system-ui, sans-serif';
@@ -46,15 +47,20 @@ export function createReadableFont(dyslexiaFontUrl?: string): Feature {
         if (value === 'readable') return READABLE;
         if (dyslexiaFontUrl && fonts) {
           try {
-            const faces = [...fonts].filter(
-              (face) =>
-                face.family
-                  .trim()
-                  .replace(/^['"]|['"]$/g, '')
-                  .toLowerCase() === OWNER.toLowerCase(),
-            );
-            if (faces.length && faces.every((face) => face.status === 'loaded'))
-              return `"${OWNER}", ${FALLBACK}`;
+            for (const owner of OWNERS) {
+              const faces = [...fonts].filter(
+                (face) =>
+                  face.family
+                    .trim()
+                    .replace(/^['"]|['"]$/g, '')
+                    .toLowerCase() === owner.toLowerCase(),
+              );
+              if (
+                faces.length &&
+                faces.every((face) => face.status === 'loaded')
+              )
+                return `"${owner}", ${FALLBACK}`;
+            }
           } catch {
             report(
               'font-access',
