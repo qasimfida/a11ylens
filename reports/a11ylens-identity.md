@@ -6,7 +6,7 @@ Date: 3 December 2026. Maintenance range: a564395..HEAD on main.
 ## Summary
 
 Rename the prepared package to @widgets/a11ylens, use A11yLens for the browser
-entry and canonical public symbols, pair Paytone One with Plus Jakarta Sans,
+entry and canonical public symbols, pair Paytone-derived display lettering with Plus Jakarta Sans,
 and unify website/toolkit artwork and surfaces in ivory, sage and teal.
 This is an unnumbered maintenance request, not a new numbered phase.
 
@@ -18,7 +18,7 @@ This is an unnumbered maintenance request, not a new numbered phase.
   A11yLensWidget/useA11yLens. Legacy exported type/React names remain aliases.
 - Keep the single accessiblit:v1 preference key, private CSS/event identifiers
   and actual repository/Pages URLs stable. Historical reports remain historical.
-- Website display headings use local Paytone One; reading text, navigation and
+- Website display headings use the local Paytone-derived A11yLens Display; reading text, navigation and
   controls use local Plus Jakarta Sans. Remove DM Sans. Retain both SIL OFL
   notices and source/output hashes in docs/branding.md. Fonts are website-only;
   standalone widgets keep a native fallback and request no fonts.
@@ -54,6 +54,8 @@ not staged. Node 24.13.0, npm 11.6.2, git 2.54.0.
   run found three copies of one obsolete dark-background assertion; the exact
   new-colour assertion passes. Final owner-font checks: 27 passed in 9.0 seconds.
   Final branding/OG checks: 15 passed in 10.4 seconds across all three engines.
+  After the font metadata correction, 24 asset/branding cases passed in 12.0
+  seconds; both real local font faces load under their final names.
 - Nu checker: 13 built HTML/CSS/SVG files, zero errors and zero warnings.
   Raw output retains informational HTML trailing-slash notices.
 - npm audit and npm audit --omit=dev: zero vulnerabilities. Runtime dependencies
@@ -63,13 +65,14 @@ not staged. Node 24.13.0, npm 11.6.2, git 2.54.0.
 
 ## Review findings and fixes
 
-| Severity | Finding                                                                    | Fix                                                                               | Status |
-| -------- | -------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------ |
-| Medium   | R-1: two decorative key fills measured 4.31:1 after the palette conversion | Use the primary teal, measuring 6.13:1; 2a37647                                   | Fixed  |
-| Medium   | R-2: superseded design rules contradicted the selected font/palette        | Rewrite the design contract; 44a6630                                              | Fixed  |
-| Low      | R-3: a dark-scheme test still asserted the previous brown                  | Assert the new exact teal while preserving forced-colour checks; af855b1          | Fixed  |
-| Medium   | R-4: renamed owner-font family could ignore an existing preloaded face     | Compatibility fallback and readiness test; f32a368                                | Fixed  |
-| Medium   | R-5: the primary teal lost visibility on the dark social-image background  | Match the site ivory surface; measured accent regression in all browsers; e06b7ce | Fixed  |
+| Severity | Finding                                                                    | Fix                                                                                        | Status |
+| -------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ------ |
+| Medium   | R-1: two decorative key fills measured 4.31:1 after the palette conversion | Use the primary teal, measuring 6.13:1; 2a37647                                            | Fixed  |
+| Medium   | R-2: superseded design rules contradicted the selected font/palette        | Rewrite the design contract; 44a6630                                                       | Fixed  |
+| Low      | R-3: a dark-scheme test still asserted the previous brown                  | Assert the new exact teal while preserving forced-colour checks; af855b1                   | Fixed  |
+| Medium   | R-4: renamed owner-font family could ignore an existing preloaded face     | Compatibility fallback and readiness test; f32a368                                         | Fixed  |
+| Medium   | R-5: the primary teal lost visibility on the dark social-image background  | Match the site ivory surface; measured accent regression in all browsers; e06b7ce          | Fixed  |
+| High     | R-6: the modified display subset retained reserved font names              | Rename internal family/PostScript/CSS names; preserve glyphs, attribution and OFL; 5f32056 | Fixed  |
 
 No Blocker or High finding remains. No quality thresholds, failed-test retries or CI performance baselines were
 relaxed. One local consumer attempt collided with a concurrent dist clean;
@@ -115,8 +118,8 @@ with a release-availability warning until the maintainer publishes the new name.
 
 Fresh Lighthouse 13.6.0 default audits on the local production base path:
 desktop and mobile each scored 100 performance, accessibility, best practices
-and SEO. Desktop FCP/LCP 287.1092 ms; mobile FCP/LCP 1106.0651 ms; desktop TBT 0 ms / mobile TBT 11.5 ms,
-CLS 0; total transferred bytes 192,818. These are measured lab results, not a
+and SEO. Desktop FCP/LCP 310.8454 ms; mobile FCP/LCP 1055.7697 ms; desktop TBT 0 ms / mobile TBT 8 ms,
+CLS 0; total transferred bytes 192,931. These are measured lab results, not a
 promise of identical scores on every machine or network.
 
 Reference Mac: Mac15,6, Apple M3 Pro, 18 GiB RAM, macOS 27.2.1, Node 24.13.0,
@@ -126,10 +129,15 @@ Chromium median 2.20 ms / p95 2.80 ms; WebKit median 3.00 ms / p95 4.00 ms.
 Both pass the unchanged 50 ms median gate; raw samples and conditions are saved.
 
 IIFE gzip: 26,221 bytes, below the 30,000 warning and 35,000 limit.
-Website font subsets: Plus Jakarta Sans 27,224 bytes, Paytone One 24,332 bytes;
+Website font subsets: Plus Jakarta Sans 27,224 bytes, A11yLens Display 24,436 bytes;
 neither enters the npm package or core bundle. Lifecycle leak evidence retains
 all zero WeakRefs, stable nodes/listeners, and a zero heap slope; its positive
 retention control remains detectable.
+
+The display subset is named A11yLens Display to honour the original reserved
+font names, as described by the [official OFL guidance](https://openfontlicense.org/how-to-modify-ofl-fonts/).
+Its glyph, metric and character-map hashes are unchanged; the original license
+and a FONTLOG accompany it. This does not change the selected lettering.
 
 ## Known limitations (honest)
 
@@ -174,6 +182,8 @@ b52718e Style: Pair Paytone One with Plus Jakarta Sans
 af855b1 Test: Match dark theme assertions to the teal palette
 f32a368 Fix: Preserve preloaded fonts across the package rename
 e06b7ce Fix: Keep social artwork consistent and readable
+076855f Docs: Record a11ylens migration and visual verification
+5f32056 Fix: Respect reserved names in the display font subset
 ```
 
 The report/evidence commit follows these implementation commits. At its commit

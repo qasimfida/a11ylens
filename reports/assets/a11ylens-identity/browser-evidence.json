@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03T15:54:18.486Z",
+  "date": "2026-12-03T16:23:09.586Z",
   "site": {
     "minimumTextContrast": 4.8409083016794385,
     "lowContrastText": [],
@@ -11,7 +11,7 @@
       "status": "loaded"
     },
     {
-      "family": "Paytone One",
+      "family": "A11yLens Display",
       "status": "loaded"
     }
   ],
