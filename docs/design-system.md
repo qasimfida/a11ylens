@@ -10,7 +10,7 @@ copy, assets, certifications or compliance claims.
 Inspect https://accessibe.com/accesswidget in a browser at 1440 × 1000 before
 making visual changes. The 2026-11-21 inspection found a 50 px / 60 px regular
 hero heading, 36 px section headings, 12 px action corners and warm-white hero
-surfaces. Use cocoa ink #352017, orange #ff7f00 and our local Manrope as an
+surfaces. Use cocoa ink #352017, orange #ff7f00 and our local DM Sans as an
 original geometric alternative. Use only original or locally owned assets.
 
 The marketing site intentionally keeps this light brand presentation even when
@@ -25,7 +25,7 @@ page backgrounds in both OS appearances.
 Use warm paper, cocoa ink and a orange accent. Pair spacious, balanced
 headlines with small editorial labels and generous reading measures.
 Prefer asymmetric product compositions, fine rules and soft, tactile surfaces to
-repeated generic cards. Use the existing locally hosted Manrope on the website;
+repeated generic cards. Use the existing locally hosted DM Sans on the website;
 the drop-in toolkit keeps its system font and makes no network requests.
 
 - Light surfaces: paper #fff5e9, white and pale apricot #fae5d0.
@@ -253,10 +253,10 @@ monogram. Use original lens corners, the current orange/cocoa palette and optica
 spacing suitable for small controls. Brand assets use currentColor and respect
 forced colours. Do not load a Paytone font at runtime.
 
-Pair the logo with locally hosted Manrope for website headlines, reading text,
+Pair the logo with locally hosted DM Sans for website headlines, reading text,
 navigation and controls. Use weight 500 for large headlines, 600 for section
 headings/labels and 400 for reading text, with familiar system monospace for code.
-The hosted widget may use that already-loaded Manrope through a CSS font-family
+The hosted widget may use that already-loaded DM Sans through a CSS font-family
 hook; standalone embeds retain a system fallback and never fetch fonts.
 
 Update visible product names, metadata, logo assets, favicon, social artwork and
@@ -265,3 +265,21 @@ exports, package paths, URLs, selectors and the storage key for compatibility.
 Generic accessibility terminology and historical reports are not product names.
 This rebrand supersedes prior instructions to retain the old header branding;
 its structure, controls, semantics and accessible focus behaviour remain intact.
+
+## Primary-orange identity and filled actions
+
+The wordmark l and lens corners match `--brand-orange` in every light-brand
+header/footer and the hosted popup. Use the same primary orange in standalone
+logo assets and orange-on-cocoa favicon artwork. Page colour palettes, forced
+colours and print keep priority. Interactive launcher/emblem marks retain
+contrasting foreground ink so their action remains identifiable.
+
+Orange-filled actions use transparent borders to preserve layout without a dark
+frame. This applies to site actions and popup steppers, selected radio options,
+active shortcuts, switch tracks, reset and launcher. Retain neutral boundaries
+for unselected controls and system boundaries in forced colours. Hover can
+lighten the fill; keyboard focus must retain its separate visible indicator.
+Assess the actual painted control identifier: a boundary where one exists, or
+the visible label/icon for a borderless action. Keep at least 3:1 identifier
+contrast and the independent 4.5:1 text gate; never measure an unpainted border
+as if it were visible.
