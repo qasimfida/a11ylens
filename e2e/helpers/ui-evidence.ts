@@ -101,13 +101,25 @@ export async function uiEvidence(page: Page) {
       ...root.querySelectorAll<HTMLElement>(
         '.accessiblit-panel,.accessiblit-panel button,.accessiblit-choice',
       ),
-    ].map((element) => ({
-      name: element.getAttribute('aria-label') ?? element.className,
-      ratio: contrast(
-        color(getComputedStyle(element).borderTopColor),
-        background(element),
-      ),
-    }));
+    ].map((element) => {
+      const style = getComputedStyle(element);
+      const border = color(style.borderTopColor);
+      // A transparent/zero-width border paints nothing. Borderless actions are
+      // identified by their visible label/icon; measure that actual indicator.
+      // The 3:1 control gate and separate 4.5:1 text gate remain unchanged.
+      const content =
+        border.a === 0 ||
+        parseFloat(style.borderTopWidth) === 0 ||
+        style.borderTopStyle === 'none';
+      return {
+        name: element.getAttribute('aria-label') ?? element.className,
+        source: content ? 'content' : 'border',
+        ratio: contrast(
+          content ? color(style.color) : border,
+          background(element),
+        ),
+      };
+    });
     // The borderless close uses its solid 3px icon stroke as the focus indicator.
     // Measure that painted stroke, keeping the same width/contrast acceptance gates.
     const indicator = focused?.matches('.accessiblit-close')

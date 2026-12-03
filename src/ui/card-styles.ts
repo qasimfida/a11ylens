@@ -71,4 +71,11 @@ export const CARD_CSS = `
 .accessiblit-quick-action[aria-pressed=true] svg { stroke-width:3px; }
 @media(max-width:340px) { .accessiblit-quick-actions { max-inline-size:148px; margin-inline:auto; } }
 @media(forced-colors:active) { .accessiblit-surface .accessiblit-quick-action[aria-pressed=true] { color:CanvasText; background:Canvas; border-color:CanvasText; } }
+/* Filled actions are identified by their high-contrast labels/icons, not a dark frame. */
+@media(forced-colors:none) {
+ .accessiblit-surface .accessiblit-step:not([aria-disabled=true]),.accessiblit-surface .accessiblit-reset,.accessiblit-choice:has(input:checked):not(.accessiblit-choice--retain-icon),.accessiblit-toggle[aria-pressed=true]::after,.accessiblit-surface .accessiblit-quick-action[aria-pressed=true] { border-color:transparent; }
+ @media(hover:hover) {
+  .accessiblit-surface .accessiblit-step:not([aria-disabled=true]):hover,.accessiblit-surface .accessiblit-reset:hover,.accessiblit-choice:has(input:checked):not(.accessiblit-choice--retain-icon):hover,.accessiblit-surface .accessiblit-quick-action[aria-pressed=true]:hover { border-color:transparent; box-shadow:none; }
+ }
+}
 `;

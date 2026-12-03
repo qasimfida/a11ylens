@@ -19,7 +19,7 @@ export const LAUNCHER_CSS = `
 }
 .accessiblit-surface button[aria-disabled=true] { color:var(--ui-muted); background:var(--ui-quiet); cursor:default; }
 .accessiblit-launcher {
-  display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid var(--ui-focus);
+  display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid transparent;
   border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #30211633; cursor:pointer;
 }
 .accessiblit-launcher svg { display:block; flex:none; }
