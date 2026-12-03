@@ -283,3 +283,24 @@ Assess the actual painted control identifier: a boundary where one exists, or
 the visible label/icon for a borderless action. Keep at least 3:1 identifier
 contrast and the independent 4.5:1 text gate; never measure an unpainted border
 as if it were visible.
+
+## Current identity revision — 3 December 2026
+
+This revision supersedes earlier orange/cocoa, DM Sans and legacy-package rules.
+The product is a11ylens; the package is @widgets/a11ylens and the browser global
+is A11yLens. Canonical types and React helpers use the A11yLens prefix. Retain
+legacy exported aliases and the single accessiblit:v1 storage key so saved
+preferences survive. Repository URLs, private selectors and historical evidence
+are integration identifiers, not visible product names.
+
+Use locally hosted Paytone One at weight 400 for display headings and Plus
+Jakarta Sans at weights 400–800 for reading text, navigation and controls.
+Standalone widgets retain a system fallback and never fetch fonts. Logos remain
+Paytone outlines from src/ui/brand.ts; every placement shares this geometry.
+
+Use ivory #f8faf7, sage #eaf2eb, deep ink #17342d and teal #236d60. Primary
+buttons pair teal with white; dark surfaces use pale mint with deep ink. Keep
+neutral control boundaries and independent keyboard focus indicators. Selection
+states remain perceivable without colour, and forced colours retain priority.
+The l and lens corners use the primary teal on light surfaces and its contrasting
+mint variant on dark surfaces. Do not introduce unrelated accent palettes.

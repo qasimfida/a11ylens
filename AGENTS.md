@@ -6,8 +6,8 @@
 
 | Constant | Value |
 |---|---|
-| PKG_NAME | @widgets/accessibility |
-| GLOBAL_NAME | Accessiblit |
+| PKG_NAME | @widgets/a11ylens |
+| GLOBAL_NAME | A11yLens |
 | REPO_URL | https://github.com/qasimfida/accessibility |
 | PAGES_URL | https://qasimfida.github.io/accessibility/ |
 | AUTHOR | Qasim Fida qasimfida0054@gmail.com |
