@@ -205,3 +205,40 @@ ec298d7 docs(brand): rename visible product copy and metadata to a11ylens
 5d70aab style(preview): capture the live a11ylens typography and mark
 daeae31 test(type): expect the selected Manrope heading weight
 ```
+
+## Deployment follow-up — 2026-12-03
+
+The delayed power-confirmation reply arrived after the reference benchmark had
+already completed on AC with other apps open. No further benchmark or app
+closure was needed for this workflow-only follow-up.
+
+GitHub results for `0b6ab98` showed the Pages build cancelled before deployment.
+The live homepage still had its former Accessibility title and no a11ylens
+wordmark. This supersedes the earlier pending-deployment handoff: the source
+push succeeded, but that run did not deploy it.
+
+Review finding **R-5 (Medium)**: outer job allowances included unexpectedly slow
+OS/browser provisioning and did not leave enough time for complete browser
+audits. Pages job `143606857347` started at 16:05:38 UTC, spent 16:06:30–16:24:25
+installing browser dependencies, and was cancelled at 16:40:50 during the site
+suite. CI site job `143606857729` was cancelled at its 20-minute allowance.
+Several runtime browser jobs also cancelled. Verification and both init-trend
+jobs succeeded; cancelled suites are not reported as passing. The WebKit Node
+22 job log was unavailable (GitHub returned BlobNotFound).
+
+Fix **`e0648f1`** increases CI runtime browser job allowance from 20 to 35 minutes,
+CI site allowance from 20 to 60 minutes, and Pages build allowance from 35 to 60
+minutes. These are orchestration budgets covering provisioning and all tests.
+No individual test timeout, retry count, assertion, coverage threshold, size
+limit, init threshold or CI regression guard changed. All five site projects
+and consumer snippets remain mandatory before deployment. Permissions remain
+least-privilege; no dependency, application code, storage or runtime network
+behaviour changed.
+
+The installed `actionlint` accepted both workflows, and lint/typecheck passed
+before the fix commit. Fresh `npm run verify` passed: 201 unit tests, seven
+performance helper tests, SSR checks, all builds, the unchanged size budget,
+publint and type-consumer package checks. Runtime-only npm audit reported zero
+vulnerabilities. No frontend source changed, so the prior dated browser evidence
+is retained rather than presented as a new browser run. The new hosted run must
+finish before the live rebrand can be called deployed.
