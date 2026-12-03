@@ -18,7 +18,9 @@ card grids, invented customers, certifications or compliance claims.
 
 ## Typography
 
-- Paytone One, weight 400: website display headings and the outlined identity.
+- Paytone-derived A11yLens Display, weight 400: website display headings.
+  Preserve the original Paytone One outline identity. The subset name honours
+  the font license; see branding.md.
 - Plus Jakarta Sans, weights 400–800: reading text, navigation and controls.
 - Native UI monospace: code and commands.
 - Self-host both website fonts, preload them and use font-display: swap.

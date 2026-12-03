@@ -8,7 +8,7 @@ test('local editorial media and typography load with their real content types', 
   const errors = await loadSite(page, '');
   for (const [path, mime] of [
     ['fonts/plus-jakarta-sans-latin.woff2', 'font/woff2'],
-    ['fonts/paytone-one-latin.woff2', 'font/woff2'],
+    ['fonts/a11ylens-display-latin.woff2', 'font/woff2'],
     ['images/editorial-demo.webp', 'image/webp'],
     ['images/toolkit-white.webp', 'image/webp'],
   ]) {

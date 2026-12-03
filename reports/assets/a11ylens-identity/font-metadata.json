@@ -1,0 +1,27 @@
+{
+  "family": "A11yLens Display",
+  "derivedFrom": "Paytone One",
+  "unchangedTables": {
+    "glyf": "71b7cffdc56d2991b336feb153cf599687b37bd9919335c247c620ae69321210",
+    "hmtx": "e00e7787977e6c9a2eef07142fd67f98a0d0cae941aca0e53d100ce4f0cbe713",
+    "cmap": "017067b9399cfd08386b5a14023b924e28388f4b76f9c57e8d0cfed690321be7"
+  },
+  "roundTripTables": {
+    "glyf": "71b7cffdc56d2991b336feb153cf599687b37bd9919335c247c620ae69321210",
+    "hmtx": "e00e7787977e6c9a2eef07142fd67f98a0d0cae941aca0e53d100ce4f0cbe713",
+    "cmap": "017067b9399cfd08386b5a14023b924e28388f4b76f9c57e8d0cfed690321be7"
+  },
+  "names": {
+    "0": "Copyright 2011 The Paytone Project Authors (https://github.com/googlefonts/paytoneFont)",
+    "1": "A11yLens Display",
+    "2": "Regular",
+    "3": "1.002;A11yLens;A11yLensDisplay-Regular",
+    "4": "A11yLens Display Regular",
+    "5": "Version 1.002; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.23]",
+    "6": "A11yLensDisplay-Regular",
+    "16": "A11yLens Display",
+    "17": "Regular"
+  },
+  "bytes": 24436,
+  "sha256": "ab4584b39a1cbbe667126323b1e820e5ded45d128700b69aa64aebb3893130e6"
+}

@@ -92,7 +92,7 @@ a fallback without triggering a request. Historical reports retain the identity 
 
 ## Reading-font provenance
 
-Website display headings use Paytone One (400); reading text, navigation and
+Website display headings use Paytone-derived A11yLens Display (400); reading text, navigation and
 controls use Plus Jakarta Sans (400–800). Both are self-hosted Latin subsets
 with font-display: swap and font preloads. Standalone widgets never fetch fonts.
 The former Plus Jakarta Sans binary is removed. Code keeps its native monospace stack.
@@ -107,7 +107,7 @@ combining marks and currency symbols are included; other scripts use fallbacks.
 | Font                          | Source SHA-256                                                     | Subset bytes | Subset SHA-256                                                     |
 | ----------------------------- | ------------------------------------------------------------------ | ------------ | ------------------------------------------------------------------ |
 | plus-jakarta-sans-latin.woff2 | `89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8` | 27224        | `dcc23e5ac2295ea4a9da24553f9b0a3c02e5e9b686ba27af023b24ab70855da3` |
-| paytone-one-latin.woff2       | `1c07073b0b578199b54c7866d55e2b631d285e8aa4bb4fbc08809d980cd49b14` | 24332        | `e05acc555053cf41ababdcbe15ddbab39055e6aad91c39001d1681091214f029` |
+| a11ylens-display-latin.woff2  | `1c07073b0b578199b54c7866d55e2b631d285e8aa4bb4fbc08809d980cd49b14` | 24436        | `ab4584b39a1cbbe667126323b1e820e5ded45d128700b69aa64aebb3893130e6` |
 
 ## Package rename
 
@@ -119,3 +119,14 @@ unchanged to preserve visitor preferences, and private CSS/event identifiers
 remain stable. Repository and Pages URLs still use the actual accessibility
 repository. The old published CDN release retains its original global and hash;
 it is not the newly named package. Publication is reserved for the maintainer.
+
+## Reserved font name handling
+
+Paytone One declares Reserved Font Names. The website Latin subset is therefore
+named **A11yLens Display** internally and in CSS, with the original letterforms
+unchanged. This is the selected Paytone-derived display style, not a replacement
+design. Source credit and the original OFL/RFN notice remain in
+Paytone-One-OFL.txt; FONTLOG.txt identifies the subset and metadata change.
+Glyph, metric and character-map hashes before/after renaming are identical;
+see reports/assets/a11ylens-identity/font-metadata.json. Original artwork
+outlines remain unchanged. See the [OFL modification guidance](https://openfontlicense.org/how-to-modify-ofl-fonts/).

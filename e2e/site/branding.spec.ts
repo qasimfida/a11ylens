@@ -47,7 +47,7 @@ test('reading text and the hosted widget share the local Plus Jakarta Sans pairi
   await expect(page.locator('h1')).toHaveCSS('font-weight', '400');
   expect(
     await page.locator('h1').evaluate((e) => getComputedStyle(e).fontFamily),
-  ).toContain('Paytone One');
+  ).toContain('A11yLens Display');
   expect(
     await page.evaluate(() =>
       document.fonts.check('600 32px "Plus Jakarta Sans"'),

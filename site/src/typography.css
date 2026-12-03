@@ -17,9 +17,9 @@
 }
 
 @font-face {
-  font-family: 'Paytone One';
+  font-family: 'A11yLens Display';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('/fonts/paytone-one-latin.woff2') format('woff2');
+  src: url('/fonts/a11ylens-display-latin.woff2') format('woff2');
 }

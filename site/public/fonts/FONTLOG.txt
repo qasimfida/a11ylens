@@ -1,0 +1,7 @@
+a11ylens Display — Latin subset of Paytone One
+3 December 2026: Latin subsetting and internal font renaming by Qasim Fida.
+Original Paytone One glyph outlines, metrics and character mapping are unchanged
+from the Latin subset. Internal family/full/PostScript names are A11yLens Display,
+A11yLens Display Regular and A11yLensDisplay-Regular.
+The original authors, copyright, Reserved Font Names and SIL OFL are retained
+in Paytone-One-OFL.txt. This modified font is distributed under the same OFL.
