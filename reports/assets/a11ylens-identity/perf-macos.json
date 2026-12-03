@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-03T16:04:11.983Z",
+  "source": "f32a3689fe9d6eb396f993c4d3a149fb25ba9850",
+  "mode": "macos-reference",
+  "machine": {
+    "model": "Mac15,6",
+    "chip": "Apple M3 Pro",
+    "ramBytes": 19327352832,
+    "platform": "darwin",
+    "architecture": "arm64",
+    "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+    "node": "v24.13.0",
+    "logicalCpus": 11
+  },
+  "conditions": {
+    "power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22544483)\t42%; charging; 1:55 remaining present: true",
+    "otherAppsClosed": false,
+    "appsConditionException": "Maintainer explicitly requested running with other apps open.",
+    "headless": true,
+    "tracing": false
+  },
+  "method": {
+    "warmupRuns": 5,
+    "measuredRuns": 30,
+    "timer": "performance.now around init() only",
+    "fixture": "plain semantic host; 5000 paragraphs; default options; empty storage",
+    "gate": "median <= 50 ms per engine",
+    "median": "mean of middle pair",
+    "p95": "nearest rank"
+  },
+  "browsers": {
+    "chromium": {
+      "version": "158.0.8127.18",
+      "warmups": [
+        9, 0.7999999970197678, 0.7000000029802322, 0.7000000029802322,
+        0.7000000029802322
+      ],
+      "samples": [
+        0.5, 0.7999999970197678, 0.7000000029802322, 0.6000000089406967,
+        1.9000000059604645, 1.7999999970197678, 1.7999999970197678,
+        2.2000000029802322, 1.2999999970197678, 1.2000000029802322,
+        0.9000000059604645, 2.5999999940395355, 2.6000000089406967, 3,
+        2.6000000089406967, 2.2000000029802322, 2.2000000029802322,
+        2.2999999970197678, 2.2999999970197678, 2.800000011920929,
+        2.4000000059604645, 2.4000000059604645, 2.2000000029802322, 2.5,
+        2.2000000029802322, 2.6000000089406967, 2.2999999970197678,
+        1.6000000089406967, 2.2999999970197678, 2.2999999970197678
+      ],
+      "medianMs": 2.2000000029802322,
+      "p95Ms": 2.800000011920929,
+      "guard": null,
+      "pass": true
+    },
+    "webkit": {
+      "version": "27.2",
+      "warmups": [14, 1, 2, 1, 1],
+      "samples": [
+        2, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 2, 3, 4, 3, 3, 3, 3, 4, 3, 3, 3, 2, 2,
+        3, 3, 4, 3, 3, 4
+      ],
+      "medianMs": 3,
+      "p95Ms": 4,
+      "guard": null,
+      "pass": true
+    }
+  },
+  "pass": true
+}

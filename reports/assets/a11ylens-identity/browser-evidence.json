@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03T15:54:18.486Z",
+  "site": {
+    "minimumTextContrast": 4.8409083016794385,
+    "lowContrastText": [],
+    "minimumTarget": 44
+  },
+  "fonts": [
+    {
+      "family": "Plus Jakarta Sans",
+      "status": "loaded"
+    },
+    {
+      "family": "Paytone One",
+      "status": "loaded"
+    }
+  ],
+  "keyboard": [
+    {
+      "role": "BUTTON",
+      "name": "Close",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Quick controls: Dark mode",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Quick controls: High contrast",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Quick controls: Reading guide",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Quick controls: Reading mask",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Quick controls: Stop animations",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Quick controls: Focus highlight",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Decrease Font size",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Increase Font size",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Decrease Line height",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Increase Line height",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Decrease Letter spacing",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Increase Letter spacing",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Decrease Word spacing",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Increase Word spacing",
+      "focusVisible": true
+    },
+    {
+      "role": "INPUT",
+      "name": "Off",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Decrease Content scale",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Increase Content scale",
+      "focusVisible": true
+    },
+    {
+      "role": "INPUT",
+      "name": "",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Dark mode",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "High contrast",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Monochrome",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Low saturation",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Reading guide",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Reading mask",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Highlight links",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Highlight headings",
+      "focusVisible": true
+    },
+    {
+      "role": "INPUT",
+      "name": "",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Stop animations",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Focus highlight",
+      "focusVisible": true
+    },
+    {
+      "role": "BUTTON",
+      "name": "Reset all",
+      "focusVisible": true
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "thirdParty": [],
+  "dialogVisibleAfterTabWalk": false,
+  "focusReturn": true,
+  "axe": [],
+  "mobileOverflow": 0
+}

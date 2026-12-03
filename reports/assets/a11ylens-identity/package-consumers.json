@@ -1,0 +1,340 @@
+{
+  "compatibility": [
+    {
+      "version": "17.0.2",
+      "strictMode": true,
+      "restored": true,
+      "ssrMarkup": ""
+    },
+    {
+      "version": "18.3.1",
+      "strictMode": true,
+      "restored": true,
+      "ssrMarkup": ""
+    }
+  ],
+  "bundleAudit": {
+    "rawBytes": 81510,
+    "gzipBytes": 26221,
+    "sourceMapRawAttribution": {
+      "wrapper/unmapped": 606,
+      "entry": 140,
+      "features": 26706,
+      "core": 14332,
+      "ui": 39726
+    },
+    "coreSourceCount": 65,
+    "reactSources": ["../src/react/index.ts"],
+    "reactEsmBytes": 424,
+    "reactCjsBytes": 880,
+    "unusedImportOutput": "var e = 1;\nexport { e as retained };",
+    "combinedCoreModuleCount": 1,
+    "combinedReactModuleCount": 1
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "dist/a11ylens.min.js",
+    "dist/a11ylens.min.js.map",
+    "dist/index.cjs",
+    "dist/index.cjs.map",
+    "dist/index.d.cts",
+    "dist/index.d.ts",
+    "dist/index.mjs",
+    "dist/index.mjs.map",
+    "dist/react.cjs",
+    "dist/react.cjs.map",
+    "dist/react.d.cts",
+    "dist/react.d.ts",
+    "dist/react.mjs",
+    "dist/react.mjs.map",
+    "package.json"
+  ],
+  "sri": "sha384-8Ob0PtTo4rvFe+ZQqp2Sti/VQ5plY5JNa3jyOSy6QcdUcfo4JK9Pv8HzYP1N+8sf",
+  "examples": ["html", "node-ssr-check", "react-vite", "nextjs", "consumers"],
+  "types": ["Node16 ESM/CJS", "Bundler ESM/TSX"],
+  "rows": [
+    {
+      "browser": "chromium",
+      "format": "html",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "chromium",
+      "format": "cdn",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "chromium",
+      "format": "esm",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "chromium",
+      "format": "react",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": [
+        {
+          "owner": "effect",
+          "hiddenBeforeShortcut": true
+        },
+        {
+          "owner": "component",
+          "hiddenBeforeShortcut": false
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "format": "next",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": [
+        {
+          "owner": "next",
+          "hiddenBeforeShortcut": false
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "format": "html",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "firefox",
+      "format": "cdn",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "firefox",
+      "format": "esm",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "firefox",
+      "format": "react",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": [
+        {
+          "owner": "effect",
+          "hiddenBeforeShortcut": true
+        },
+        {
+          "owner": "component",
+          "hiddenBeforeShortcut": false
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "format": "next",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": [
+        {
+          "owner": "next",
+          "hiddenBeforeShortcut": false
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "format": "html",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "webkit",
+      "format": "cdn",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "webkit",
+      "format": "esm",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": []
+    },
+    {
+      "browser": "webkit",
+      "format": "react",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": [
+        {
+          "owner": "effect",
+          "hiddenBeforeShortcut": true
+        },
+        {
+          "owner": "component",
+          "hiddenBeforeShortcut": false
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "format": "next",
+      "axeClosed": 0,
+      "axeOpen": 0,
+      "measured": {
+        "minimumTarget": 24,
+        "focusWidth": 3,
+        "focusIndicator": "icon-stroke",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "overflow": 0
+      },
+      "tabStops": 30,
+      "remounts": [
+        {
+          "owner": "next",
+          "hiddenBeforeShortcut": false
+        }
+      ]
+    }
+  ]
+}

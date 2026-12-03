@@ -1,0 +1,262 @@
+[
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop light forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop light forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop light forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":13.994023083921398,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":13.994023083921398},\"iconRatio\":21,\"minimumBoundaryContrast\":13.994023083921398,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop light forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":13.994023083921398,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":13.994023083921398},\"iconRatio\":21,\"minimumBoundaryContrast\":13.994023083921398,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop dark forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop dark forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop dark forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":19.555999999999997,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":19.555999999999997},\"iconRatio\":21,\"minimumBoundaryContrast\":19.555999999999997,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium desktop dark forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":19.555999999999997,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":19.555999999999997},\"iconRatio\":21,\"minimumBoundaryContrast\":19.555999999999997,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 light forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 light forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 light forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":13.994023083921398,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":13.994023083921398},\"iconRatio\":21,\"minimumBoundaryContrast\":13.994023083921398,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 light forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":13.994023083921398,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":13.994023083921398},\"iconRatio\":21,\"minimumBoundaryContrast\":13.994023083921398,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 dark forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 dark forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 dark forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":19.555999999999997,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":19.555999999999997},\"iconRatio\":21,\"minimumBoundaryContrast\":19.555999999999997,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "chromium 320x256 dark forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":19.555999999999997,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":19.555999999999997},\"iconRatio\":21,\"minimumBoundaryContrast\":19.555999999999997,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "chromium standard {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "chromium forced {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "chromium reduced {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "chromium dark {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "chromium rtl {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_HEAP",
+    "output": "chromium {\"warmup\":1000,\"gcMode\":\"stress-descriptor-array-trimming\",\"retained\":[0,0,0,0,0,0],\"rows\":[{\"cycles\":0,\"bytes\":1842904,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":40,\"bytes\":1842904,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":80,\"bytes\":1842904,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":120,\"bytes\":1842904,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":160,\"bytes\":1842904,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":200,\"bytes\":1842904,\"nodes\":38,\"listeners\":13,\"retained\":0}],\"slopeBytesPerCycle\":0,\"standardError\":0,\"lower95\":0}"
+  },
+  {
+    "kind": "QA_HEAP_CONTROL",
+    "output": "chromium {\"rows\":[{\"cycles\":0,\"bytes\":1842904,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":40,\"bytes\":1844328,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":80,\"bytes\":1845124,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":120,\"bytes\":1845996,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":160,\"bytes\":1846984,\"nodes\":38,\"listeners\":13,\"retained\":0},{\"cycles\":200,\"bytes\":1847624,\"nodes\":38,\"listeners\":13,\"retained\":0}],\"slopeBytesPerCycle\":23.17142857142857,\"standardError\":1.2675006205636556,\"lower95\":19.652282810967712}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop light forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop light forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop light forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop light forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop dark forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop dark forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop dark forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox desktop dark forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 light forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 light forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 light forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 light forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 dark forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 dark forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 dark forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "firefox 320x256 dark forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "firefox standard {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "firefox forced {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "firefox reduced {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "firefox dark {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "firefox rtl {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop light forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop light forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop light forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop light forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop dark forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop dark forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop dark forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":6.976929929999852,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":6.976929929999852},\"iconRatio\":16.67115667431794,\"minimumBoundaryContrast\":6.976929929999852,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit desktop dark forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":6.976929929999852,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":6.976929929999852},\"iconRatio\":16.67115667431794,\"minimumBoundaryContrast\":6.976929929999852,\"panel\":{\"left\":864,\"right\":1264,\"top\":148,\"bottom\":828,\"width\":400,\"height\":680,\"scrollWidth\":398,\"clientWidth\":398,\"scrollHeight\":678,\"clientHeight\":678}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 light forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 light forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":5.6893868923283,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":5.837114539496812},\"iconRatio\":6.126331458926024,\"minimumBoundaryContrast\":3.398749425658607,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 light forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 light forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.397615840239814,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":9.397615840239814},\"iconRatio\":21,\"minimumBoundaryContrast\":9.397615840239814,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 dark forced=none motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 dark forced=none motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":9.302799588206662,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":10.348754455667434},\"iconRatio\":9.564904240246946,\"minimumBoundaryContrast\":3.645232024890578,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1022,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 dark forced=active motion=no-preference {\"minimumTarget\":24,\"minimumTextContrast\":6.976929929999852,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":6.976929929999852},\"iconRatio\":16.67115667431794,\"minimumBoundaryContrast\":6.976929929999852,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "PANEL_A11Y",
+    "output": "webkit 320x256 dark forced=active motion=reduce {\"minimumTarget\":24,\"minimumTextContrast\":6.976929929999852,\"focus\":{\"width\":3,\"style\":\"solid\",\"ratio\":6.976929929999852},\"iconRatio\":16.67115667431794,\"minimumBoundaryContrast\":6.976929929999852,\"panel\":{\"left\":8,\"right\":312,\"top\":8,\"bottom\":184,\"width\":304,\"height\":176,\"scrollWidth\":302,\"clientWidth\":302,\"scrollHeight\":1138,\"clientHeight\":174}}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "webkit standard {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "webkit forced {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "webkit reduced {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "webkit dark {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  },
+  {
+    "kind": "QA_KEYBOARD",
+    "output": "webkit rtl {\"changed\":[\"fontSize\",\"lineHeight\",\"letterSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\"],\"path\":[\"Close\",\"Quick controls: Dark mode\",\"Quick controls: High contrast\",\"Quick controls: Reading guide\",\"Quick controls: Reading mask\",\"Quick controls: Stop animations\",\"Quick controls: Focus highlight\",\"fontSize\",\"fontSize\",\"lineHeight\",\"lineHeight\",\"letterSpacing\",\"letterSpacing\",\"wordSpacing\",\"wordSpacing\",\"textAlign\",\"contentScale\",\"contentScale\",\"readableFont\",\"darkMode\",\"highContrast\",\"monochrome\",\"lowSaturation\",\"readingGuide\",\"readingMask\",\"highlightLinks\",\"highlightHeadings\",\"bigCursor\",\"stopAnimations\",\"focusHighlight\",\"Reset all\"],\"outside\":true,\"auditedConfigurations\":18,\"auditPage\":\"independent\"}"
+  }
+]

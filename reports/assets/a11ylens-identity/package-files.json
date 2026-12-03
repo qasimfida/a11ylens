@@ -1,0 +1,101 @@
+[
+  {
+    "id": "@widgets/a11ylens@0.1.1",
+    "name": "@widgets/a11ylens",
+    "version": "0.1.1",
+    "size": 284089,
+    "unpackedSize": 1007674,
+    "shasum": "f8f9ce31a558f5544be7b2a067b7d3ea8b7c9002",
+    "integrity": "sha512-TZYY3hOFDdMRNHIQjOh6thO0ozh1npwxc24Nyv1n/TfoxjzC27o+dGw1PGvH1UoSKMncah2RU956azKBD0kS4w==",
+    "filename": "widgets-a11ylens-0.1.1.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 1091,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 3985,
+        "mode": 420
+      },
+      {
+        "path": "dist/a11ylens.min.js",
+        "size": 81510,
+        "mode": 420
+      },
+      {
+        "path": "dist/a11ylens.min.js.map",
+        "size": 245974,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.cjs",
+        "size": 81386,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.cjs.map",
+        "size": 246007,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.d.cts",
+        "size": 5217,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.d.ts",
+        "size": 5217,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.mjs",
+        "size": 80912,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.mjs.map",
+        "size": 245879,
+        "mode": 420
+      },
+      {
+        "path": "dist/react.cjs",
+        "size": 880,
+        "mode": 420
+      },
+      {
+        "path": "dist/react.cjs.map",
+        "size": 1925,
+        "mode": 420
+      },
+      {
+        "path": "dist/react.d.cts",
+        "size": 845,
+        "mode": 420
+      },
+      {
+        "path": "dist/react.d.ts",
+        "size": 845,
+        "mode": 420
+      },
+      {
+        "path": "dist/react.mjs",
+        "size": 424,
+        "mode": 420
+      },
+      {
+        "path": "dist/react.mjs.map",
+        "size": 1833,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 3744,
+        "mode": 420
+      }
+    ],
+    "entryCount": 17,
+    "bundled": []
+  }
+]
