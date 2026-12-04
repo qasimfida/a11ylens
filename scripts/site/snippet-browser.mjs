@@ -15,7 +15,11 @@ export async function checkSnippetBrowsers(url) {
         'customization',
         'react',
         'next',
+        'react-customization',
       ]) {
+        const isReact = ['react', 'next', 'react-customization'].includes(id);
+        const customized =
+          id === 'customization' || id === 'react-customization';
         const context = await browser.newContext();
         try {
           const page = await context.newPage(),
@@ -24,7 +28,7 @@ export async function checkSnippetBrowsers(url) {
           page.on('console', (message) => {
             if (message.type() === 'error') errors.push(message.text());
           });
-          if (id === 'react' || id === 'next')
+          if (isReact)
             await page.addInitScript(() => {
               const lifecycle = { created: 0, removed: 0 };
               Reflect.set(globalThis, '__siteStrictLifecycle', lifecycle);
@@ -69,7 +73,7 @@ export async function checkSnippetBrowsers(url) {
               await page.locator('[data-accessiblit-host]').count(),
               1,
             );
-            if (id === 'react' || id === 'next')
+            if (isReact)
               await page.waitForFunction(
                 () =>
                   Reflect.get(globalThis, '__siteStrictLifecycle').created >= 2,
@@ -84,14 +88,11 @@ export async function checkSnippetBrowsers(url) {
             await launcher.click();
             await page
               .getByRole('dialog', {
-                name:
-                  id === 'customization'
-                    ? 'Reading tools'
-                    : 'Accessibility options',
+                name: customized ? 'Reading tools' : 'Accessibility options',
                 exact: true,
               })
               .waitFor();
-            if (id === 'customization') {
+            if (customized) {
               assert.equal(
                 await page.locator('.accessiblit-brand').textContent(),
                 'Your site',
@@ -124,12 +125,11 @@ export async function checkSnippetBrowsers(url) {
             );
           }
           assert.deepEqual(errors, []);
-          const strictMode =
-            id === 'react' || id === 'next'
-              ? await page.evaluate(() =>
-                  Reflect.get(globalThis, '__siteStrictLifecycle'),
-                )
-              : null;
+          const strictMode = isReact
+            ? await page.evaluate(() =>
+                Reflect.get(globalThis, '__siteStrictLifecycle'),
+              )
+            : null;
           if (strictMode) assert.equal(strictMode.created, strictMode.removed);
           rows.push({
             browser: name,

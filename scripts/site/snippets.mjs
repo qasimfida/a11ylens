@@ -36,6 +36,7 @@ export function siteSnippets() {
       'private-registry',
       'lifecycle',
       'customization',
+      'react-customization',
     ].sort(),
   );
   return snippets;

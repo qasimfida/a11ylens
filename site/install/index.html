@@ -188,6 +188,7 @@
         <div class="docs-layout">
           <nav class="on-this-page" aria-label="Installation methods">
             <span class="docs-rail-label">Get started</span>
+            <a href="#popup-customization">Popup customization</a>
             <a href="#cdn">CDN</a><a href="#npm">npm</a
             ><a href="#html">HTML / JavaScript</a
             ><a href="#self-hosted">Self-hosted file</a
@@ -206,6 +207,11 @@
                 initialise in the browser and release it when your application
                 unmounts.
               </p>
+              <p>
+                <a class="button" href="#popup-customization"
+                  >Popup customization and props</a
+                >
+              </p>
               <ol class="docs-steps">
                 <li>
                   <strong>Load the package</strong
@@ -221,6 +227,225 @@
                 </li>
               </ol>
             </div>
+            <section aria-labelledby="popup-customization">
+              <h2 id="popup-customization">Customize the popup</h2>
+              <p>
+                Change the logo, header text, shortcuts, icons, button labels,
+                card columns and section order through typed options. The same
+                object works with <code>init(options)</code>,
+                <code>useA11yLens(options)</code> and
+                <code>&lt;A11yLensWidget {...options} /&gt;</code>.
+              </p>
+              <p>
+                In plain JavaScript or TypeScript, use the
+                <a href="%BASE_URL%options/#customization"
+                  >complete init customization example</a
+                >. In React, pass those options as props, as shown below. In
+                Next.js App Router, put this component in a
+                <code>'use client'</code> wrapper. Use one component, hook or
+                init call to own the widget, rather than combining them.
+              </p>
+              <div
+                class="table-scroll"
+                tabindex="0"
+                role="region"
+                aria-labelledby="popup-props-table"
+              >
+                <table>
+                  <caption id="popup-props-table">
+                    Popup customization props and options
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Option</th>
+                      <th scope="col">What it changes</th>
+                      <th scope="col">Example</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row"><code>ui.branding.name</code></th>
+                      <td>Name shown in the popup header.</td>
+                      <td><code>Your site</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>ui.branding.logo</code></th>
+                      <td>
+                        Shared launcher/header logo as local SVG path data, in a
+                        24×24 viewBox.
+                      </td>
+                      <td><code>[&#x27;M5 4h4v12h10v4H5z&#x27;]</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <code>messages.panelTitle / panelDescription</code>
+                      </th>
+                      <td>Header title and description, as plain text.</td>
+                      <td><code>Reading tools</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <code
+                          >messages.close / reset / increase / decrease</code
+                        >
+                      </th>
+                      <td>Accessible button labels.</td>
+                      <td><code>Reset preferences</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <code
+                          >messages.featureLabels / featureDescriptions</code
+                        >
+                      </th>
+                      <td>
+                        Visible feature names and descriptions, keyed by
+                        FeatureId.
+                      </td>
+                      <td><code>{ darkMode: &#x27;Night view&#x27; }</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>ui.shortcuts</code></th>
+                      <td>
+                        An ordered list of up to six available on/off features;
+                        false hides the row.
+                      </td>
+                      <td>
+                        <code
+                          >[&#x27;darkMode&#x27;,
+                          &#x27;readingGuide&#x27;]</code
+                        >
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>messages.quickControls</code></th>
+                      <td>Accessible name for the shortcuts group.</td>
+                      <td><code>Favourites</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>ui.icons</code></th>
+                      <td>
+                        Feature artwork shared by the cards and header
+                        shortcuts.
+                      </td>
+                      <td>
+                        <code
+                          >{ darkMode: [&#x27;M20 15a9 9 0 0 1-11-11A9 9 0 1 0
+                          20 15z&#x27;] }</code
+                        >
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>ui.closeIcon</code></th>
+                      <td>
+                        Close-button SVG paths; keep an accurate messages.close
+                        label.
+                      </td>
+                      <td><code>[&#x27;M6 6l12 12M18 6 6 18&#x27;]</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>ui.columns</code></th>
+                      <td>
+                        One, two or three columns for on/off cards. Narrow
+                        screens reduce columns automatically.
+                      </td>
+                      <td><code>2</code></td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>ui.sections</code></th>
+                      <td>
+                        Order, labels and per-section columns for content,
+                        colour and navigation. Omitted groups are appended.
+                      </td>
+                      <td>
+                        <code
+                          >[{ id: &#x27;colour&#x27;, label:
+                          &#x27;Appearance&#x27;, columns: 3 }]</code
+                        >
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>ui.optionLabels</code></th>
+                      <td>
+                        Labels for an option list, in its original value order;
+                        the number must match.
+                      </td>
+                      <td>
+                        <code
+                          >{ textAlign: [&#x27;Default&#x27;, &#x27;Left&#x27;,
+                          &#x27;Centre&#x27;, &#x27;Right&#x27;] }</code
+                        >
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row"><code>features / exclude</code></th>
+                      <td>
+                        Choose which features are available; section order alone
+                        does not hide a feature.
+                      </td>
+                      <td><code>exclude: [&#x27;bigCursor&#x27;]</code></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                For plain JavaScript, use the same options object with init and
+                omit the TypeScript-only type import and satisfies annotation.
+              </p>
+              <h3>React props example</h3>
+              <p>
+                The options object is kept outside render. For options that
+                depend on React state, memoize them; a changed options object
+                safely replaces the previous instance, including in StrictMode.
+              </p>
+              <pre><code data-snippet="react-customization" data-language="tsx">import type { A11yLensOptions } from '@widgets/a11ylens';
+import { A11yLensWidget } from '@widgets/a11ylens/react';
+
+// Keep this object outside render so its identity stays stable.
+const options = {
+  messages: {
+    panelTitle: 'Reading tools',
+    panelDescription: 'Choose the settings that suit you.',
+    reset: 'Reset preferences',
+    featureLabels: { darkMode: 'Night view' },
+  },
+  ui: {
+    branding: { name: 'Your site', logo: ['M5 4h4v12h10v4H5z'] },
+    columns: 2,
+    shortcuts: ['darkMode', 'readingGuide', 'stopAnimations', 'focusHighlight'],
+    sections: [
+      { id: 'content', label: 'Reading', columns: 2 },
+      { id: 'colour', label: 'Appearance', columns: 3 },
+      { id: 'navigation', label: 'Finding your place', columns: 2 },
+    ],
+    icons: { darkMode: ['M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15z'] },
+    closeIcon: ['M6 6l12 12M18 6 6 18'],
+    optionLabels: { textAlign: ['Default', 'Left', 'Centre', 'Right'] },
+  },
+} satisfies A11yLensOptions;
+
+export default function Accessibility() {
+  return &lt;A11yLensWidget {...options} /&gt;;
+}</code></pre>
+              <h3>Safe customization</h3>
+              <p>
+                Use plain text and local SVG path arrays, not SVG markup, HTML,
+                remote URLs, CSS or render callbacks. Paths use a fixed 24×24
+                viewBox and bounded geometry. Invalid fields warn and fall back
+                without throwing into the host page. Customization adds no
+                network requests or stored settings.
+              </p>
+              <p>
+                Three columns apply to on/off cards; larger controls stay full
+                width. Keep feature labels accurate. Forced colours, visible
+                focus, usable targets and cleanup always take precedence over
+                presentation options. See the
+                <a href="%BASE_URL%options/#interface-appearance"
+                  >interface appearance guide</a
+                >
+                for an owner light/dark preference.
+              </p>
+            </section>
             <section aria-labelledby="cdn">
               <h2 id="cdn">CDN script tag</h2>
               <p>

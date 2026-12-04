@@ -20,6 +20,8 @@ import { checkSnippetBrowsers } from './site/snippet-browser.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const snippets = siteSnippets();
+const reactEntries = ['react', 'next', 'react-customization'];
+const moduleEntries = ['esm', 'lifecycle', 'customization', ...reactEntries];
 const folder = mkdtempSync(join(tmpdir(), 'accessiblit-site-consumers-'));
 let server;
 try {
@@ -56,9 +58,9 @@ try {
     lstatSync(join(folder, 'node_modules/@widgets/a11ylens')).isSymbolicLink(),
     false,
   );
-  for (const id of ['esm', 'lifecycle', 'customization', 'react', 'next'])
+  for (const id of moduleEntries)
     writeFileSync(
-      join(folder, `${id}.${['react', 'next'].includes(id) ? 'tsx' : 'ts'}`),
+      join(folder, `${id}.${reactEntries.includes(id) ? 'tsx' : 'ts'}`),
       snippets.get(id).code,
     );
   const shell = [];
@@ -87,6 +89,7 @@ try {
       'customization.ts',
       'react.tsx',
       'next.tsx',
+      'react-customization.tsx',
     ],
   };
   for (const mode of ['Node16', 'Bundler']) {
@@ -118,7 +121,7 @@ try {
       snippets.get(id).code + '\n' + extra,
     );
   }
-  for (const id of ['react', 'next'])
+  for (const id of reactEntries)
     writeFileSync(
       join(folder, `${id}-entry.tsx`),
       `import { createElement, StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport Accessibility from './${id}';\nconst root = createRoot(document.getElementById('app')!);\nroot.render(createElement(StrictMode, null, createElement(Accessibility)));\nReflect.set(globalThis, '__snippetUnmount', () => root.unmount());`,
@@ -130,12 +133,9 @@ try {
     config: false,
     tsconfig: join(folder, 'tsconfig.Bundler.json'),
     entry: Object.fromEntries(
-      ['esm', 'lifecycle', 'customization', 'react', 'next'].map((id) => [
+      moduleEntries.map((id) => [
         id,
-        join(
-          folder,
-          `${id}-entry.${['react', 'next'].includes(id) ? 'tsx' : 'ts'}`,
-        ),
+        join(folder, `${id}-entry.${reactEntries.includes(id) ? 'tsx' : 'ts'}`),
       ]),
     ),
     format: ['iife'],
@@ -185,6 +185,7 @@ try {
     'customization',
     'react',
     'next',
+    'react-customization',
   ]) {
     const scripts = ['cdn', 'self-hosted'].includes(id)
       ? snippets.get(id).code
@@ -210,6 +211,7 @@ try {
         'customization',
         'react',
         'next',
+        'react-customization',
       ],
       cdnSource:
         'Real version-pinned CDN URL with release SRI; no interception.',
