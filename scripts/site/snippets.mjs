@@ -35,6 +35,7 @@ export function siteSnippets() {
       'git',
       'private-registry',
       'lifecycle',
+      'customization',
     ].sort(),
   );
   return snippets;

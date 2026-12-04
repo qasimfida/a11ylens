@@ -12,6 +12,7 @@ export async function checkSnippetBrowsers(url) {
         'self-hosted',
         'esm',
         'lifecycle',
+        'customization',
         'react',
         'next',
       ]) {
@@ -82,8 +83,30 @@ export async function checkSnippetBrowsers(url) {
             }
             await launcher.click();
             await page
-              .getByRole('dialog', { name: 'Accessibility options' })
+              .getByRole('dialog', {
+                name:
+                  id === 'customization'
+                    ? 'Reading tools'
+                    : 'Accessibility options',
+                exact: true,
+              })
               .waitFor();
+            if (id === 'customization') {
+              assert.equal(
+                await page.locator('.accessiblit-brand').textContent(),
+                'Your site',
+              );
+              const card = page.getByRole('button', {
+                name: 'Night view',
+                exact: true,
+              });
+              await card.click();
+              assert.equal(await card.getAttribute('aria-pressed'), 'true');
+              await page
+                .getByRole('button', { name: 'Reset preferences', exact: true })
+                .click();
+              assert.equal(await card.getAttribute('aria-pressed'), 'false');
+            }
             await page
               .getByRole('button', { name: 'Close', exact: true })
               .click();

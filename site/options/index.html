@@ -294,6 +294,42 @@
             </tbody>
           </table>
         </div>
+        <section aria-labelledby="customization">
+          <h2 id="customization">Make the toolkit yours</h2>
+          <p>
+            Use the same options with init, useA11yLens or A11yLensWidget props.
+            Set labels through messages, and use ui for local vector branding,
+            icons, ordered shortcuts and responsive section grids.
+          </p>
+          <pre><code data-snippet="customization" data-language="ts">import { init, type A11yLensOptions } from &#x27;@widgets/a11ylens&#x27;;
+
+const options = {
+  messages: {
+    panelTitle: &#x27;Reading tools&#x27;,
+    reset: &#x27;Reset preferences&#x27;,
+    featureLabels: { darkMode: &#x27;Night view&#x27; },
+  },
+  ui: {
+    branding: { name: &#x27;Your site&#x27;, logo: [&#x27;M5 4h4v12h10v4H5z&#x27;] },
+    columns: 2,
+    sections: [{ id: &#x27;colour&#x27;, label: &#x27;Appearance&#x27;, columns: 3 }],
+    shortcuts: [&#x27;darkMode&#x27;, &#x27;readingGuide&#x27;, &#x27;stopAnimations&#x27;],
+    icons: { darkMode: [&#x27;M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15z&#x27;] },
+    optionLabels: { textAlign: [&#x27;Default&#x27;, &#x27;Left&#x27;, &#x27;Centre&#x27;, &#x27;Right&#x27;] },
+  },
+} satisfies A11yLensOptions;
+
+const widget = init(options);</code></pre>
+          <p>
+            Icons are bounded SVG paths in a 24×24 viewBox, not HTML or URLs.
+            Invalid fields warn and use defaults. Option labels must match the
+            number and order of the existing choices. Omitted sections remain
+            available, and narrow layouts reduce columns to preserve usability.
+            Set shortcuts to false to hide the row. Keep React options stable
+            with a module-level object or useMemo; changed props recreate the
+            widget safely. These options add no requests or stored settings.
+          </p>
+        </section>
         <section>
           <h2>Instance lifecycle</h2>
           <p>

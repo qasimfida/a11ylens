@@ -56,7 +56,7 @@ try {
     lstatSync(join(folder, 'node_modules/@widgets/a11ylens')).isSymbolicLink(),
     false,
   );
-  for (const id of ['esm', 'lifecycle', 'react', 'next'])
+  for (const id of ['esm', 'lifecycle', 'customization', 'react', 'next'])
     writeFileSync(
       join(folder, `${id}.${['react', 'next'].includes(id) ? 'tsx' : 'ts'}`),
       snippets.get(id).code,
@@ -81,7 +81,13 @@ try {
       jsx: 'react-jsx',
       skipLibCheck: true,
     },
-    include: ['esm.ts', 'lifecycle.ts', 'react.tsx', 'next.tsx'],
+    include: [
+      'esm.ts',
+      'lifecycle.ts',
+      'customization.ts',
+      'react.tsx',
+      'next.tsx',
+    ],
   };
   for (const mode of ['Node16', 'Bundler']) {
     const file = join(folder, `tsconfig.${mode}.json`);
@@ -102,7 +108,7 @@ try {
       folder,
     );
   }
-  for (const id of ['esm', 'lifecycle']) {
+  for (const id of ['esm', 'lifecycle', 'customization']) {
     const extra =
       id === 'lifecycle'
         ? "Reflect.set(globalThis, '__snippetState', state);"
@@ -124,7 +130,7 @@ try {
     config: false,
     tsconfig: join(folder, 'tsconfig.Bundler.json'),
     entry: Object.fromEntries(
-      ['esm', 'lifecycle', 'react', 'next'].map((id) => [
+      ['esm', 'lifecycle', 'customization', 'react', 'next'].map((id) => [
         id,
         join(
           folder,
@@ -176,6 +182,7 @@ try {
     'self-hosted',
     'esm',
     'lifecycle',
+    'customization',
     'react',
     'next',
   ]) {
@@ -196,7 +203,14 @@ try {
       types: ['Node16', 'Bundler'],
       shellSyntax: shell,
       installedTarball: packed.filename,
-      packedEntries: ['self-hosted', 'esm', 'lifecycle', 'react', 'next'],
+      packedEntries: [
+        'self-hosted',
+        'esm',
+        'lifecycle',
+        'customization',
+        'react',
+        'next',
+      ],
       cdnSource:
         'Real version-pinned CDN URL with release SRI; no interception.',
       strictModeDevelopment: true,
