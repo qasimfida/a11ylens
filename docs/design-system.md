@@ -85,7 +85,8 @@ modified clicks and anchor clearance. Never hijack cross-document navigation.
 Progressive, interruptible motion describes hierarchy without delaying content.
 Entry settles over 650 ms and 20 px on each viewport re-entry; leaving cancels
 the effect and makes it eligible to replay. Content stays visible throughout. The five hero layers scrub with scroll position: four illustrative cards shrink
-and converge behind the stationary toolkit image, then spread again on reverse
+and converge around the stationary toolkit image, retaining visible outer edges
+and a readable preference chip, then spread again on reverse
 scroll. Geometry is cached outside scroll frames; the mobile composition is
 compact and motion preferences retain a static five-layer view. Fine-pointer hover
 uses at most 3 px lift or 1.015 scale over 180–220 ms. Journey selection uses one

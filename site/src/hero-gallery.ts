@@ -72,28 +72,55 @@ export function startHeroGallery(doc: Document): () => void {
           box: layer.element.getBoundingClientRect(),
         }));
         top = bounds.top + view.scrollY;
+        const captionTop =
+          stage.querySelector('figcaption')?.getBoundingClientRect().top ??
+          bounds.bottom;
+        const clamp = (n: number, low: number, high: number) =>
+          Math.max(low, Math.min(high, n));
         for (const { name, box } of geometry) {
+          const scale = Math.max(
+            0.1,
+            Math.min(
+              1,
+              (main.width * 0.82) / Math.max(1, box.width),
+              (main.height * 0.82) / Math.max(1, box.height),
+            ),
+          );
+          const width = box.width * scale,
+            height = box.height * scale;
+          const peek = main.width * 0.18;
+          let x = main.left + main.width / 2,
+            y = main.top + main.height / 2;
+          if (name === 'reading') x = main.left - peek + width / 2;
+          if (name === 'studio') x = main.right + peek - width / 2;
+          if (name === 'store') {
+            x = main.right + peek * 0.6 - width / 2;
+            y -= main.height * 0.06;
+          }
+          if (name === 'setting')
+            y = Math.min(
+              main.bottom + 8 * zoom + height / 2,
+              captionTop - 12 * zoom - height / 2,
+            );
+          x = clamp(
+            x,
+            bounds.left + width / 2 + 4 * zoom,
+            bounds.right - width / 2 - 4 * zoom,
+          );
+          y = clamp(
+            y,
+            bounds.top + height / 2 + 4 * zoom,
+            captionTop - 12 * zoom - height / 2,
+          );
           root.style.setProperty(
             `--site-gallery-${name}-x`,
-            `${(main.left + main.width / 2 - box.left - box.width / 2) / zoom}px`,
+            `${(x - box.left - box.width / 2) / zoom}px`,
           );
           root.style.setProperty(
             `--site-gallery-${name}-y`,
-            `${(main.top + main.height / 2 - box.top - box.height / 2) / zoom}px`,
+            `${(y - box.top - box.height / 2) / zoom}px`,
           );
-          root.style.setProperty(
-            `--site-gallery-${name}-scale`,
-            String(
-              Math.max(
-                0.1,
-                Math.min(
-                  1,
-                  (main.width * 0.82) / Math.max(1, box.width),
-                  (main.height * 0.82) / Math.max(1, box.height),
-                ),
-              ),
-            ),
-          );
+          root.style.setProperty(`--site-gallery-${name}-scale`, String(scale));
         }
         dirty = false;
       }

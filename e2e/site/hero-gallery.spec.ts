@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { loadSite } from './helpers';
 
-test('five hero layers converge behind the centre and spread on reverse scroll', async ({
+test('five hero layers retain visible edges when converged and spread on reverse scroll', async ({
   page,
 }) => {
   const errors = await loadSite(page, '');
@@ -34,6 +34,7 @@ test('five hero layers converge behind the centre and spread on reverse scroll',
       ),
     ].map((e) => ({
       main: main.toJSON(),
+      stage: stage.getBoundingClientRect().toJSON(),
       box: e.getBoundingClientRect().toJSON(),
       z: Number(getComputedStyle(e).zIndex),
       mainZ: Number(
@@ -41,11 +42,19 @@ test('five hero layers converge behind the centre and spread on reverse scroll',
       ),
     }));
   });
-  for (const { main, box, z, mainZ } of geometry) {
-    expect(box.left).toBeGreaterThanOrEqual(main.left - 1);
-    expect(box.right).toBeLessThanOrEqual(main.right + 1);
-    expect(box.top).toBeGreaterThanOrEqual(main.top - 1);
-    expect(box.bottom).toBeLessThanOrEqual(main.bottom + 1);
+  for (const { main, box, stage: bounds, z, mainZ } of geometry) {
+    expect(
+      Math.max(
+        main.left - box.left,
+        box.right - main.right,
+        main.top - box.top,
+        box.bottom - main.bottom,
+      ),
+    ).toBeGreaterThanOrEqual(8);
+    expect(box.left).toBeGreaterThanOrEqual(bounds.left - 1);
+    expect(box.right).toBeLessThanOrEqual(bounds.right + 1);
+    expect(box.top).toBeGreaterThanOrEqual(bounds.top - 1);
+    expect(box.bottom).toBeLessThanOrEqual(bounds.bottom + 1);
     expect(z).toBeLessThan(mainZ);
   }
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
