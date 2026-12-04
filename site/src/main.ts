@@ -1,9 +1,11 @@
+import { startParallax } from './parallax';
 import { startSculpture } from './sculpture';
 import { startNavigation } from './navigation';
 import { startSiteMotion } from './motion';
 import { startJourney } from './journey';
 
 startNavigation(document);
+startParallax(document);
 startSculpture(document);
 startSiteMotion(document);
 startJourney(document);

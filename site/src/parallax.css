@@ -1,0 +1,25 @@
+/* Small, reversible depth lives on decorative imagery, never the page scroller. */
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  html:not(.accessiblit-stop-animations) .privacy-visual svg {
+    translate: 0 calc(var(--site-privacy-drift, 0) * -24px);
+  }
+  html:not(.accessiblit-stop-animations) .focus-scene .scene-photo {
+    translate: 0 calc(var(--site-photo-drift, 0) * 24px);
+    scale: 1.08;
+  }
+}
+@media (max-width: 48rem) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  html:not(.accessiblit-stop-animations) .privacy-visual svg {
+    translate: 0 calc(var(--site-privacy-drift, 0) * -8px);
+  }
+  html:not(.accessiblit-stop-animations) .focus-scene .scene-photo {
+    translate: 0 calc(var(--site-photo-drift, 0) * 8px);
+  }
+}
+@media print {
+  .privacy-visual svg,
+  .focus-scene .scene-photo {
+    translate: none !important;
+    scale: none !important;
+  }
+}
