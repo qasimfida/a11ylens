@@ -170,19 +170,17 @@
             The same core API works with a script tag, JavaScript modules and
             React applications. Mount one instance per document.
           </p>
-          <a class="button" href="#cdn">Start with a script tag</a>
+          <a class="button" href="#self-hosted">Start with a script tag</a>
         </div>
       </section>
       <div class="inner-content wrap">
-        <aside class="notice" aria-label="Release availability">
+        <aside class="notice" aria-label="Distribution guide">
           <p>
-            <strong
-              >Prepared package: @widgets/a11ylens (not yet published).</strong
-            >
-            The browser global is A11yLens. The redesigned demo uses the local
-            build. The pinned CDN example loads the previous published package;
-            the new organization package and React integrations are tested from
-            a locally packed tarball, not from the registry.
+            <strong>Choose your distribution.</strong> Self-host the current
+            browser build or install its packed tarball with npm. Module imports
+            use <code>@widgets/a11ylens</code>; the browser global is
+            <code>A11yLens</code>. The legacy CDN example keeps its original
+            package name, global and integrity hash.
           </p>
         </aside>
         <div class="docs-layout">
@@ -612,20 +610,22 @@ export default function Accessibility() {
             <section aria-labelledby="npm">
               <h2 id="npm">npm and ESM</h2>
               <p>
-                After the organization package is published, install it and
-                import the module from your application entry.
+                Install the built tarball in your application, then import the
+                module from your application entry. See the
+                <a href="#private">build-and-pack steps</a> to create the file.
               </p>
               <p>
-                The npm examples below are prepared for the new organization
-                package. Until it is published, use a locally packed tarball.
-                The CDN example above remains the previous published package and
-                does not include the redesigned panel.
+                The import name stays <code>@widgets/a11ylens</code> regardless
+                of whether you install a tarball or use your organization
+                registry. Check that registry for a matching release before
+                choosing registry installation. The legacy CDN release has its
+                own panel design.
               </p>
               <figure class="code-sample">
                 <figcaption>
                   Terminal<span>Integration example</span>
                 </figcaption>
-                <pre><code data-snippet="npm-install" data-language="sh">npm install @widgets/a11ylens@0.1.1</code></pre>
+                <pre><code data-snippet="npm-install" data-language="sh">npm install ./widgets-a11ylens-0.1.1.tgz</code></pre>
               </figure>
               <figure class="code-sample">
                 <figcaption>
@@ -648,7 +648,7 @@ const widget = init({ position: &#x27;bottom-left&#x27; });
                 <figcaption>
                   Terminal<span>Integration example</span>
                 </figcaption>
-                <pre><code data-snippet="react-install" data-language="sh">npm install @widgets/a11ylens@0.1.1 react react-dom</code></pre>
+                <pre><code data-snippet="react-install" data-language="sh">npm install ./widgets-a11ylens-0.1.1.tgz react react-dom</code></pre>
               </figure>
               <figure class="code-sample">
                 <figcaption>
@@ -846,7 +846,7 @@ export class A11yLensComponent {
                 <pre><code data-snippet="pack" data-language="sh">npm run build
 npm pack
 # In the consuming project:
-npm install ./path/to/widgets-accessibility-0.1.1.tgz</code></pre>
+npm install ./path/to/widgets-a11ylens-0.1.1.tgz</code></pre>
               </figure>
               <h3>Git source</h3>
               <p>
@@ -861,8 +861,8 @@ npm install ./path/to/widgets-accessibility-0.1.1.tgz</code></pre>
                   Terminal<span>Integration example</span>
                 </figcaption>
                 <pre><code data-snippet="git" data-language="sh">git clone https://github.com/qasimfida/a11ylens.git
-cd accessiblit
-git checkout 03037d0
+cd a11ylens
+git checkout 692deeb
 npm ci
 npm run build
 npm pack</code></pre>

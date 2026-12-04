@@ -1,6 +1,6 @@
 # Delivery and integration contracts
 
-The prepared package is `@widgets/a11ylens@0.1.1` (not yet published; organization access is pending) and has zero runtime dependencies. Its core exports `init`, `destroy` and TypeScript types; React is an optional peer (`>=17`) needed only for `/react`. The 0.1.1 React helper and declarations resolve the corrected package name and were previously checked from a fresh registry installation of `@qasimfida/accessibility-widget@0.1.1`; the renamed package must be checked again after publication. Choose one core delivery format per document. The React entry imports that core rather than embedding another engine.
+The package/import name is `@widgets/a11ylens@0.1.1` and has zero runtime dependencies. Its core exports `init`, `destroy` and TypeScript types; React is an optional peer (`>=17`) needed only for `/react`. The 0.1.1 React helper and declarations resolve the corrected package name and were previously checked from a fresh registry installation of `@qasimfida/accessibility-widget@0.1.1`; use a built tarball for the current package and verify registry availability before choosing a registry source. Choose one core delivery format per document. The React entry imports that core rather than embedding another engine.
 
 | Consumer       | Entry                                     | Declarations             |
 | -------------- | ----------------------------------------- | ------------------------ |

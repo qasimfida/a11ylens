@@ -111,7 +111,7 @@ combining marks and currency symbols are included; other scripts use fallbacks.
 
 ## Package rename
 
-The prepared package is `@widgets/a11ylens`; its IIFE is `a11ylens.min.js` and
+The package/import name is `@widgets/a11ylens`; its IIFE is `a11ylens.min.js` and
 exposes `A11yLens`. React consumers use `A11yLensWidget` and `useA11yLens`.
 `A11yLensOptions` and `A11yLensInstance` are the canonical public types. Legacy
 exported type/React names remain aliases. The private `accessiblit:v1` key stays

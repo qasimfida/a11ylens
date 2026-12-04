@@ -1,6 +1,6 @@
 # a11ylens
 
-a11ylens is a dependency-free accessibility personalisation widget with eighteen controls for text, colour and navigation. The prepared package name is **`@widgets/a11ylens`** (not yet published; npm organization access is pending); the new browser global is `A11yLens`. Personalisation does not make a website WCAG compliant. See the [accessibility report](https://github.com/qasimfida/a11ylens/blob/main/docs/ACCESSIBILITY.md) for tested scope and remaining manual checks.
+a11ylens is a dependency-free accessibility personalisation widget with eighteen controls for text, colour and navigation. The package/import name is **`@widgets/a11ylens`** and the browser global is `A11yLens`. Use the built tarball or self-host the browser file for this version. Personalisation does not make a website WCAG compliant. See the [accessibility report](https://github.com/qasimfida/a11ylens/blob/main/docs/ACCESSIBILITY.md) for tested scope and remaining manual checks.
 
 ## CDN
 
@@ -22,8 +22,9 @@ The hash is for the exact published IIFE, not a future build. `node scripts/sri.
 ## npm
 
 ```sh
-# After the new organization package is published:
-npm install @widgets/a11ylens@0.1.1
+# Build and pack the source checkout first: npm ci && npm run build && npm pack
+# In your application, install the resulting file:
+npm install ./widgets-a11ylens-0.1.1.tgz
 ```
 
 ```ts
