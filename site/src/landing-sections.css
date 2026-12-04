@@ -230,3 +230,29 @@ summary:hover {
   font-size: 1.1rem;
   margin-block-start: 1rem;
 }
+
+/* The local-privacy illustration belongs to the same teal/sage brand palette. */
+.privacy-disc-outer {
+  fill: #163d32;
+}
+.privacy-disc-inner {
+  fill: var(--brand-primary);
+}
+.privacy-shield {
+  fill: #dcebe2;
+}
+.privacy-check {
+  stroke: var(--brand-primary);
+}
+@media (forced-colors: active) {
+  .privacy-disc-outer,
+  .privacy-disc-inner {
+    fill: Canvas;
+  }
+  .privacy-shield {
+    fill: CanvasText;
+  }
+  .privacy-check {
+    stroke: Canvas;
+  }
+}
