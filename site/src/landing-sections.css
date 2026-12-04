@@ -49,8 +49,8 @@ summary {
   min-block-size: 44px;
 }
 summary:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+  text-decoration: none;
+  background: color-mix(in srgb, currentColor 6%, transparent);
 }
 .accordion details > p {
   padding: 0 0.25rem 1rem;
