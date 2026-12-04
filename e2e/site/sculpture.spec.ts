@@ -103,3 +103,24 @@ test('decorative assembly replays after leaving and returning to the hero', asyn
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
   await expect.poll(calls).toBeGreaterThan(0);
 });
+
+test('pointer scrolling resumes decorative depth after focus cancels it', async ({
+  page,
+  isMobile,
+}) => {
+  await page.goto('./');
+  await page.evaluate(() => window.scrollTo({ top: 300, behavior: 'instant' }));
+  const depth = () =>
+    page
+      .locator('html')
+      .evaluate((e) => e.style.getPropertyValue('--site-hero-depth'));
+  await expect.poll(depth).not.toBe('');
+  await page.locator('header .brand').focus();
+  await expect.poll(depth).toBe('');
+  if (isMobile)
+    await page.evaluate(() => window.dispatchEvent(new Event('touchmove')));
+  else await page.mouse.wheel(0, 40);
+  await expect.poll(depth).not.toBe('');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await expect.poll(depth).toBe('');
+});

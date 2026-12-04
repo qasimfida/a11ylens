@@ -119,6 +119,13 @@ export function startSculpture(doc: Document): () => void {
     },
     options,
   );
+  // Focus interrupts movement, while a deliberate pointer scroll can resume it.
+  const resume = () => {
+    interrupted = false;
+    update();
+  };
+  view.addEventListener('wheel', resume, { ...options, passive: true });
+  view.addEventListener('touchmove', resume, { ...options, passive: true });
   view.addEventListener('scroll', schedule, { ...options, passive: true });
   view.addEventListener(
     'resize',
