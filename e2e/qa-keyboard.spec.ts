@@ -49,7 +49,9 @@ for (const profile of QA_PROFILES)
           )!.shadowRoot!,
           e = root.activeElement;
         if (!e) return null;
-        const label = e.closest('.accessiblit-feature')?.querySelector('h4');
+        const label = e
+          .closest('.accessiblit-feature')
+          ?.querySelector('.accessiblit-feature-label');
         return {
           id: ids.find((id) => label?.id.endsWith(`-${id}-label`)),
           label: label?.textContent ?? '',
