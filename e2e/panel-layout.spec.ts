@@ -146,6 +146,19 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
           exact: true,
         }),
       ).toHaveCSS('font-size', '40px');
+      const card = page.locator('.accessiblit-binary-feature').last();
+      await expect(card.locator('.accessiblit-feature-label')).toHaveCSS(
+        'font-size',
+        '30px',
+      );
+      await expect(card.locator('.accessiblit-feature-description')).toHaveCSS(
+        'font-size',
+        '28px',
+      );
+      await expect(card.locator('.accessiblit-feature-description')).toHaveCSS(
+        'line-height',
+        '42px',
+      );
     }
     const clipping = await page.getByRole('dialog').evaluate((panel) =>
       [
@@ -178,6 +191,8 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
           const bounds = element.getBoundingClientRect(),
             box = panel.getBoundingClientRect();
           return {
+            font: getComputedStyle(element).font,
+            height: bounds.height,
             name:
               element.getAttribute('aria-label') ??
               element.textContent ??
@@ -190,8 +205,8 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
           };
         });
       if (!current) break;
-      expect(current.top).toBeGreaterThanOrEqual(6);
-      expect(current.bottom).toBeGreaterThanOrEqual(6);
+      expect(current.top, JSON.stringify(current)).toBeGreaterThanOrEqual(6);
+      expect(current.bottom, JSON.stringify(current)).toBeGreaterThanOrEqual(6);
       expect(current.left).toBeGreaterThanOrEqual(6);
       expect(current.right).toBeGreaterThanOrEqual(6);
       expect(current.overflow).toBeLessThanOrEqual(1);
