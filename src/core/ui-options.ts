@@ -1,4 +1,4 @@
-import { isIconPaths as paths } from './icon-paths';
+import { isIconPaths } from './icon-paths';
 import { isFeatureId, isRecord } from './schema';
 import type { FeatureId } from './types';
 
@@ -28,6 +28,13 @@ export interface WidgetUIOptions {
 const text = (v: unknown): v is string =>
   typeof v === 'string' && v.trim().length > 0 && v.length <= 256;
 const columns = (v: unknown): v is 1 | 2 | 3 => v === 1 || v === 2 || v === 3;
+// Copy before validation: array accessors must not swap a checked value on a second read.
+const snapshot = (value: unknown, limit: number): unknown[] | undefined =>
+  Array.isArray(value) && value.length <= limit ? Array.from(value) : undefined;
+const icon = (value: unknown): string[] | undefined => {
+  const copy = snapshot(value, 16);
+  return isIconPaths(copy) ? (copy as string[]) : undefined;
+};
 /** Snapshot allowlisted fields so later caller mutation cannot inject markup or change layouts. */
 export function resolveUI(
   input: unknown,
@@ -45,23 +52,26 @@ export function resolveUI(
       const value = input[key];
       if (value === undefined) continue;
       if (key === 'columns' && columns(value)) out.columns = value;
-      else if (
-        key === 'shortcuts' &&
-        (value === false ||
-          (Array.isArray(value) &&
-            value.length <= 18 &&
-            value.every(isFeatureId)))
-      )
-        out.shortcuts =
-          value === false ? false : ([...new Set(value)] as FeatureId[]);
-      else if (key === 'closeIcon' && paths(value)) out.closeIcon = [...value];
-      else if (key === 'branding' && isRecord(value)) {
+      else if (key === 'shortcuts') {
+        const copy = value === false ? false : snapshot(value, 18);
+        if (copy === false) out.shortcuts = false;
+        else if (copy && copy.every(isFeatureId))
+          out.shortcuts = [...new Set(copy)] as FeatureId[];
+        else invalid(key);
+      } else if (key === 'closeIcon') {
+        const copy = icon(value);
+        if (copy) out.closeIcon = copy;
+        else invalid(key);
+      } else if (key === 'branding' && isRecord(value)) {
         out.branding = {};
         for (const k of Object.keys(value)) {
-          if (k === 'name' && text(value[k])) out.branding.name = value[k];
-          else if (k === 'logo' && paths(value[k]))
-            out.branding.logo = [...value[k]];
-          else invalid(`branding.${k}`);
+          const item = value[k];
+          if (k === 'name' && text(item)) out.branding.name = item;
+          else if (k === 'logo') {
+            const copy = icon(item);
+            if (copy) out.branding.logo = copy;
+            else invalid('branding.logo');
+          } else invalid(`branding.${k}`);
         }
       } else if (
         (key === 'icons' || key === 'optionLabels') &&
@@ -70,16 +80,14 @@ export function resolveUI(
         const map: Record<string, string[]> = {};
         for (const id of Object.keys(value)) {
           const entry = value[id];
+          const copy = key === 'icons' ? icon(entry) : snapshot(entry, 32);
           if (
             isFeatureId(id) &&
-            (key === 'icons'
-              ? paths(entry)
-              : Array.isArray(entry) &&
-                entry.length > 0 &&
-                entry.length <= 32 &&
-                entry.every(text))
+            copy &&
+            copy.length > 0 &&
+            (key === 'icons' || copy.every(text))
           )
-            map[id] = [...(entry as string[])];
+            map[id] = copy as string[];
           else invalid(`${key}.${id}`);
         }
         out[key] = map;
@@ -89,23 +97,22 @@ export function resolveUI(
         value.length <= 3
       ) {
         const sections: SectionOptions[] = [];
-        for (const section of value) {
+        for (const section of Array.from(value)) {
+          const id = isRecord(section) ? section.id : undefined;
           if (
             !isRecord(section) ||
-            !['content', 'colour', 'navigation'].includes(
-              section.id as string,
-            ) ||
-            sections.some((s) => s.id === section.id)
+            !['content', 'colour', 'navigation'].includes(id as string) ||
+            sections.some((s) => s.id === id)
           ) {
             invalid('sections');
             continue;
           }
-          const next: SectionOptions = { id: section.id as FeatureGroup };
+          const next: SectionOptions = { id: id as FeatureGroup };
           for (const k of Object.keys(section)) {
             if (k === 'id') continue;
-            if (k === 'label' && text(section[k])) next.label = section[k];
-            else if (k === 'columns' && columns(section[k]))
-              next.columns = section[k];
+            const item = section[k];
+            if (k === 'label' && text(item)) next.label = item;
+            else if (k === 'columns' && columns(item)) next.columns = item;
             else invalid(`sections.${k}`);
           }
           sections.push(next);

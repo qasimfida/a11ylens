@@ -93,3 +93,63 @@ it('accepts bounded numeric, relative, exponent and arc commands', () => {
     }).ui.closeIcon,
   ).toHaveLength(1);
 });
+
+it('validates snapshots rather than rereading adversarial getters or sparse arrays', () => {
+  vi.spyOn(console, 'warn').mockImplementation(() => {});
+  let reads = 0;
+  const logo = ['M1 2h3'];
+  Object.defineProperty(logo, 0, {
+    get() {
+      reads++;
+      return reads === 1 ? 'M1 2h3' : '<svg onload=bad>';
+    },
+  });
+  let nameReads = 0;
+  const options = resolveOptions({
+    ui: {
+      branding: {
+        get name() {
+          nameReads++;
+          return nameReads === 1
+            ? 'Reader'
+            : {
+                toString() {
+                  throw new Error('unexpected');
+                },
+              };
+        },
+        logo,
+      },
+      sections: [
+        {
+          get id() {
+            return 'content';
+          },
+          get label() {
+            return 'Reading';
+          },
+        },
+      ],
+    },
+  });
+  expect(nameReads).toBe(1);
+  expect(reads).toBe(1);
+  expect(options.ui.branding).toEqual({ name: 'Reader', logo: ['M1 2h3'] });
+  expect(options.ui.sections?.[0]).toEqual({ id: 'content', label: 'Reading' });
+  expect(
+    resolveOptions({
+      ui: {
+        closeIcon: new Array(1),
+        shortcuts: new Array(1),
+        optionLabels: { textAlign: new Array(4) },
+      },
+    }).ui,
+  ).toEqual({ optionLabels: {} });
+});
+
+it('retains valid icon paths longer than the text-label limit', () => {
+  const path = 'M1 2' + 'h1'.repeat(200);
+  expect(
+    resolveOptions({ ui: { icons: { darkMode: [path] } } }).ui.icons?.darkMode,
+  ).toEqual([path]);
+});
