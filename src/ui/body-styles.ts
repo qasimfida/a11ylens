@@ -22,6 +22,11 @@ export const BODY_CSS = `
 .accessiblit-body .accessiblit-binary-feature[aria-pressed=true] .accessiblit-feature-icon { color:var(--ui-accent-ink); background:transparent; }
 .accessiblit-binary-feature[aria-pressed=true] .accessiblit-card-check { visibility:visible; }
 @media(forced-colors:active) { .accessiblit-body .accessiblit-binary-feature[aria-pressed=true] { color:HighlightText; background:Highlight; border-color:Highlight; forced-color-adjust:none; } }
+.accessiblit-body .accessiblit-group[data-columns="1"] { grid-template-columns:minmax(0,1fr); }
+.accessiblit-body .accessiblit-group[data-columns="3"] { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.accessiblit-body .accessiblit-group[data-columns="3"] .accessiblit-feature:not(.accessiblit-binary-feature) { grid-column:1/-1; }
+@container(max-width:340px) { .accessiblit-body .accessiblit-group[data-columns="3"] { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@container(max-width:240px) { .accessiblit-body .accessiblit-group { grid-template-columns:minmax(0,1fr)!important; } }
 @container (max-width:320px) { .accessiblit-body .accessiblit-feature:not(.accessiblit-binary-feature) { grid-column:1/-1; } }
 @media(forced-colors:active) { .accessiblit-body { background:Canvas; } .accessiblit-body .accessiblit-feature { box-shadow:none; } }
 `;

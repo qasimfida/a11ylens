@@ -45,6 +45,7 @@ export function createUI(
       prefix,
       { ...actions, close: () => close() },
       true,
+      options.ui,
     );
     scope.add(panel.destroy);
     const launcher = createLauncher(
@@ -52,6 +53,7 @@ export function createUI(
       options.messages,
       panel.element.id,
       () => toggle(),
+      options.ui,
     );
     scope.add(launcher.destroy);
     const tooltips = createTooltipTriggers(root, panel.element, options.nonce);

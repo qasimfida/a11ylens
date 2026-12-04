@@ -81,6 +81,7 @@ interface A11yLensOptions {
   offset?: { x: number; y: number };
   nonce?: string;               // for strict CSP
   messages?: Partial<Messages>; // English default, i18n-ready
+  ui?: WidgetUIOptions;         // safe branding, icons, shortcuts and section layouts
   dyslexiaFontUrl?: string;     // optional, supplied by the site owner
   onChange?: (e: ChangeEvent) => void; // opt-in hook, never receives personal data
 }

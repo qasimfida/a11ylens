@@ -10,6 +10,7 @@ export function createQuickActions(
   features: readonly Feature[],
   messages: Messages,
   actions: PanelActions,
+  shortcuts?: readonly FeatureId[] | false,
 ) {
   const scope = createScope(() => {});
   const element = doc.createElement('div');
@@ -17,10 +18,16 @@ export function createQuickActions(
   element.setAttribute('role', 'group');
   const name = messages.quickControls ?? 'Quick controls';
   element.setAttribute('aria-label', name);
-  const entries = features
-    .filter(
-      (feature) => feature.quickAccess && feature.control.type === 'toggle',
-    )
+  const selected =
+    shortcuts === false
+      ? []
+      : shortcuts
+        ? shortcuts
+            .map((id) => features.find((f) => f.id === id))
+            .filter((f): f is Feature => !!f)
+        : features.filter((f) => f.quickAccess);
+  const entries = selected
+    .filter((feature) => feature.control.type === 'toggle')
     .slice(0, 6)
     .map((feature) => {
       const label = featureText(feature, messages).label;

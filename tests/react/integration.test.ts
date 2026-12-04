@@ -95,3 +95,28 @@ it('preserves an open panel when component props have not changed', async () => 
     host.shadowRoot!.querySelector<HTMLElement>('[role=dialog]')!.hidden,
   ).toBe(false);
 });
+
+it('passes typed popup customisation props through the React helper', async () => {
+  const root = createRoot(container);
+  roots.push(root);
+  await act(() =>
+    root.render(
+      createElement(A11yLensWidget, {
+        persist: false,
+        messages: { panelTitle: 'My reading tools' },
+        ui: { branding: { name: 'My site' }, shortcuts: false, columns: 1 },
+      }),
+    ),
+  );
+  const shadow = document.querySelector('[data-accessiblit-host]')!.shadowRoot!;
+  shadow.querySelector<HTMLButtonElement>('.accessiblit-launcher')!.click();
+  expect(
+    shadow.querySelector('[role=dialog]')?.getAttribute('aria-label'),
+  ).toBe('My reading tools');
+  expect(shadow.querySelector('.accessiblit-brand')?.textContent).toBe(
+    'My site',
+  );
+  expect(
+    shadow.querySelector('.accessiblit-group')?.getAttribute('data-columns'),
+  ).toBe('1');
+});

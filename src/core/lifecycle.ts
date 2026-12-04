@@ -1,3 +1,4 @@
+import { presentFeature } from '../ui/customization';
 import { createPresentation } from './presentation';
 import { createUI } from '../ui/controller';
 import { changeText } from '../ui/presentation';
@@ -142,7 +143,13 @@ export function createLifecycle(
                 .list()
                 .find((feature) => feature.id === change.id);
               if (feature)
-                announce(changeText(feature, change.value, options.messages));
+                announce(
+                  changeText(
+                    presentFeature(feature, options.ui),
+                    change.value,
+                    options.messages,
+                  ),
+                );
             }
             ui?.update(store!.getState());
           }),

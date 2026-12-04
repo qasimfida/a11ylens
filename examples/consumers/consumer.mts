@@ -3,6 +3,7 @@ import type {
   FeatureId,
   A11yLensOptions,
   ChangeEvent,
+  WidgetUIOptions,
 } from '@widgets/a11ylens';
 const features: FeatureId[] = [
   'fontSize',
@@ -24,7 +25,15 @@ const features: FeatureId[] = [
   'stopAnimations',
   'focusHighlight',
 ];
+const ui: WidgetUIOptions = {
+  branding: { name: 'Reader', logo: ['M4 4h16v16H4z'] },
+  columns: 3,
+  sections: [{ id: 'navigation', label: 'Navigation', columns: 2 }],
+  shortcuts: ['darkMode', 'readingGuide'],
+  optionLabels: { textAlign: ['Default', 'Left', 'Centre', 'Right'] },
+};
 const options: A11yLensOptions = {
+  ui,
   position: 'bottom-left',
   features,
   shortcut: false,
@@ -52,3 +61,9 @@ init({ position: 'left-bottom' });
 // @ts-expect-error Personal data is not part of the change event.
 const badEvent: ChangeEvent = { id: 'fontSize', value: 110, email: 'fixture' };
 console.log(badId, badEvent);
+
+// @ts-expect-error Grid columns remain a bounded literal union.
+const badGrid: WidgetUIOptions = { columns: 4 };
+// @ts-expect-error Arbitrary HTML is not an accepted customization input.
+const badMarkup: WidgetUIOptions = { html: '<div />' };
+console.log(badGrid, badMarkup);

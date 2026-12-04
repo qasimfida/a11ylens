@@ -11,6 +11,7 @@ export const UI_CSS = `${LAUNCHER_CSS}
 .accessiblit-emblem svg { inline-size:24px; block-size:24px; }
 .accessiblit-header h2 { grid-column:2; grid-row:2; margin:0; align-self:start; min-inline-size:0; font-size:17px; line-height:1.4; font-weight:600; text-wrap:balance; letter-spacing:-.015em; }
 .accessiblit-brand { display:flex; align-items:center; grid-column:2; grid-row:1; color:var(--ui-muted); font-size:13px; font-weight:500; }
+.accessiblit-custom-brand { font-size:14px; font-weight:750; overflow-wrap:anywhere; }
 .accessiblit-brand .a11ylens-wordmark { inline-size:92px; block-size:22px; color:var(--ui-ink); }
 .accessiblit-brand .a11ylens-letter { fill:var(--ui-accent); }
 .accessiblit-brand .a11ylens-lens { stroke:var(--ui-accent); }

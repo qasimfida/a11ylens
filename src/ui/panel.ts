@@ -1,5 +1,8 @@
+import { presentFeature } from './customization';
+import { createIdentity } from './identity';
+import type { SectionOptions, WidgetUIOptions } from '../core/ui-options';
 import { createQuickActions } from './quick-actions';
-import { BRAND_NAME, createBrand, createWordmark } from './brand';
+import { BRAND_NAME, createWordmark } from './brand';
 import { createOptionStepper } from './option-stepper';
 import { createIcon } from './icon';
 import { createReporter } from '../core/diagnostics';
@@ -42,6 +45,7 @@ export function createPanel(
   prefix: string,
   actions: PanelActions,
   deferControls = false,
+  ui: WidgetUIOptions = {},
 ) {
   const report = createReporter();
   const scope = createScope(() => report('panel', 'Panel cleanup failed.'));
@@ -68,7 +72,7 @@ export function createPanel(
   closeText.textContent = messages.close;
   closeButton.replaceChildren(
     closeText,
-    createIcon(doc, ['M6 6l12 12M18 6 6 18']),
+    createIcon(doc, ui.closeIcon ?? ['M6 6l12 12M18 6 6 18']),
   );
   const emblem = doc.createElement('span');
   emblem.className = 'accessiblit-emblem';
@@ -77,8 +81,9 @@ export function createPanel(
   brand.className = 'accessiblit-brand';
   const brandName = doc.createElement('span');
   brandName.className = 'accessiblit-step-text';
-  brandName.textContent = BRAND_NAME;
+  brandName.textContent = ui.branding?.name ?? BRAND_NAME;
   brand.append(brandName);
+  if (ui.branding?.name) brandName.className = 'accessiblit-custom-brand';
   brand.setAttribute('translate', 'no');
   header.append(emblem, closeButton, title, brand);
   const intro = doc.createElement('p');
@@ -101,9 +106,10 @@ export function createPanel(
   const prepare = () => {
     if (prepared || !scope.active) return;
     prepared = true;
-    emblem.append(createBrand(doc));
-    brand.append(createWordmark(doc));
-    quick = createQuickActions(doc, features, messages, actions);
+    emblem.append(createIdentity(doc, ui));
+    if (!ui.branding?.name) brand.append(createWordmark(doc));
+    const presented = features.map((feature) => presentFeature(feature, ui));
+    quick = createQuickActions(doc, presented, messages, actions, ui.shortcuts);
     scope.add(quick.destroy);
     header.append(quick.element);
     quick.update(actions.getState());
@@ -112,13 +118,22 @@ export function createPanel(
       ['colour', 'colourGroup'],
       ['navigation', 'navigationGroup'],
     ] as const;
-    for (const [id, key] of groups) {
+    const ordered: SectionOptions[] = [
+      ...(ui.sections ?? []),
+      ...groups
+        .filter(([id]) => !ui.sections?.some((s) => s.id === id))
+        .map(([id]) => ({ id })),
+    ];
+    for (const section of ordered) {
+      const { id } = section;
+      const key = groups.find((g) => g[0] === id)![1];
       const group = doc.createElement('section');
       group.className = 'accessiblit-group';
+      group.dataset.columns = String(section.columns ?? ui.columns ?? 2);
       group.setAttribute('aria-labelledby', `${prefix}-${id}`);
       const heading = doc.createElement('h3');
       heading.id = `${prefix}-${id}`;
-      heading.textContent = messages[key];
+      heading.textContent = section.label ?? messages[key];
       group.append(heading);
       if (id === 'colour') {
         const note = doc.createElement('p');
@@ -131,9 +146,19 @@ export function createPanel(
       )) {
         try {
           if (records.has(feature.id)) continue;
+          const labels = ui.optionLabels?.[feature.id];
+          if (
+            labels &&
+            (feature.control.type !== 'select' ||
+              labels.length !== feature.control.values.length)
+          )
+            report(
+              `labels:${feature.id}`,
+              `Option labels for ${feature.id} must match its registry values; using defaults.`,
+            );
           const control = render({
             document: doc,
-            feature,
+            feature: presentFeature(feature, ui),
             messages,
             prefix,
             getValue: () => actions.getState()[feature.id],

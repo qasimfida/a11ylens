@@ -1,3 +1,4 @@
+import { resolveUI } from './ui-options';
 import { createReporter } from './diagnostics';
 import { FEATURE_IDS, isFeatureId, isRecord } from './schema';
 import type { A11yLensOptions, Messages } from './types';
@@ -104,6 +105,7 @@ export function resolveOptions(input: unknown = {}): ResolvedOptions {
     zIndex: 2147483000,
     offset: { x: 16, y: 16 },
     messages: messages(),
+    ui: {},
   };
   try {
     if (!isRecord(input)) {
@@ -115,7 +117,9 @@ export function resolveOptions(input: unknown = {}): ResolvedOptions {
     for (const key of Object.keys(input)) {
       const value = input[key];
       if (value === undefined) continue;
-      if (key === 'messages') {
+      if (key === 'ui') {
+        resolved.ui = resolveUI(value, warn);
+      } else if (key === 'messages') {
         if (!isRecord(value)) {
           warn(key, 'Invalid messages option; using English defaults.');
           continue;

@@ -5,5 +5,11 @@ const options: A11yLensOptions = { persist: false };
 export function Consumer() {
   const instance = useA11yLens(options);
   instance.current?.getState();
-  return <A11yLensWidget position="bottom-left" features={['fontSize']} />;
+  return (
+    <A11yLensWidget
+      position="bottom-left"
+      features={['fontSize']}
+      ui={{ branding: { name: 'Reader' }, columns: 2, shortcuts: false }}
+    />
+  );
 }

@@ -1,3 +1,4 @@
+import type { WidgetUIOptions } from './ui-options';
 /** Stable identifiers let integrations select features without relying on labels. */
 export type FeatureId =
   | 'fontSize'
@@ -64,6 +65,8 @@ export interface A11yLensOptions {
   offset?: { x: number; y: number };
   nonce?: string;
   messages?: Partial<Messages>;
+  /** Safe, framework-neutral presentation overrides; no raw HTML, CSS or remote assets. */
+  ui?: WidgetUIOptions;
   dyslexiaFontUrl?: string;
   onChange?: (e: ChangeEvent) => void;
 }

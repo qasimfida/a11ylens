@@ -1,4 +1,5 @@
-import { createBrand } from './brand';
+import { createIdentity } from './identity';
+import type { WidgetUIOptions } from '../core/ui-options';
 import { createReporter } from '../core/diagnostics';
 import { createScope } from '../core/scope';
 import { makeButton } from './presentation';
@@ -10,6 +11,7 @@ export function createLauncher(
   messages: Messages,
   panelId: string,
   toggle: () => void,
+  ui: WidgetUIOptions = {},
 ) {
   const element = makeButton(doc, '');
   element.className = 'accessiblit-surface accessiblit-launcher';
@@ -17,7 +19,7 @@ export function createLauncher(
   element.setAttribute('aria-label', messages.launcher);
   element.setAttribute('aria-expanded', 'false');
   element.setAttribute('aria-controls', panelId);
-  const icon = createBrand(doc);
+  const icon = createIdentity(doc, ui);
   icon.setAttribute('width', '26');
   icon.setAttribute('height', '26');
   element.append(icon);

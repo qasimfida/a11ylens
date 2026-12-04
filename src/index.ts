@@ -30,3 +30,11 @@ export type {
   A11yLensOptions as AccessiblitOptions,
   A11yLensInstance as AccessiblitInstance,
 } from './core/types';
+
+/** Shared customization contracts for framework props and vanilla integrations. */
+export type {
+  WidgetUIOptions,
+  SectionOptions,
+  FeatureGroup,
+  IconPaths,
+} from './core/ui-options';

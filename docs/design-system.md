@@ -140,3 +140,12 @@ Check every authored route with axe, keyboard, links, no third-party requests,
 Measure text/control contrast, targets, motion cancellation and final states.
 Test real packed integrations and saved preferences. Report real bundle sizes,
 performance samples, screenshots and remaining human screen-reader checks.
+
+## Safe embed customization
+
+`ui` is a typed presentation contract shared by init and React props. Use plain
+message strings and bounded local SVG paths, never raw HTML/CSS or remote assets.
+Custom branding is shared by launcher and panel; feature artwork is shared by
+cards and shortcuts. Sections retain registry semantics and responsive target
+sizes. Owner choices cannot override forced colours, focus visibility or cleanup.
+See guides/customization.md for the API and validation limits.

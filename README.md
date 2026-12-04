@@ -66,3 +66,7 @@ MIT © 2026 Qasim Fida. See [LICENSE](LICENSE).
 The widget and website share an original editable SVG mark. See
 [editing the logo](https://github.com/qasimfida/a11ylens/blob/main/docs/branding.md) for the single source, asset synchronisation
 and real-widget preview capture commands. No runtime logo request is introduced.
+
+Popup labels, branding, icons, shortcuts and responsive section grids can be
+configured with typed options or React props. See the
+[customization guide](https://github.com/qasimfida/a11ylens/blob/main/docs/guides/customization.md).
