@@ -1,4 +1,4 @@
-/** Cards use native buttons and radios; the icon and selected outline supplement visible words. */
+/** Cards use native buttons and radios; the icon and selected check mark supplement visible words. */
 export const CARD_CSS = `
 .accessiblit-group { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:0 0 20px; }
 .accessiblit-group h3 { grid-column:1/-1; margin:0 2px 4px; color:var(--ui-muted); font-size:13px; line-height:1.5; font-weight:650; }
@@ -46,7 +46,7 @@ export const CARD_CSS = `
 .accessiblit-choice-icon svg { inline-size:20px; block-size:20px; }
 .accessiblit-choice:has(input:checked) .accessiblit-choice-icon svg { display:none; }
 .accessiblit-choice:has(input:checked) .accessiblit-choice-icon::after { content:"✓"; font-size:20px; font-weight:700; }
-.accessiblit-choice:has(input:focus-visible) { outline:3px solid var(--ui-focus); outline-offset:3px; box-shadow:0 0 0 6px var(--ui-bg); }
+.accessiblit-choice:has(input:focus-visible) { outline:none; box-shadow:inset 0 0 0 3px var(--ui-focus); }
 .accessiblit-surface .accessiblit-close { border:0 solid var(--ui-focus); outline:0; box-shadow:none; }
 .accessiblit-surface .accessiblit-close:hover,.accessiblit-surface .accessiblit-close:focus { outline:0; box-shadow:none; }
 .accessiblit-close svg { stroke-width:3px; }

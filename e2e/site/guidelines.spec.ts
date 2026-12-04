@@ -88,8 +88,8 @@ test('pressed actions keep visible feedback in forced colors', async ({
       const style = getComputedStyle(element);
       return {
         active: element.matches(':active'),
-        width: parseFloat(style.outlineWidth),
-        style: style.outlineStyle,
+        width: parseFloat(style.borderTopWidth),
+        style: style.borderTopStyle,
       };
     });
     expect(pressed.active).toBe(true);

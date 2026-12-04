@@ -55,6 +55,6 @@
     color: var(--ink);
   }
   .marketing-footer :focus-visible {
-    outline-color: var(--accent);
+    --focus-ink: var(--accent);
   }
 }

@@ -8,7 +8,7 @@
   letter-spacing: 0;
 }
 .marketing-footer :focus-visible {
-  outline-color: #cce4da;
+  --focus-ink: #cce4da;
 }
 .marketing-footer > nav {
   margin-block-start: 1.5rem;
@@ -19,7 +19,7 @@
     color: CanvasText;
   }
   .marketing-footer :focus-visible {
-    outline-color: Highlight;
+    --focus-ink: Highlight;
   }
 }
 .footer-grid {

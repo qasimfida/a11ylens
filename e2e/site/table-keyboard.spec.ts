@@ -51,8 +51,12 @@ for (const direction of ['ltr', 'rtl'] as const)
       )
       .toBeLessThan(1);
     const focus = await region.evaluate((element) => ({
-      width: getComputedStyle(element).outlineWidth,
-      style: getComputedStyle(element).outlineStyle,
+      width:
+        getComputedStyle(element).boxShadow.match(/0px 0px 0px (\d+)px/)?.[1] ??
+        '0',
+      style: getComputedStyle(element).boxShadow.includes('inset')
+        ? 'solid'
+        : 'none',
     }));
     expect(parseFloat(focus.width)).toBeGreaterThanOrEqual(2);
     expect(focus.style).toBe('solid');

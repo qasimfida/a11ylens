@@ -43,3 +43,10 @@
   flex: none;
   align-self: center;
 }
+
+@media (forced-colors: active) {
+  :focus-visible {
+    border: 3px solid Highlight;
+    box-shadow: none;
+  }
+}

@@ -95,7 +95,7 @@
   color: inherit;
 }
 .inner-band :focus-visible {
-  outline-color: var(--accent-ink);
+  --focus-ink: var(--accent-ink);
 }
 .inner-band .eyebrow {
   color: inherit;
@@ -148,7 +148,7 @@
   text-decoration: underline;
 }
 .inner-footer :focus-visible {
-  outline-color: #ffffff;
+  --focus-ink: #ffffff;
 }
 .inner-footer-bottom {
   display: flex;
@@ -215,7 +215,7 @@
   }
   .inner-band :focus-visible,
   .inner-footer :focus-visible {
-    outline-color: Highlight;
+    --focus-ink: Highlight;
   }
   .inner-page .page-grid > article {
     border-color: CanvasText;
