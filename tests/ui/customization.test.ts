@@ -1,3 +1,5 @@
+import { presentFeature } from '../../src/ui/customization';
+import { testFeatures } from '../helpers/features';
 import { afterEach, expect, it, vi } from 'vitest';
 import { init, destroy } from '../../src/index';
 afterEach(() => {
@@ -100,4 +102,18 @@ it('falls back and warns when option labels do not match registry values', () =>
     root.querySelector('input[value=left]')?.getAttribute('aria-label'),
   ).toBe('Left');
   expect(warn).toHaveBeenCalledTimes(2);
+});
+
+it('reuses unmodified registry metadata and clones only actual overrides', () => {
+  const feature = testFeatures()[1]!;
+  expect(presentFeature(feature, {})).toBe(feature);
+  expect(presentFeature(feature, { icons: { fontSize: ['M1 2h3'] } })).toBe(
+    feature,
+  );
+  const customised = presentFeature(feature, {
+    icons: { darkMode: ['M1 2h3'] },
+  });
+  expect(customised).not.toBe(feature);
+  expect(customised.apply).toBe(feature.apply);
+  expect(customised.control).toBe(feature.control);
 });

@@ -108,7 +108,10 @@ export function createPanel(
     prepared = true;
     emblem.append(createIdentity(doc, ui));
     if (!ui.branding?.name) brand.append(createWordmark(doc));
-    const presented = features.map((feature) => presentFeature(feature, ui));
+    const presented =
+      ui.icons || ui.optionLabels
+        ? features.map((feature) => presentFeature(feature, ui))
+        : features;
     quick = createQuickActions(doc, presented, messages, actions, ui.shortcuts);
     scope.add(quick.destroy);
     header.append(quick.element);
@@ -141,7 +144,7 @@ export function createPanel(
         note.textContent = messages.forcedColoursNote ?? '';
         group.append(note);
       }
-      for (const feature of features.filter(
+      for (const feature of presented.filter(
         (feature) => feature.group === id,
       )) {
         try {
@@ -158,7 +161,7 @@ export function createPanel(
             );
           const control = render({
             document: doc,
-            feature: presentFeature(feature, ui),
+            feature,
             messages,
             prefix,
             getValue: () => actions.getState()[feature.id],
