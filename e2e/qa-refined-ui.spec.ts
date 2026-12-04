@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 for (const width of [320, 440])
-  test(`compact shortcuts and neutral switches work at ${width}px`, async ({
+  test(`compact shortcuts and pressed cards work at ${width}px`, async ({
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
@@ -43,28 +43,21 @@ for (const width of [320, 440])
       name: 'Dark mode',
       exact: true,
     });
-    const card = toggle.locator('..');
+    const card = toggle;
     const original = await card.evaluate(
       (e) => getComputedStyle(e).backgroundColor,
     );
-    const before = await toggle.evaluate((e) => ({
-      track: getComputedStyle(e, '::after').backgroundColor,
-      knob: getComputedStyle(e, '::before').insetInlineStart,
-    }));
     const quick = shortcuts.getByRole('button', {
       name: 'Quick controls: Dark mode',
       exact: true,
     });
     await quick.click();
     await expect(toggle).toHaveAttribute('aria-pressed', 'true');
-    await expect(toggle).toHaveText('');
-    await expect(card).toHaveCSS('background-color', original);
-    const after = await toggle.evaluate((e) => ({
-      track: getComputedStyle(e, '::after').backgroundColor,
-      knob: getComputedStyle(e, '::before').insetInlineStart,
-    }));
-    expect(after.track).not.toBe(before.track);
-    expect(after.knob).not.toBe(before.knob);
+    await expect(toggle).toContainText('Dark mode');
+    expect(
+      await card.evaluate((e) => getComputedStyle(e).backgroundColor),
+    ).not.toBe(original);
+    await expect(toggle.locator('.accessiblit-card-check')).toBeVisible();
     await toggle.click();
     await expect(quick).toHaveAttribute('aria-pressed', 'false');
     const close = panel.getByRole('button', { name: 'Close', exact: true });

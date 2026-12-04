@@ -43,17 +43,21 @@ for (const width of [390, 320])
       name: 'Dark mode',
       exact: true,
     });
-    const card = toggle.locator('..');
+    const card = toggle;
     const neutral = await card.evaluate(
       (e) => getComputedStyle(e).backgroundColor,
     );
     await toggle.click();
-    await expect(card).toHaveCSS('background-color', neutral);
-    await expect(toggle).toHaveText('');
+    expect(
+      await card.evaluate((e) => getComputedStyle(e).backgroundColor),
+    ).not.toBe(neutral);
+    await expect(toggle).toContainText('Dark mode');
     await expect(toggle).toHaveAttribute('aria-pressed', 'true');
-    await expect(toggle.locator('..').locator('h4')).toHaveText('Dark mode');
+    await expect(toggle.locator('.accessiblit-feature-label')).toHaveText(
+      'Dark mode',
+    );
     await toggle.click();
-    await expect(toggle).toHaveText('');
+    await expect(toggle).toContainText('Dark mode');
     const close = panel.getByRole('button', { name: 'Close', exact: true });
     await close.focus();
     await expect(page.getByRole('tooltip')).toBeVisible();

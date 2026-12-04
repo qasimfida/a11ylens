@@ -51,13 +51,6 @@ export const CARD_CSS = `
 .accessiblit-close svg { stroke-width:3px; }
 .accessiblit-surface .accessiblit-close:hover,.accessiblit-surface .accessiblit-close:focus { border-color:var(--ui-focus); }
 
-.accessiblit-surface .accessiblit-binary-feature .accessiblit-toggle { position:relative; inline-size:48px; block-size:44px; padding:0; margin-inline:auto; display:flex; align-items:center; justify-content:center; border:0 solid var(--ui-border); background:transparent; color:var(--ui-ink); }
-.accessiblit-toggle::after { content:""; display:block; inline-size:40px; block-size:24px; border:1px solid var(--ui-border); border-radius:20px; background:var(--ui-quiet); }
-.accessiblit-toggle::before { content:""; position:absolute; inline-size:16px; block-size:16px; inset-inline-start:8px; border-radius:50%; background:var(--ui-ink); box-shadow:0 1px 3px #17342d2b; }
-.accessiblit-toggle[aria-pressed=true]::after { background:var(--ui-accent); border-color:var(--ui-focus); }
-.accessiblit-toggle[aria-pressed=true]::before { inset-inline-start:24px; background:var(--ui-accent-ink); }
-@media(forced-colors:active) { .accessiblit-toggle[aria-pressed=true]::after { background:CanvasText; border-color:CanvasText; forced-color-adjust:none; } .accessiblit-toggle[aria-pressed=true]::before { background:Canvas; forced-color-adjust:none; } }
-
 .accessiblit-choice--icon-only { inline-size:44px; justify-content:center; padding:8px; }
 .accessiblit-choice--retain-icon:has(input:checked) { background:var(--ui-quiet); color:var(--ui-ink); border-color:var(--ui-focus); }
 .accessiblit-choice--retain-icon:has(input:checked) .accessiblit-choice-icon svg { display:block; color:var(--ui-focus); stroke-width:2.5px; }
@@ -73,7 +66,7 @@ export const CARD_CSS = `
 @media(forced-colors:active) { .accessiblit-surface .accessiblit-quick-action[aria-pressed=true] { color:CanvasText; background:Canvas; border-color:CanvasText; } }
 /* Filled actions are identified by their high-contrast labels/icons, not a dark frame. */
 @media(forced-colors:none) {
- .accessiblit-surface .accessiblit-step:not([aria-disabled=true]),.accessiblit-surface .accessiblit-reset,.accessiblit-choice:has(input:checked):not(.accessiblit-choice--retain-icon),.accessiblit-toggle[aria-pressed=true]::after,.accessiblit-surface .accessiblit-quick-action[aria-pressed=true] { border-color:transparent; }
+ .accessiblit-surface .accessiblit-step:not([aria-disabled=true]),.accessiblit-surface .accessiblit-reset,.accessiblit-choice:has(input:checked):not(.accessiblit-choice--retain-icon),.accessiblit-surface .accessiblit-quick-action[aria-pressed=true] { border-color:transparent; }
  @media(hover:hover) {
   .accessiblit-surface .accessiblit-step:not([aria-disabled=true]):hover,.accessiblit-surface .accessiblit-reset:hover,.accessiblit-choice:has(input:checked):not(.accessiblit-choice--retain-icon):hover,.accessiblit-surface .accessiblit-quick-action[aria-pressed=true]:hover { border-color:transparent; box-shadow:none; }
  }

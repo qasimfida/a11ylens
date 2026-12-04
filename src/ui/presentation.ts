@@ -47,20 +47,27 @@ export function makeButton(doc: Document, text: string): HTMLButtonElement {
 }
 
 /** A shared heading/description and teardown owner give every renderer the same semantics. */
-export function controlShell(context: ControlContext) {
+export function controlShell(
+  context: ControlContext,
+  tag: 'div' | 'button' = 'div',
+) {
   const { document: doc, feature, messages, prefix } = context;
   const text = featureText(feature, messages);
-  const element = doc.createElement('div');
+  const element = doc.createElement(tag);
+  if (element instanceof doc.defaultView!.HTMLButtonElement)
+    element.type = 'button';
   element.className = 'accessiblit-feature';
   if (
     feature.control.type === 'select' &&
     feature.control.presentation !== 'stepper'
   )
     element.classList.add('accessiblit-feature--options');
-  const label = doc.createElement('h4');
+  const label = doc.createElement(tag === 'button' ? 'span' : 'h4');
+  label.className = 'accessiblit-feature-label';
   label.id = `${prefix}-${feature.id}-label`;
   label.textContent = text.label;
-  const description = doc.createElement('p');
+  const description = doc.createElement(tag === 'button' ? 'span' : 'p');
+  description.className = 'accessiblit-feature-description';
   description.id = `${prefix}-${feature.id}-description`;
   description.textContent = text.description;
   if (feature.icon?.length) {

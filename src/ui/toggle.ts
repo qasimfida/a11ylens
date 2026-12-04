@@ -1,16 +1,20 @@
-import { controlShell, makeButton } from './presentation';
+import { controlShell } from './presentation';
 import type { ControlContext, RenderedControl } from './control-types';
 
 /** A stable button name plus aria-pressed exposes state without color-only cues. */
 export function createToggle(context: ControlContext): RenderedControl {
-  const shell = controlShell(context);
+  const shell = controlShell(context, 'button');
   shell.element.classList.add('accessiblit-binary-feature');
-  const button = makeButton(context.document, '');
-  button.className = 'accessiblit-toggle';
+  const button = shell.element;
+  button.classList.add('accessiblit-toggle');
   // Gecko can retain stale external name references after palette rollback.
   button.setAttribute('aria-label', shell.text.label);
   button.setAttribute('aria-describedby', shell.descriptionId);
-  shell.element.append(button);
+  const check = context.document.createElement('span');
+  check.className = 'accessiblit-card-check';
+  check.setAttribute('aria-hidden', 'true');
+  check.textContent = '✓';
+  button.append(check);
   shell.scope.listen(button, 'click', () =>
     context.setValue(context.getValue() !== true),
   );

@@ -106,9 +106,9 @@ keeping its 44 px target. Forced colours retain operating-system priority.
 
 The body uses two columns of centred cards, circular icon wells, round steppers
 and clear headings. Option groups span both columns. At narrow widths use one
-column rather than clip text or shrink targets. Binary controls use inset
-switches: only track and knob change, never the whole card. Pressed states and
-knob position supplement colour. Text alignment has named icon-only native
+column rather than clip text or shrink targets. Binary cards are single native pressed-state buttons. The icon, visible label
+and description form one click target; a check mark supplements the selected
+fill so state never depends on colour alone. Text alignment has named icon-only native
 radios; cursor artwork remains visible when selected.
 
 Hints use black/white in light mode and white/black in dark mode, persistent

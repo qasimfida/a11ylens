@@ -20,20 +20,22 @@ it('keeps its visible label stable, updates pressed state and releases clicks on
     setValue,
   });
   document.body.append(control.element);
-  const button = control.element.querySelector('button')!;
+  const button = control.element as HTMLButtonElement;
   expect(button.type).toBe('button');
+  expect(button.querySelector('button,input')).toBeNull();
+  expect(button.querySelector('h4,p')).toBeNull();
   expect(button.getAttribute('aria-pressed')).toBe('false');
-  expect(button.textContent).toBe('');
+  expect(button.textContent).toContain(feature.label);
   expect(button.getAttribute('aria-label')).toBe(
-    control.element.querySelector('h4')?.textContent,
+    control.element.querySelector('.accessiblit-feature-label')?.textContent,
   );
   expect(button.getAttribute('aria-describedby')).toBe(
-    control.element.querySelector('p')?.id,
+    control.element.querySelector('.accessiblit-feature-description')?.id,
   );
   button.click();
   expect(setValue).toHaveBeenCalledWith(true);
   expect(button.getAttribute('aria-pressed')).toBe('true');
-  expect(button.textContent).toBe('');
+  expect(button.textContent).toContain(feature.label);
   button.click();
   expect(button.getAttribute('aria-pressed')).toBe('false');
   control.update(true);
