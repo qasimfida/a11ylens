@@ -1,28 +1,31 @@
 # Website — scroll interaction and popup props documentation
 
 Status: PASS WITH NOTES (local verification; deployment follows hosted CI).
-Date: 4 December 2026. Baseline: cf04e7c. Implementation: 34408c9–621523a.
+Date: 4 December 2026. Baseline: cf04e7c. Implementation: 34408c9–12f78e9.
 
 ## Summary
 
-Implement the six requested points as six separate commits, followed by one
-independent review fix. Original artwork and feature claims remain specific to
+Implement the six requested points as six separate commits, followed by two
+independent review fixes. Original artwork and feature claims remain specific to
 a11ylens. The widget package/runtime and public API are unchanged.
 
 ## What changed and rollback map
 
-| Point     | Commit  | Change                                                                                                                                                 |
-| --------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1         | 34408c9 | Design: Match privacy artwork to the brand palette — teal/sage SVG shield, with system colours in forced-colours mode                                  |
-| 2         | 9744932 | Feat: Add decorative scroll parallax — privacy illustration and editorial image depth                                                                  |
-| 3         | 3bc37bc | Feat: Make content cards react to scrolling — bounded desktop card/group depth, with stationary focused targets                                        |
-| 4         | 60e47c9 | Fix: Replay scroll entry animations on every return — keep observers subscribed, cancel on leave and replay on re-entry                                |
-| 5         | 2c5a3b7 | Feat: Converge five hero cards with scrolling — four illustrative layers shrink behind the stationary toolkit image; reverse scroll spreads them again |
-| 6         | ed67e1e | Feat: Expose popup customization props in documentation — prominent sidebar/callout, full props table, exact typed React example and init cross-links  |
-| Review R1 | 621523a | Fix: Resume decorative depth after pointer scrolling — keyboard focus interrupts motion, deliberate wheel/touch can resume it                          |
+| Point               | Commit  | Change                                                                                                                                                 |
+| ------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1                   | 34408c9 | Design: Match privacy artwork to the brand palette — teal/sage SVG shield, with system colours in forced-colours mode                                  |
+| 2                   | 9744932 | Feat: Add decorative scroll parallax — privacy illustration and editorial image depth                                                                  |
+| 3                   | 3bc37bc | Feat: Make content cards react to scrolling — bounded desktop card/group depth, with stationary focused targets                                        |
+| 4                   | 60e47c9 | Fix: Replay scroll entry animations on every return — keep observers subscribed, cancel on leave and replay on re-entry                                |
+| 5                   | 2c5a3b7 | Feat: Converge five hero cards with scrolling — four illustrative layers shrink behind the stationary toolkit image; reverse scroll spreads them again |
+| 6                   | ed67e1e | Feat: Expose popup customization props in documentation — prominent sidebar/callout, full props table, exact typed React example and init cross-links  |
+| Review R2 (point 5) | 12f78e9 | Layout: Show all five mobile hero cards — expose both satellites and centre the toolkit; include this fix in a point-5 rollback                        |
+| Review R1           | 621523a | Fix: Resume decorative depth after pointer scrolling — keyboard focus interrupts motion, deliberate wheel/touch can resume it                          |
 
 Each point has its own implementation/tests commit. No commits were squashed or
-pushed history rewritten. The parallax, content and gallery modules own separate
+pushed history rewritten. The first audit commit is c7566ec; the mobile review
+fix and this follow-up evidence are forward commits, because the initial work
+was already pushed. Point 5 therefore has a focused companion fix (12f78e9). The parallax, content and gallery modules own separate
 properties and lifecycles so their visual behaviours can be reverted separately.
 Ask to revert a point number when reviewing; retain unrelated fixes and checks.
 
@@ -36,11 +39,15 @@ Ask to revert a point number when reviewing; retain unrelated fixes and checks.
   to mirror CSS; scroll behaviours are checked in actual browser engines.
 - npm run verify passed: 245 Vitest tests in 68 files, coverage gates, plain Node
   SSR checks, builds/types, size, publint and attw. No gate/baseline changed.
-- Full npm run test:site: 647 passed, three existing unsupported gamut emulation
+- Full npm run test:site before the mobile-only R2 follow-up: 647 passed, three existing unsupported gamut emulation
   skips, zero failures, 14.7 minutes. Chromium, Firefox, WebKit, iPhone and Pixel.
   No retries were added. All existing tests were retained; once-only assertions
   were replaced with assertions for the requested repeat behaviour, and gallery
   tests now assert actual four-layer containment/z-order and reverse scrolling.
+- After the mobile-only R2 layout correction: 55 gallery/inner-page/width/drawer
+  checks passed (43.5 seconds), plus 35 home accessibility profiles (1.7 minutes),
+  zero failures. The new regression checks actual painted hit targets for both
+  satellites, rather than only DOM visibility, plus centring and overflow.
 - 280 page/profile pairs: zero axe violations closed and open. Profiles include
   small width, RTL, text spacing, dark appearance, forced colours and reduced
   motion. Independent computed contrast checks cover axe's incomplete results.
@@ -116,11 +123,15 @@ measured 50 px/60 px). No reference code, claims, imagery or icons were copied.
   down/up page scroll over 240 rAF samples / 239 frame intervals. Median 16.7 ms,
   p95 16.8 ms; zero long tasks. After settling, zero extra rAF callbacks over a
   250 ms idle sample. Raw intervals and geometry are retained.
-- Home mobile Lighthouse 13.6: four retained samples score 99, 98, 100, 100 for
+- Home mobile Lighthouse 13.6 before the mobile-only layout correction: four retained samples score 99, 98, 100, 100 for
   performance; accessibility, best practices and SEO are 100 in every sample.
   LCP 1831.7–2009.1 ms; TBT 0/124/26/30 ms; CLS zero throughout. Total byte
   weight 192940 bytes. The first sample's image render delay was inspected;
   scores vary, so this report does not claim a guaranteed 100.
+- Following R2, a further home mobile sample scored 99 performance and 100
+  in the other three categories: LCP 1933.5 ms, TBT 74 ms, CLS 0, byte weight 192965. Earlier samples are preserved. Scroll profiling repeated after R2
+  still measures median 16.7 ms / p95 16.8 ms, zero long tasks and zero idle
+  callbacks. Earlier geometry/performance evidence is retained separately.
 - Documentation mobile Lighthouse: 100 in all four categories; LCP 1055.8 ms,
   TBT 0, CLS 0; total byte weight 108252 bytes.
 - Core init benchmarking was not repeated: the library runtime is unchanged;
@@ -137,7 +148,9 @@ Evidence: [browser, keyboard and snippet results](assets/site-scroll-and-props/v
 [props guide](assets/site-scroll-and-props/popup-props.png),
 [initial home Lighthouse](assets/site-scroll-and-props/lighthouse-home/summary.json),
 [all repeat home samples](assets/site-scroll-and-props/lighthouse-home-repeat/summary.json),
-[documentation Lighthouse](assets/site-scroll-and-props/lighthouse-install/summary.json).
+[documentation Lighthouse](assets/site-scroll-and-props/lighthouse-install/summary.json),
+[mobile follow-up Lighthouse](assets/site-scroll-and-props/lighthouse-mobile-layout/summary.json),
+[earlier mobile spread](assets/site-scroll-and-props/before-mobile-layout/spread.png).
 
 ## Known limitations
 

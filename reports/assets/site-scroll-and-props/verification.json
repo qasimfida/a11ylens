@@ -5967,5 +5967,19 @@
         "open": ["color-contrast"]
       }
     }
-  ]
+  ],
+  "mobileFollowUp": {
+    "source": "12f78e9",
+    "layout": {
+      "passed": 55,
+      "failed": 0,
+      "durationSeconds": 43.5
+    },
+    "accessibility": {
+      "passed": 35,
+      "failed": 0,
+      "durationMinutes": 1.7
+    },
+    "note": "Only mobile gallery layout changed; the earlier full run is retained with its original source."
+  }
 }
