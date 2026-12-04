@@ -46,6 +46,12 @@
   --gallery-scale: var(--site-gallery-setting-scale, 1);
 }
 @media (max-width: 48rem) {
+  [data-scroll-gallery] .store-browser {
+    inset-inline: 12%;
+  }
+  [data-scroll-gallery] .toolkit-preview {
+    inset-inline-start: calc((100% - min(65%, 13rem)) / 2);
+  }
   [data-scroll-gallery] .stage-satellite {
     display: block;
     inline-size: 45%;

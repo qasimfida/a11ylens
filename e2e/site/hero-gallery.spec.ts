@@ -56,3 +56,36 @@ test('five hero layers converge behind the centre and spread on reverse scroll',
     await expect(layer).toHaveCSS('translate', 'none');
   expect(errors).toEqual([]);
 });
+
+test('mobile spread exposes both outer cards and centres the toolkit', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 1300 });
+  await loadSite(page, '');
+  await page.evaluate(() => document.fonts.ready);
+  const result = await page
+    .locator('[data-scroll-gallery]')
+    .evaluate((stage) => {
+      const box = stage.getBoundingClientRect(),
+        main = stage.querySelector('.toolkit-preview')!.getBoundingClientRect();
+      const exposed = ['stage-reading', 'stage-studio'].map((name, index) => {
+        const card = stage.querySelector('.' + name)!,
+          r = card.getBoundingClientRect();
+        const hit = document.elementFromPoint(
+          index === 0 ? r.left + 12 : r.right - 12,
+          r.top + 12,
+        );
+        return !!hit && card.contains(hit);
+      });
+      return {
+        exposed,
+        offset: Math.abs(main.left + main.width / 2 - box.left - box.width / 2),
+        overflow:
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth,
+      };
+    });
+  expect(result.exposed).toEqual([true, true]);
+  expect(result.offset).toBeLessThanOrEqual(1);
+  expect(result.overflow).toBeLessThanOrEqual(1);
+});
