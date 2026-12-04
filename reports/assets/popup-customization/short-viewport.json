@@ -1,0 +1,258 @@
+{
+  "source": "6e1ed90",
+  "date": "2026-12-04T09:20:12.966Z",
+  "regression": "R-9; three-line description at 200% text size in 320x256 viewport",
+  "priorHostedFailure": {
+    "run": 47303424547,
+    "source": "d445888",
+    "cardHeight": 188,
+    "panelHeight": 176,
+    "bottomClearance": -12
+  },
+  "native": {
+    "passed": 31,
+    "skipped": 2
+  },
+  "linux": {
+    "passed": 31,
+    "skipped": 2
+  },
+  "rows": [
+    {
+      "engine": "chromium",
+      "cardHeight": 188,
+      "panelHeight": 240,
+      "topClearance": 26,
+      "bottomClearance": 26,
+      "labelSize": "30px",
+      "descriptionSize": "28px",
+      "descriptionLineHeight": "42px",
+      "descriptionHeight": 126,
+      "overflow": 0,
+      "launcherHidden": true,
+      "focusReturned": true,
+      "launcherRestored": true
+    },
+    {
+      "engine": "firefox",
+      "cardHeight": 188,
+      "panelHeight": 240,
+      "topClearance": 26,
+      "bottomClearance": 26,
+      "labelSize": "30px",
+      "descriptionSize": "28px",
+      "descriptionLineHeight": "42px",
+      "descriptionHeight": 126,
+      "overflow": 0,
+      "launcherHidden": true,
+      "focusReturned": true,
+      "launcherRestored": true
+    },
+    {
+      "engine": "webkit",
+      "cardHeight": 188,
+      "panelHeight": 240,
+      "topClearance": 27,
+      "bottomClearance": 25,
+      "labelSize": "30px",
+      "descriptionSize": "28px",
+      "descriptionLineHeight": "42px",
+      "descriptionHeight": 126,
+      "overflow": 0,
+      "launcherHidden": true,
+      "focusReturned": true,
+      "launcherRestored": true
+    }
+  ],
+  "runtime": {
+    "summary": ["  5 skipped", "  84 passed (1.2m)"]
+  },
+  "heap": [
+    {
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1863992,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1863992,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1863992,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1863992,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1863992,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1863992,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    },
+    {
+      "warmup": 1000,
+      "gcMode": "stress-descriptor-array-trimming",
+      "retained": [0, 0, 0, 0, 0, 0],
+      "rows": [
+        {
+          "cycles": 0,
+          "bytes": 1890120,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 40,
+          "bytes": 1890120,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 80,
+          "bytes": 1890120,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 120,
+          "bytes": 1890120,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 160,
+          "bytes": 1890120,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        },
+        {
+          "cycles": 200,
+          "bytes": 1890120,
+          "nodes": 38,
+          "listeners": 13,
+          "retained": 0
+        }
+      ],
+      "slopeBytesPerCycle": 0,
+      "standardError": 0,
+      "lower95": 0
+    }
+  ],
+  "smallSite": {
+    "summary": ["  40 passed (1.2m)"]
+  },
+  "keyboard": {
+    "passed": 25,
+    "skipped": 0,
+    "failures": 0,
+    "duration": "3.6m"
+  },
+  "size": {
+    "gzipBytes": 27872,
+    "limit": 35000,
+    "warn": 30000
+  },
+  "performance": {
+    "date": "2026-12-04T09:28:03.535Z",
+    "source": "eaebf2e225fe62d26fc2207f6cf3a6301526f92c",
+    "mode": "macos-reference",
+    "machine": {
+      "model": "Mac15,6",
+      "chip": "Apple M3 Pro",
+      "ramBytes": 19327352832,
+      "platform": "darwin",
+      "architecture": "arm64",
+      "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+      "node": "v24.13.0",
+      "logicalCpus": 11
+    },
+    "conditions": {
+      "power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22544483)\t100%; charged; 0:00 remaining present: true",
+      "otherAppsClosed": false,
+      "appsConditionException": "Maintainer explicitly requested running with other apps open.",
+      "headless": true,
+      "tracing": false
+    },
+    "method": {
+      "warmupRuns": 5,
+      "measuredRuns": 30,
+      "timer": "performance.now around init() only",
+      "fixture": "plain semantic host; 5000 paragraphs; default options; empty storage",
+      "gate": "median <= 50 ms per engine",
+      "median": "mean of middle pair",
+      "p95": "nearest rank"
+    },
+    "browsers": {
+      "chromium": {
+        "version": "158.0.8127.18",
+        "warmups": [
+          2.7000000029802322, 0.7999999970197678, 0.5, 0.7999999970197678,
+          0.5999999940395355
+        ],
+        "samples": [
+          0.9000000059604645, 0.5999999940395355, 0.6000000089406967,
+          2.699999988079071, 2.8999999910593033, 2.7999999970197678,
+          2.2999999970197678, 2.7000000029802322, 2.5, 2.6000000089406967,
+          2.300000011920929, 2.5, 2.3999999910593033, 0.9000000059604645,
+          0.7000000029802322, 0.6000000089406967, 0.5, 0.7000000029802322,
+          0.800000011920929, 2.1000000089406967, 2.4000000059604645,
+          2.199999988079071, 2.5, 1.5, 0.8999999910593033, 2,
+          2.9000000059604645, 2.5999999940395355, 2.5999999940395355,
+          2.4000000059604645
+        ],
+        "medianMs": 2.3000000044703484,
+        "p95Ms": 2.8999999910593033,
+        "guard": null,
+        "pass": true
+      },
+      "webkit": {
+        "version": "27.2",
+        "warmups": [13, 1, 1, 1, 1],
+        "samples": [
+          1, 1, 1, 1, 1, 1, 2, 1, 2, 2, 3, 4, 3, 3, 2, 2, 2, 3, 3, 3, 3, 5, 3,
+          3, 3, 3, 3, 3, 4, 2
+        ],
+        "medianMs": 3,
+        "p95Ms": 4,
+        "guard": null,
+        "pass": true
+      }
+    },
+    "pass": true
+  }
+}

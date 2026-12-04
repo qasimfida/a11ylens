@@ -1,7 +1,7 @@
 # Popup — card controls and safe customization
 
 Status: PASS WITH NOTES (local verification; hosted CI and Pages follow the push)
-Date: 4 December 2026. Baseline: 4c6ba78. Implementation: ddcd37c–4f1cd22.
+Date: 4 December 2026. Baseline: 4c6ba78. Implementation: ddcd37c–6e1ed90.
 
 ## Summary
 
@@ -17,7 +17,9 @@ callbacks, SSR behaviour and lifecycle contracts remain intact.
   check mark. No nested interactive controls or duplicate On/Off labels.
 - Header styles: shared monogram/wordmark identity, clear title, separate close
   action, description and centred wrapping shortcuts. Bound long header copy;
-  short viewports use compact full-width cards and focus-safe gutters.
+  short viewports use compact full-width cards and focus-safe gutters. The short
+  panel uses available viewport height; its launcher is temporarily hidden until
+  close or Escape, then restored with the existing focus-return contract.
 - core/ui-options.ts and icon-paths.ts: allowlisted, copied presentation data;
   reject invalid fields, malformed paths, sparse arrays and prototype keys.
   Read nested values before validation so accessors cannot swap checked data.
@@ -86,6 +88,8 @@ web-design-guidelines skill, using its [current guidelines](https://raw.githubus
 | Medium   | R-7: documented-options assertion omitted the new ui field                                                                | e2e/site/metadata.spec.ts; exhaustive typed contract, 2c94494                                                                             | Fixed; all five projects                                          |
 | Medium   | R-8: Linux system fonts wrapped the enlarged description beyond its 272 px content box; an obsolete grid row added height | src/ui/styles.ts and e2e/panel-layout.spec.ts; two-row compact cards with 6 px padding, explicit unchanged typography assertions, 4f1cd22 | Fixed; real Linux three-engine panel suite and native regressions |
 
+| High | R-9: another Linux font layout needed a 188 px card inside a 176 px panel | src/ui/placement.ts and styles.ts; reserve the available short viewport, 6e1ed90; deterministic three-line and all-corner Escape tests | Fixed locally on macOS and Linux; fresh hosted verification follows |
+
 No Blocker or High source finding remains. No retries, axe exclusions, size,
 coverage, memory thresholds or committed CI performance baselines were relaxed.
 
@@ -104,13 +108,13 @@ coverage, memory thresholds or committed CI performance baselines were relaxed.
   never parsed as HTML. Grid attributes use bounded numbers, not owner CSS.
   Customization is not persisted. Existing CSP adopted sheets/nonce behaviour,
   forced colours, feature permissions and teardown remain enforced.
-- Performance/size: IIFE gzip 27,835 bytes, +1,614 versus baseline, below 30,000
+- Performance/size: IIFE gzip 27,872 bytes, +1,651 versus baseline, below 30,000
   warning / 35,000 limit. Reference Mac15,6, Apple M3 Pro, 18 GiB, macOS 27.2.1,
   Node 24.13.0, AC power. Five warmups discarded and 30 measured samples per
-  engine: Chromium median 0.5 ms / p95 2.1 ms; WebKit median 1 ms / p95 3 ms.
+  engine: Chromium median 2.3 ms / p95 2.9 ms; WebKit median 3 ms / p95 4 ms.
   Both medians pass the unchanged 50 ms gate. Other apps remained open at the
   maintainer's explicit request, recorded in the raw report.
-- Memory (post-CI follow-up): Chromium heap 1,863,228 bytes and Pixel 1,887,116 bytes at every
+- Memory (post-CI follow-up): Chromium heap 1,863,992 bytes and Pixel 1,890,120 bytes at every
   0/40/80/120/160/200 checkpoint. Both slopes/lower95 are zero; all retained
   instance/host counts zero; nodes 38 and listeners 13 throughout. The intentional
   200-object retention control still produces positive detectable growth.
@@ -168,6 +172,48 @@ and [follow-up Lighthouse](assets/popup-customization/lighthouse-linux-fix-mobil
 The fix and this evidence update are new forward commits; pushed history and
 all required CI gates remain unchanged.
 
+## Short-viewport follow-up (R-9)
+
+The next hosted revision, d445888, still failed the enlarged-text assertion on
+Chromium Node 22 (346 passed, one failed): the runner's description needed three
+lines, producing a 188 px card in a 176 px panel. This establishes that R-8's
+font-dependent padding adjustment was insufficient; that failed run was not deployed.
+
+Commit 6e1ed90 fixes the available space rather than assuming a particular font.
+When a short viewport needs compact layout, the panel occupies the visual viewport
+with 8 px outer margins. While open, its launcher is hidden to avoid overlap;
+close/Escape restore it and focus. The non-modal tab exit remains intact. Desktop
+placement and all font sizes/line heights remain unchanged. A new deterministic
+three-line regression uses 30 px labels and 28 px descriptions with 42 px line
+height; a second test checks every physical anchor and Escape focus return.
+The design contract is recorded in eaebf2e.
+
+- Native three-engine layout suite: 31 passed, two existing CDP skips, 12.7 seconds.
+- Real Linux three-engine layout suite: 31 passed, two existing CDP skips, 17.9 seconds.
+- Actual browser geometry: 188 px card in a 240 px panel, 25–27 px focus clearance,
+  zero horizontal overflow, all three engines. Description remains 126 px tall;
+  no content or text size is suppressed to pass the assertion.
+- Affected UI/axe/heap suite: 84 passed, five existing capability skips, 1.2 minutes.
+- Production-site small-viewport axe suite: 40 passed, zero failures, 1.2 minutes.
+- Both Chromium and Pixel post-GC heaps are flat over all six lifecycle checkpoints;
+  the intentional retention control still detects positive growth.
+- npm run verify passed again: 245 unit tests and all build/package/size checks.
+- Serialized keyboard suite: all 25 profiles passed, zero skips/failures, 3.6 minutes;
+  each operates all 18 controls, resets, exits and runs independent axe checks.
+- Final reference benchmark (source eaebf2e): Chromium median 2.3 ms / p95 2.9 ms;
+  WebKit median 3 ms / p95 4 ms. Both medians pass the unchanged 50 ms limit;
+  all raw samples and the explicit apps-open exception are in perf-macos.json.
+
+A separate local keyboard run overlapped a rebuild that removed dist/index.mjs;
+its trace records a 404 on that exact module. It was interrupted and is not
+counted as passing. The replacement keyboard run is serialized before the reference
+benchmark. The first benchmark invocation omitted the explicit apps-open flag and
+correctly stopped before measuring; the final invocation records the maintainer's
+exception. Neither condition changes an acceptance gate.
+
+See [raw geometry and regression evidence](assets/popup-customization/short-viewport.json)
+and [enlarged-text screenshot](assets/popup-customization/short-chromium.png).
+
 ## Known limitations (honest)
 
 - Nu's CSS checker does not recognize container-type/@container. Retain its ten
@@ -219,6 +265,9 @@ d654229 Fix: Keep enlarged card labels usable in short viewports
 2c94494 Test: Keep the documented options contract exhaustive
 7044f98 Docs: Record popup customization and verification
 4f1cd22 Fix: Fit enlarged popup cards with Linux system fonts
+d445888 Docs: Record verified Linux popup portability fix
+6e1ed90 Fix: Reserve short viewport space for enlarged popup cards
+eaebf2e Docs: Define the short viewport popup focus contract
 ```
 
 The report/evidence commit follows these implementation commits. Hosted outcomes
