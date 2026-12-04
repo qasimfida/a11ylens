@@ -11,7 +11,7 @@
   font-size: 1.4rem;
 }
 .marketing-main h2 {
-  font-size: clamp(1.65rem, 2.6vw, 2.25rem);
+  font-size: var(--type-section);
 }
 .marketing-main h3 {
   font-weight: 600;
@@ -121,7 +121,7 @@
   background: var(--aqua);
 }
 .principle-quote > p:not(.eyebrow) {
-  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-size: clamp(1.35rem, 2.7vw, 1.8rem);
   line-height: 1.4;
   letter-spacing: -0.035em;
   max-inline-size: 40ch;

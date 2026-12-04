@@ -23,7 +23,7 @@
   max-inline-size: 50rem;
   margin-block: 2rem 2.5rem;
   margin-inline: auto;
-  font-size: clamp(2rem, 3.48vw, 3.125rem);
+  font-size: var(--type-hero);
   line-height: 1.2;
   font-weight: 400;
   letter-spacing: -0.035em;
@@ -32,7 +32,7 @@
 .product-page-hero .lede {
   max-inline-size: 44rem;
   margin: 0 auto 2.5rem;
-  font-size: 1.25rem;
+  font-size: var(--type-lead);
   line-height: 1.5;
   color: var(--ink);
 }
@@ -50,6 +50,9 @@
   scroll-margin-block-start: calc(var(--site-header-height, 6rem) + 1rem);
 }
 @media (max-width: 48rem) {
+  :root {
+    --type-lead: 1rem;
+  }
   .product-page-hero {
     padding-block: 3rem;
     margin-block-end: 3rem;

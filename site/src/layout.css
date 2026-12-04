@@ -12,6 +12,11 @@
   --accent-hover: #19584d;
   --accent-hover-ink: var(--accent-ink);
   --border: #71867e;
+  /* A modest display scale keeps the existing hierarchy without shrinking reading text. */
+  --type-hero: clamp(1.75rem, 3.05vw, 2.75rem);
+  --type-section: clamp(1.6rem, 2.2vw, 2rem);
+  --type-section-large: clamp(1.6rem, 2.7vw, 2.4rem);
+  --type-lead: 1.125rem;
   --page-gutter: max(
     1rem,
     calc(env(safe-area-inset-left, 0px) + 1rem),
@@ -112,20 +117,20 @@ h4 {
 }
 h1 {
   max-inline-size: 19ch;
-  font-size: clamp(2.3rem, 5vw, 4.5rem);
+  font-size: var(--type-hero);
   letter-spacing: -0.025em;
   margin-block: 0.5rem 1.25rem;
 }
 h2 {
-  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-size: var(--type-section);
   margin-block: 0 1rem;
 }
 h3 {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   margin-block: 1.75rem 0.75rem;
 }
 h4 {
-  font-size: 1.1rem;
+  font-size: 1.025rem;
   margin-block: 0 0.75rem;
 }
 p {
@@ -133,7 +138,7 @@ p {
   margin-block: 0.75rem 1.25rem;
 }
 .lede {
-  font-size: 1.25rem;
+  font-size: var(--type-lead);
   color: var(--muted);
   max-inline-size: 56ch;
 }

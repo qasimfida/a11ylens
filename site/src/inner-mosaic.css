@@ -62,7 +62,7 @@
 }
 .mosaic-tile p {
   margin-block-end: 0;
-  font-size: 1.125rem;
+  font-size: 1rem;
   line-height: 1.3;
 }
 .mosaic-mark {
@@ -88,7 +88,7 @@
   gap: 2rem;
 }
 .inner-band .inner-split > div > p {
-  font-size: 1.25rem;
+  font-size: var(--type-lead);
   line-height: 1.6;
 }
 .about-story {
@@ -152,7 +152,7 @@
     grid-template-columns: 1fr;
   }
   .inner-band .inner-split > div > p {
-    font-size: 1.0625rem;
+    font-size: 1rem;
   }
   .about-values {
     padding-block: 3rem;

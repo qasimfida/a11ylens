@@ -19,7 +19,7 @@
 }
 .product-hero h1 {
   max-inline-size: 31ch;
-  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-size: var(--type-hero);
   margin-block: 1.4rem 1.75rem;
 }
 .product-hero .lede {
@@ -79,7 +79,7 @@
   padding-block: 5.5rem;
 }
 .band-layout h2 {
-  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-size: var(--type-section-large);
 }
 .benefit-card {
   min-block-size: 16rem;

@@ -4,7 +4,7 @@ main.wrap {
 }
 main.wrap > h1 {
   max-inline-size: 22ch;
-  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  font-size: var(--type-hero);
 }
 main.wrap > .lede {
   max-inline-size: 54ch;
