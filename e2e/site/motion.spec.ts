@@ -20,47 +20,42 @@ test.beforeEach(async ({ page }) => {
   });
 });
 
-test('Motion replays on viewport re-entry and releases its fill effects', async ({
+test('scroll reveals reverse with upward scrolling and release at rest', async ({
   page,
 }) => {
   const errors = await loadSite(page, '');
-  await expect
-    .poll(() =>
-      page.evaluate(() => Reflect.get(window, '__siteMotionCalls').length),
-    )
-    .toBeGreaterThan(0);
   const card = page.locator('.journey-card').first();
-  await card.scrollIntoViewIfNeeded();
-  await expect
-    .poll(() =>
-      page.evaluate(() =>
-        Reflect.get(window, '__siteMotionCalls').some(
-          (call: { element: string }) => call.element === 'journey-card',
-        ),
+  const position = async (fraction: number) => {
+    await card.evaluate((element, fraction) => {
+      const offset = new DOMMatrix(getComputedStyle(element).transform).m42;
+      window.scrollTo({
+        top:
+          element.getBoundingClientRect().top -
+          offset +
+          scrollY -
+          innerHeight * fraction,
+        behavior: 'instant',
+      });
+    }, fraction);
+  };
+  const clock = () =>
+    card.evaluate((element) =>
+      Number(
+        element.getAnimations().find((item) => item.id === 'site-entry')
+          ?.currentTime ?? -1,
       ),
-    )
-    .toBe(true);
+    );
+  await position(0.7);
+  await expect.poll(clock).toBeGreaterThan(300);
+  const forward = await clock();
+  await position(0.85);
+  await expect.poll(clock).toBeLessThan(forward);
+  expect(await clock()).toBeGreaterThan(0);
+  await position(0.4);
   await expect
-    .poll(() => page.evaluate(() => document.getAnimations().length))
+    .poll(() => card.evaluate((element) => element.getAnimations().length))
     .toBe(0);
   await expect(card).not.toHaveAttribute('style');
-  const entries = () =>
-    page.evaluate(() => {
-      const calls = Reflect.get(window, '__siteMotionCalls') as {
-        element: string;
-        text: string;
-      }[];
-      return calls.filter(
-        (call) =>
-          call.element === 'journey-card' && call.text.includes('Add it once'),
-      ).length;
-    });
-  expect(await entries()).toBe(1);
-  await page.evaluate(() => window.scrollTo(0, 0));
-  await expect(page.locator('h1')).toBeInViewport();
-  await card.scrollIntoViewIfNeeded();
-  await expect(card).toBeInViewport();
-  await expect.poll(entries).toBe(2);
   expect(errors).toEqual([]);
 });
 
@@ -168,16 +163,6 @@ test('product gallery scrubs while documentation receives progressive entry moti
   await loadSite(page, 'install/');
   await expect
     .poll(() =>
-      page.evaluate(() =>
-        Reflect.get(window, '__siteMotionCalls').some(
-          (call: { text: string }) =>
-            call.text.includes('Choose how to install.'),
-        ),
-      ),
-    )
-    .toBe(true);
-  await expect
-    .poll(() =>
       page.locator('h1').evaluate((element) => element.getAnimations().length),
     )
     .toBe(0);
@@ -209,16 +194,17 @@ for (const route of SITE_PAGES) {
   }) => {
     const errors = await loadSite(page, route);
     const footer = page.locator('.footer-grid > div').first();
-    await footer.scrollIntoViewIfNeeded();
-    await expect
-      .poll(() =>
-        page.evaluate(() =>
-          Reflect.get(window, '__siteMotionCalls').some(
-            (call: { text: string }) => call.text.includes('A small toolkit.'),
-          ),
-        ),
-      )
-      .toBe(true);
+    await footer.evaluate((element) => {
+      const offset = new DOMMatrix(getComputedStyle(element).transform).m42;
+      window.scrollTo({
+        top:
+          element.getBoundingClientRect().top -
+          offset +
+          scrollY -
+          innerHeight * 0.4,
+        behavior: 'instant',
+      });
+    });
     await expect
       .poll(() => footer.evaluate((element) => element.getAnimations().length))
       .toBe(0);

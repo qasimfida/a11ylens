@@ -51,57 +51,78 @@ export function startSiteMotion(doc: Document): () => void {
         if (selected.has(parent)) return false;
       return true;
     });
-    const visit = (element: Element) => {
-      const leave = () => {
-        active.get(element)?.cancel();
-        active.delete(element);
-      };
-      // Returning a leave callback keeps the observer subscribed for the next entry.
-      if (disabled() || element.contains(doc.activeElement)) return () => {};
-      leave();
-      // Side panels converge horizontally; the real toolkit rises between them.
-      const desktop = view.matchMedia('(min-width: 49rem)').matches;
-      const from =
-        desktop && element.matches('.stage-reading')
-          ? 'translateX(-80px)'
-          : desktop && element.matches('.stage-studio')
-            ? 'translateX(80px)'
-            : element.matches('.toolkit-preview, .toolkit-detail-preview')
-              ? desktop
-                ? 'translateY(80px)'
-                : 'translateY(12px)'
-              : 'translateY(20px)';
-      const product = element.matches(
-        '.stage-satellite, .toolkit-preview, .toolkit-detail-preview, .store-browser',
-      );
-      const animation = element.animate(
-        { transform: [from, 'translate(0px, 0px)'] },
-        { duration: product ? 1000 : 650, easing: 'cubic-bezier(.22,1,.36,1)' },
-      );
-      animation.id = 'site-entry';
-      active.set(element, animation);
-      animation.onfinish = () => {
-        if (active.get(element) !== animation) return;
-        animation.cancel();
-        active.delete(element);
-      };
-      return leave;
+    const parents = [
+      ...new Set(elements.map((element) => element.parentElement!)),
+    ];
+    const visible = new Set<Element>();
+    let frame = 0;
+    let geometry: { element: HTMLElement; top: number; height: number }[] = [];
+    const measure = () => {
+      cancel();
+      geometry = elements.map((element) => {
+        const rect = element.getBoundingClientRect();
+        return { element, top: rect.top + view.scrollY, height: rect.height };
+      });
+      schedule();
     };
-    const products = doc.querySelectorAll<HTMLElement>(
-      '.store-browser, .toolkit-preview, .toolkit-detail-preview, .stage-satellite',
-    );
-    const stopContent = inView(elements, visit);
-    // Wait for deliberate product exposure rather than playing at the viewport edge.
-    const stopProducts = inView(
-      [...products].filter(
-        (element) => !element.closest('[data-scroll-gallery]'),
-      ),
-      visit,
-      { amount: 0.5 },
-    );
+    const render = () => {
+      frame = 0;
+      for (const { element, top, height } of geometry) {
+        const y = top - view.scrollY;
+        const progress = Math.max(
+          0,
+          Math.min(
+            1,
+            (view.innerHeight * 0.92 - y) / (view.innerHeight * 0.37),
+          ),
+        );
+        if (
+          !visible.has(element.parentElement!) ||
+          y + height < 0 ||
+          y > view.innerHeight ||
+          progress === 1 ||
+          element.contains(doc.activeElement)
+        ) {
+          active.get(element)?.cancel();
+          active.delete(element);
+          continue;
+        }
+        let animation = active.get(element);
+        if (!animation) {
+          animation = element.animate(
+            { transform: ['translateY(20px)', 'translateY(0px)'] },
+            { duration: 1000, fill: 'both', easing: 'linear' },
+          );
+          animation.id = 'site-entry';
+          animation.pause();
+          active.set(element, animation);
+        }
+        // Scroll owns the clock: upward movement reverses the same reveal.
+        animation.currentTime = progress * 1000;
+      }
+    };
+    const schedule = () => {
+      if (!frame) frame = view.requestAnimationFrame(render);
+    };
+    const stopContent = inView(parents, (parent) => {
+      visible.add(parent);
+      schedule();
+      return () => {
+        visible.delete(parent);
+        schedule();
+      };
+    });
+    const resize = new view.ResizeObserver(measure);
+    resize.observe(doc.body);
+    view.addEventListener('scroll', schedule, { passive: true });
+    view.addEventListener('resize', measure);
+    measure();
     stopObserving = () => {
       stopContent();
-      stopProducts();
+      resize.disconnect();
+      view.removeEventListener('scroll', schedule);
+      view.removeEventListener('resize', measure);
+      view.cancelAnimationFrame(frame);
     };
   };
 

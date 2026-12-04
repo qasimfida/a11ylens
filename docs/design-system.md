@@ -83,8 +83,9 @@ modified clicks and anchor clearance. Never hijack cross-document navigation.
 ## Motion
 
 Progressive, interruptible motion describes hierarchy without delaying content.
-Entry settles over 650 ms and 20 px on each viewport re-entry; leaving cancels
-the effect and makes it eligible to replay. Content stays visible throughout. The five hero layers scrub with scroll position: four illustrative cards shrink
+Section reveals follow viewport progress across 20 px: scrolling down settles
+them and scrolling upward reverses the same motion. Resting or offscreen
+elements release their effects. Content stays visible throughout. The five hero layers scrub with scroll position: four illustrative cards shrink
 and converge around the stationary toolkit image, retaining visible outer edges
 and a readable preference chip, then spread again on reverse
 scroll. Geometry is cached outside scroll frames; the mobile composition is
