@@ -7,21 +7,23 @@
   outline: none;
   box-shadow: inset 0 0 0 3px var(--control-ring);
 }
-:is(input, select, textarea),
-.button--quiet,
-.light-button {
-  --control-ring: var(--brand-primary);
-  color: var(--brand-primary);
-  background: var(--surface);
-}
-:is(input, select, textarea):hover,
-.button--quiet:hover,
-.light-button:hover {
-  --control-ring: var(--accent-ink);
-  color: var(--accent-ink);
-  background: var(--brand-primary);
-  color: #fff;
-  --control-ring: #fff;
+@media (forced-colors: none) {
+  :is(input, select, textarea),
+  .button--quiet,
+  .light-button {
+    --control-ring: var(--brand-primary);
+    color: var(--brand-primary);
+    background: var(--surface);
+  }
+  :is(input, select, textarea):hover,
+  .button--quiet:hover,
+  .light-button:hover {
+    --control-ring: var(--accent-ink);
+    color: var(--accent-ink);
+    background: var(--brand-primary);
+    color: #fff;
+    --control-ring: #fff;
+  }
 }
 :is(button, .button):active {
   box-shadow: inset 0 2px 4px #0003;
