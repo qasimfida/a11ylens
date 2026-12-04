@@ -1,0 +1,6757 @@
+{
+  "passed": 662,
+  "skipped": 3,
+  "runtime": "10.2m",
+  "rows": [
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "options/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "options/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "options/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "options/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "options/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "options/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "options/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "faq/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "faq/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "faq/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "faq/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "faq/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "faq/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "faq/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "about/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "about/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "about/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "about/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "about/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "about/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "about/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "contact/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "contact/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "contact/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "contact/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "contact/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "contact/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "contact/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "404.html",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "404.html",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "404.html",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "404.html",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "404.html",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "404.html",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "chromium",
+        "path": "404.html",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_LINKS",
+      "data": {
+        "checked": 42,
+        "destinations": 12,
+        "broken": 0
+      }
+    },
+    {
+      "label": "SITE_PARSER_BOUNDARY",
+      "data": {
+        "project": "chromium",
+        "fontSize": 19.2
+      }
+    },
+    {
+      "label": "SITE_STREAMED_FRAME",
+      "data": {
+        "project": "chromium",
+        "shell": {
+          "text": "",
+          "fontSize": 19.2,
+          "sampled": []
+        },
+        "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "chromium",
+        "direction": "ltr",
+        "initial": 0,
+        "moved": 64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "chromium",
+        "direction": "rtl",
+        "initial": 0,
+        "moved": -64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TEXT_DATA_FRAME",
+      "data": {
+        "project": "chromium",
+        "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "options/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "options/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "options/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "options/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "options/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "options/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "options/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "faq/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "faq/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "faq/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "faq/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "faq/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "faq/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "faq/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "about/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "about/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "about/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "about/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "about/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "about/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "about/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "contact/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "contact/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "contact/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "contact/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "contact/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "contact/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "contact/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "404.html",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "404.html",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "404.html",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "404.html",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "404.html",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "404.html",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "firefox",
+        "path": "404.html",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_LINKS",
+      "data": {
+        "checked": 42,
+        "destinations": 12,
+        "broken": 0
+      }
+    },
+    {
+      "label": "SITE_PARSER_BOUNDARY",
+      "data": {
+        "project": "firefox",
+        "fontSize": 19.2
+      }
+    },
+    {
+      "label": "SITE_STREAMED_FRAME",
+      "data": {
+        "project": "firefox",
+        "shell": {
+          "text": "",
+          "fontSize": 19.2,
+          "sampled": []
+        },
+        "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "firefox",
+        "direction": "ltr",
+        "initial": 0,
+        "moved": 64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "firefox",
+        "direction": "rtl",
+        "initial": 0,
+        "moved": -64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TEXT_DATA_FRAME",
+      "data": {
+        "project": "firefox",
+        "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 4.967416502188167,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "options/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "options/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "options/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "options/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "options/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "options/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "options/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "faq/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "faq/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "faq/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "faq/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "faq/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "faq/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "faq/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "about/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "about/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "about/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "about/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "about/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "about/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "about/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "contact/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "contact/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "contact/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "contact/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "contact/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "contact/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "contact/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "404.html",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.99993896484375
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "404.html",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.99993896484375
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "404.html",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "404.html",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "404.html",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.99993896484375
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "404.html",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "webkit",
+        "path": "404.html",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_LINKS",
+      "data": {
+        "checked": 42,
+        "destinations": 12,
+        "broken": 0
+      }
+    },
+    {
+      "label": "SITE_PARSER_BOUNDARY",
+      "data": {
+        "project": "webkit",
+        "fontSize": 19.200001
+      }
+    },
+    {
+      "label": "SITE_STREAMED_FRAME",
+      "data": {
+        "project": "webkit",
+        "shell": {
+          "text": "",
+          "fontSize": 19.200001,
+          "sampled": []
+        },
+        "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "webkit",
+        "direction": "ltr",
+        "initial": 0,
+        "moved": 64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "webkit",
+        "direction": "rtl",
+        "initial": 0,
+        "moved": -64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TEXT_DATA_FRAME",
+      "data": {
+        "project": "webkit",
+        "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 4.967416502188167,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "options/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "options/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "options/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "options/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "options/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "options/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "options/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "faq/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "faq/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "faq/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "faq/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "faq/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "faq/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "faq/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "about/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "about/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "about/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "about/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "about/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "about/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "about/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "contact/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "contact/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "contact/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "contact/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "contact/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "contact/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "contact/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "404.html",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "404.html",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "404.html",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "404.html",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "404.html",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "404.html",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "iphone",
+        "path": "404.html",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_LINKS",
+      "data": {
+        "checked": 42,
+        "destinations": 12,
+        "broken": 0
+      }
+    },
+    {
+      "label": "SITE_PARSER_BOUNDARY",
+      "data": {
+        "project": "iphone",
+        "fontSize": 19.200001
+      }
+    },
+    {
+      "label": "SITE_STREAMED_FRAME",
+      "data": {
+        "project": "iphone",
+        "shell": {
+          "text": "",
+          "fontSize": 19.200001,
+          "sampled": []
+        },
+        "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "iphone",
+        "direction": "ltr",
+        "initial": 0,
+        "moved": 64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "iphone",
+        "direction": "rtl",
+        "initial": 0,
+        "moved": -64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TEXT_DATA_FRAME",
+      "data": {
+        "project": "iphone",
+        "frames": [19.200001, 19.200001, 19.200001, 19.200001, 19.200001]
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "options/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "options/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "options/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "options/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "options/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "options/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "options/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "faq/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "faq/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "faq/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "faq/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "faq/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "faq/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "faq/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "about/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "about/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "about/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "about/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "about/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "about/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "about/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "contact/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "contact/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "contact/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "contact/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "contact/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "contact/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "contact/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "404.html",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "404.html",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "404.html",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "404.html",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "404.html",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "404.html",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_AXE",
+      "data": {
+        "project": "pixel",
+        "path": "404.html",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 6.126331458926024,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    },
+    {
+      "label": "SITE_LINKS",
+      "data": {
+        "checked": 42,
+        "destinations": 12,
+        "broken": 0
+      }
+    },
+    {
+      "label": "SITE_PARSER_BOUNDARY",
+      "data": {
+        "project": "pixel",
+        "fontSize": 19.2
+      }
+    },
+    {
+      "label": "SITE_STREAMED_FRAME",
+      "data": {
+        "project": "pixel",
+        "shell": {
+          "text": "",
+          "fontSize": 19.2,
+          "sampled": []
+        },
+        "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "pixel",
+        "direction": "ltr",
+        "initial": 0,
+        "moved": 64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TABLE_KEYBOARD",
+      "data": {
+        "project": "pixel",
+        "direction": "rtl",
+        "initial": 0,
+        "moved": -64,
+        "focus": {
+          "width": "3",
+          "style": "solid"
+        },
+        "tabExit": true
+      }
+    },
+    {
+      "label": "SITE_TEXT_DATA_FRAME",
+      "data": {
+        "project": "pixel",
+        "frames": [19.2, 19.2, 19.2, 19.2, 19.2]
+      }
+    }
+  ]
+}

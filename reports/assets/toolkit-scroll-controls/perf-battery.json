@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04T18:57:51.986Z",
+  "source": "38f2696cf37042f921951082888d55f1033a3e61",
+  "mode": "maintainer-mac-battery-observation",
+  "validReferenceRun": false,
+  "machine": {
+    "model": "Mac15,6",
+    "chip": "Apple M3 Pro",
+    "ramBytes": 19327352832,
+    "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "logicalCpus": 11,
+    "node": "v24.13.0"
+  },
+  "conditions": {
+    "power": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=22544483)\t82%; discharging; 7:54 remaining present: true",
+    "otherAppsClosed": false,
+    "reason": "Maintainer explicitly requested completing on battery without closing apps."
+  },
+  "method": {
+    "warmupRuns": 5,
+    "measuredRuns": 30,
+    "timer": "performance.now around init() only",
+    "fixture": "plain semantic host; 5000 paragraphs; default options; empty storage",
+    "headless": true,
+    "tracing": false,
+    "absoluteThresholdMs": 50,
+    "thresholdChanged": false,
+    "note": "Observation only. The committed reference file and AC-power guard are unchanged."
+  },
+  "browsers": {
+    "chromium": {
+      "version": "158.0.8127.18",
+      "warmups": [
+        2.800000011920929, 0.7999999821186066, 0.5, 0.4000000059604645,
+        0.7000000178813934
+      ],
+      "samples": [
+        0.5, 0.5, 0.5999999940395355, 0.5, 0.9000000059604645,
+        0.5999999940395355, 3, 2.600000023841858, 2.2999999821186066,
+        2.699999988079071, 2.600000023841858, 3.100000023841858,
+        1.399999976158142, 1.9000000059604645, 1.7999999821186066, 2.5, 1.5,
+        1.399999976158142, 0.9000000059604645, 1.4000000059604645,
+        1.0999999940395355, 0.5, 0.4000000059604645, 0.800000011920929, 1.5,
+        0.7999999821186066, 0.5, 2.199999988079071, 2.0999999940395355, 2.5
+      ],
+      "medianMs": 1.3999999910593033,
+      "p95Ms": 3
+    },
+    "webkit": {
+      "version": "27.2",
+      "warmups": [13, 2, 1, 1, 1],
+      "samples": [
+        1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 2, 4, 2, 4, 2, 2, 3, 3, 4, 2, 2, 1, 2, 2,
+        2, 2, 1, 2, 3, 3
+      ],
+      "medianMs": 2,
+      "p95Ms": 4
+    }
+  }
+}

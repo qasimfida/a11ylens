@@ -1,0 +1,1045 @@
+{
+  "date": "2026-12-04T18:43:55.662Z",
+  "keyboard": [
+    "Alt+A opened the named non-modal dialog and focused Close.",
+    "Close",
+    "Quick controls: Dark mode",
+    "Quick controls: High contrast",
+    "Quick controls: Reading guide",
+    "Quick controls: Reading mask",
+    "Quick controls: Stop animations",
+    "Quick controls: Focus highlight",
+    "Decrease Font size",
+    "Increase Font size",
+    "Decrease Line height",
+    "Increase Line height",
+    "Decrease Letter spacing",
+    "Increase Letter spacing",
+    "Decrease Word spacing",
+    "Increase Word spacing",
+    "Off",
+    "Decrease Content scale",
+    "Increase Content scale",
+    "",
+    "Dark mode",
+    "High contrast",
+    "Monochrome",
+    "Low saturation",
+    "Reading guide",
+    "Reading mask",
+    "Highlight links",
+    "Highlight headings",
+    "",
+    "Stop animations",
+    "Focus highlight",
+    "Reset all",
+    "Space reset settings; Escape closed and returned focus to the launcher."
+  ],
+  "focus": [
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 5.837114539496812
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 5.367532506911577
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 5.367532506911577
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 5.367532506911577
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 5.367532506911577
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    }
+  ],
+  "screenshots": [
+    "gallery-spread.png",
+    "gallery-compact.png",
+    "toolkit-focus.png",
+    "prop-recipe.png"
+  ],
+  "axe": [
+    {
+      "page": "home panel open",
+      "violations": []
+    },
+    {
+      "page": "install recipes",
+      "violations": []
+    }
+  ],
+  "network": [],
+  "errors": [],
+  "metrics": {
+    "targets": [
+      {
+        "name": "Open accessibility options",
+        "width": 48,
+        "height": 48
+      },
+      {
+        "name": "Close",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Quick controls: Dark mode",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Quick controls: High contrast",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Quick controls: Reading guide",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Quick controls: Reading mask",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Quick controls: Stop animations",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Quick controls: Focus highlight",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Decrease Font size",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Increase Font size",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Decrease Line height",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Increase Line height",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Decrease Letter spacing",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Increase Letter spacing",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Decrease Word spacing",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Increase Word spacing",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Off",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "Left",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "Center",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "Right",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "Decrease Content scale",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "Increase Content scale",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "name": "",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "Dark mode",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "High contrast",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "Monochrome",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "Low saturation",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "Reading guide",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "Reading mask",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "Highlight links",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "Highlight headings",
+        "width": 181,
+        "height": 177
+      },
+      {
+        "name": "",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "name": "Stop animations",
+        "width": 181,
+        "height": 195
+      },
+      {
+        "name": "Focus highlight",
+        "width": 181,
+        "height": 195
+      },
+      {
+        "name": "Reset all",
+        "width": 374,
+        "height": 44
+      }
+    ],
+    "text": [
+      {
+        "text": "Close",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 12.78080579397628
+      },
+      {
+        "text": "Accessibility options",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 12.78080579397628
+      },
+      {
+        "text": "a11ylens",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.6893868923283
+      },
+      {
+        "text": "Choose settings for this page.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.6893868923283
+      },
+      {
+        "text": "Content",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 11.91664373040566
+      },
+      {
+        "text": "Font size",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Scale text, including pixel-sized text.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Decrease",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "100%",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Increase",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Line height",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Set line spacing and paragraph gaps.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Decrease",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.231689198889921
+      },
+      {
+        "text": "Off",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Increase",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Letter spacing",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Add space between letters.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Decrease",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.231689198889921
+      },
+      {
+        "text": "Off",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Increase",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Word spacing",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Add space between words.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Decrease",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.231689198889921
+      },
+      {
+        "text": "Off",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Increase",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Text alignment",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Align text blocks without moving layout controls.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Off",
+        "foreground": "rgb(35, 109, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Left",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Center",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Right",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Content scale",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Scale the whole page layout.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Decrease",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.231689198889921
+      },
+      {
+        "text": "100%",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Increase",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Readable font",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Use a system font or a preloaded owner font.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Off",
+        "foreground": "rgb(35, 109, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Readable",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Dyslexia-friendly",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Colour and contrast",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 11.91664373040566
+      },
+      {
+        "text": "Dark mode",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Use dark surfaces and light text; preserve media colours.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "High contrast",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Use black surfaces, white text and yellow links.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Monochrome",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Remove colour from text, backgrounds and supported media.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Low saturation",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Reduce colour intensity; monochrome takes priority.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Navigation and orientation",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 11.91664373040566
+      },
+      {
+        "text": "Reading guide",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Follow the mouse, touch point or keyboard focus.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Reading mask",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Gently dim outside the pointer or keyboard-focus strip.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Highlight links",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Outline and underline links, including custom link controls.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Highlight headings",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Outline headings and show a small heading-level badge.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Larger cursor",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Choose a larger pointer for a mouse or trackpad.",
+        "foreground": "rgb(83, 104, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 5.971284213223081
+      },
+      {
+        "text": "Off",
+        "foreground": "rgb(35, 109, 96)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 6.126331458926024
+      },
+      {
+        "text": "Large",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Extra large",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Stop animations",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Pause CSS animation and autoplay video; disable transitions and smooth scrolling.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Focus highlight",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Show a two-tone keyboard focus ring and avoid top-edge headers.",
+        "foreground": "rgb(23, 52, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "ratio": 13.414068214054726
+      },
+      {
+        "text": "Reset all",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(35, 109, 96)",
+        "ratio": 6.126331458926024
+      }
+    ],
+    "boundaries": [
+      {
+        "name": "Accessibility options",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "accessiblit-close",
+        "source": "content",
+        "ratio": 12.78080579397628
+      },
+      {
+        "name": "Quick controls: Dark mode",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Quick controls: High contrast",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Quick controls: Reading guide",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Quick controls: Reading mask",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Quick controls: Stop animations",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Quick controls: Focus highlight",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Decrease Font size",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "Increase Font size",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "Decrease Line height",
+        "source": "border",
+        "ratio": 3.398749425658607
+      },
+      {
+        "name": "Increase Line height",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "Decrease Letter spacing",
+        "source": "border",
+        "ratio": 3.398749425658607
+      },
+      {
+        "name": "Increase Letter spacing",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "Decrease Word spacing",
+        "source": "border",
+        "ratio": 3.398749425658607
+      },
+      {
+        "name": "Increase Word spacing",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "accessiblit-choice accessiblit-choice--retain-icon accessiblit-choice--icon-only",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "accessiblit-choice accessiblit-choice--retain-icon accessiblit-choice--icon-only",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "accessiblit-choice accessiblit-choice--retain-icon accessiblit-choice--icon-only",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "accessiblit-choice accessiblit-choice--retain-icon accessiblit-choice--icon-only",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Decrease Content scale",
+        "source": "border",
+        "ratio": 3.398749425658607
+      },
+      {
+        "name": "Increase Content scale",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "accessiblit-choice",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "accessiblit-choice",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "accessiblit-choice",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Dark mode",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "High contrast",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Monochrome",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Low saturation",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Reading guide",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Reading mask",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Highlight links",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Highlight headings",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "accessiblit-choice accessiblit-choice--retain-icon",
+        "source": "content",
+        "ratio": 6.126331458926024
+      },
+      {
+        "name": "accessiblit-choice accessiblit-choice--retain-icon",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "accessiblit-choice accessiblit-choice--retain-icon",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Stop animations",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "Focus highlight",
+        "source": "border",
+        "ratio": 3.8792248580902897
+      },
+      {
+        "name": "accessiblit-reset",
+        "source": "content",
+        "ratio": 6.126331458926024
+      }
+    ],
+    "focus": {
+      "width": 3,
+      "style": "solid",
+      "ratio": 6.126331458926024
+    },
+    "iconRatio": 6.126331458926024,
+    "panel": {
+      "left": 1024,
+      "right": 1424,
+      "top": 648,
+      "bottom": 1328,
+      "width": 400,
+      "height": 680,
+      "scrollWidth": 398,
+      "clientWidth": 398,
+      "scrollHeight": 1038,
+      "clientHeight": 678
+    },
+    "documentOverflow": 0
+  },
+  "launcherFocus": true
+}

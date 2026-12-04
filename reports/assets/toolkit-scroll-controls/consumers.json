@@ -1,0 +1,299 @@
+{
+  "extracted": [
+    "shared-options",
+    "simple-customization",
+    "react-simple",
+    "react-customization",
+    "cdn",
+    "npm-install",
+    "esm",
+    "react-install",
+    "react",
+    "next",
+    "self-hosted",
+    "pack",
+    "git",
+    "private-registry",
+    "customization",
+    "lifecycle"
+  ],
+  "propRecipes": 17,
+  "frameworksTypechecked": [
+    "Vue 3.5.47 lifecycle",
+    "Angular 21.2.27 component"
+  ],
+  "types": ["Node16", "Bundler"],
+  "shellSyntax": [
+    "npm-install",
+    "react-install",
+    "pack",
+    "git",
+    "private-registry"
+  ],
+  "installedTarball": "widgets-a11ylens-0.1.1.tgz",
+  "packedEntries": [
+    "self-hosted",
+    "esm",
+    "lifecycle",
+    "customization",
+    "react",
+    "next",
+    "react-customization",
+    "react-simple",
+    "simple-customization"
+  ],
+  "cdnSource": "Real version-pinned CDN URL with release SRI; no interception.",
+  "strictModeDevelopment": true,
+  "rows": [
+    {
+      "browser": "chromium",
+      "snippet": "cdn",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "self-hosted",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "esm",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "lifecycle",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "react",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "chromium",
+      "snippet": "next",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "chromium",
+      "snippet": "react-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "chromium",
+      "snippet": "react-simple",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "chromium",
+      "snippet": "simple-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "cdn",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "self-hosted",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "esm",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "lifecycle",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "react",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "firefox",
+      "snippet": "next",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "firefox",
+      "snippet": "react-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "firefox",
+      "snippet": "react-simple",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "firefox",
+      "snippet": "simple-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "cdn",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "self-hosted",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "esm",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "lifecycle",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "react",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "webkit",
+      "snippet": "next",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "webkit",
+      "snippet": "react-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "webkit",
+      "snippet": "react-simple",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      }
+    },
+    {
+      "browser": "webkit",
+      "snippet": "simple-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null
+    }
+  ],
+  "notes": [
+    "The CDN snippet validates published release bytes; other browser snippets use the installed local tarball.",
+    "Private registry and Git shell examples are syntax checked; no private credentials or registry is used."
+  ]
+}
