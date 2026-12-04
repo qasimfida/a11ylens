@@ -107,3 +107,40 @@ for (const width of [320, 440])
     await page.evaluate(() => window.qaInstance.destroy());
     await expect(page.locator('[data-accessiblit-host]')).toHaveCount(0);
   });
+
+test('long custom identity and labels keep header and body controls reachable', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto('/qa/plain.html');
+  await page.evaluate(() => {
+    const long = 'Comfortable reading preferences for every visitor. '.repeat(
+      5,
+    );
+    window.qaInstance = window.qaInit({
+      persist: false,
+      messages: { panelTitle: long, panelDescription: long },
+      ui: { branding: { name: long }, columns: 3 },
+    });
+    window.qaInstance.open();
+  });
+  const panel = page.getByRole('dialog');
+  const header = panel.locator('.accessiblit-header');
+  expect((await header.boundingBox())!.height).toBeLessThanOrEqual(260);
+  const card = panel.getByRole('button', { name: 'Dark mode', exact: true });
+  await card.focus();
+  await page.keyboard.press('Space');
+  await expect(card).toHaveAttribute('aria-pressed', 'true');
+  const rect = await card.boundingBox();
+  const body = await panel.locator('.accessiblit-body').boundingBox();
+  expect(rect!.y).toBeGreaterThanOrEqual(body!.y);
+  expect(rect!.y + rect!.height).toBeLessThanOrEqual(
+    body!.y + body!.height + 1,
+  );
+  expect(
+    await panel.evaluate((e) => e.scrollWidth - e.clientWidth),
+  ).toBeLessThanOrEqual(1);
+  await panel.getByRole('button', { name: 'Reset all', exact: true }).click();
+  await page.keyboard.press('Escape');
+  await expect(panel).toBeHidden();
+});

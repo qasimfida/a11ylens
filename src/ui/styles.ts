@@ -6,7 +6,7 @@ import type { placeUI } from './placement';
 /** Panel rules are installed synchronously on first open, before exposing the dialog. */
 export const UI_CSS = `${LAUNCHER_CSS}
 .accessiblit-panel { display:flex; flex-direction:column; padding:0; border:1px solid var(--ui-border); border-radius:24px; box-shadow:0 16px 48px #1d2a2426; overflow:hidden; }
-.accessiblit-header { flex:none; display:grid; grid-template-columns:40px minmax(0,1fr) 44px; gap:2px 10px; padding:14px 14px 10px; color:var(--ui-ink); background:var(--ui-body); border-block-end:1px solid var(--ui-border); }
+.accessiblit-header { flex:none; max-block-size:260px; overflow:auto; overscroll-behavior:contain; scroll-padding:8px; display:grid; grid-template-columns:40px minmax(0,1fr) 44px; gap:2px 10px; padding:14px 14px 10px; color:var(--ui-ink); background:var(--ui-body); border-block-end:1px solid var(--ui-border); }
 .accessiblit-emblem { grid-column:1; grid-row:1/3; display:flex; align-items:center; justify-content:center; inline-size:40px; block-size:40px; border:1px solid transparent; border-radius:12px; color:var(--ui-accent-ink); background:var(--ui-accent); }
 .accessiblit-emblem svg { inline-size:24px; block-size:24px; }
 .accessiblit-header h2 { grid-column:2; grid-row:2; margin:0; align-self:start; min-inline-size:0; font-size:17px; line-height:1.4; font-weight:600; text-wrap:balance; letter-spacing:-.015em; }
