@@ -148,7 +148,7 @@ test('keyboard entry keeps the focused card stationary', async ({
   );
 });
 
-test('product layers assemble and documentation receives progressive motion', async ({
+test('product gallery scrubs while documentation receives progressive entry motion', async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
@@ -156,14 +156,15 @@ test('product layers assemble and documentation receives progressive motion', as
   await page.locator('.product-stage').scrollIntoViewIfNeeded();
   await expect
     .poll(() =>
-      page.evaluate(() =>
-        Reflect.get(window, '__siteMotionCalls').some(
-          (call: { frames: { transform: string[] } }) =>
-            call.frames.transform?.[0]?.includes('translateY(80px)'),
+      page
+        .locator('html')
+        .evaluate(
+          (e) =>
+            parseFloat(e.style.getPropertyValue('--site-gallery-progress')) ||
+            0,
         ),
-      ),
     )
-    .toBe(true);
+    .toBeGreaterThan(0);
   await loadSite(page, 'install/');
   await expect
     .poll(() =>
@@ -185,35 +186,21 @@ test('product layers assemble and documentation receives progressive motion', as
   await expect(page.locator('h1')).toBeVisible();
 });
 
-test('hero motion waits for substantial product exposure while scrolling', async ({
+test('hero gallery waits for product exposure while scrolling', async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await loadSite(page, '');
-  await expect
-    .poll(() =>
-      page.evaluate(() => Reflect.get(window, '__siteMotionCalls').length),
-    )
-    .toBeGreaterThan(0);
-  expect(
-    await page.evaluate(
-      () =>
-        Reflect.get(window, '__siteMotionCalls').filter(
-          (call: { element: string }) => call.element === 'store-browser',
-        ).length,
-    ),
-  ).toBe(0);
+  const progress = () =>
+    page
+      .locator('html')
+      .evaluate(
+        (e) =>
+          parseFloat(e.style.getPropertyValue('--site-gallery-progress')) || 0,
+      );
+  expect(await progress()).toBe(0);
   await page.locator('.store-browser').scrollIntoViewIfNeeded();
-  await expect
-    .poll(() =>
-      page.evaluate(
-        () =>
-          Reflect.get(window, '__siteMotionCalls').filter(
-            (call: { element: string }) => call.element === 'store-browser',
-          ).length,
-      ),
-    )
-    .toBe(1);
+  await expect.poll(progress).toBeGreaterThan(0);
 });
 
 for (const route of SITE_PAGES) {

@@ -92,7 +92,13 @@ export function startSiteMotion(doc: Document): () => void {
     );
     const stopContent = inView(elements, visit);
     // Wait for deliberate product exposure rather than playing at the viewport edge.
-    const stopProducts = inView(products, visit, { amount: 0.5 });
+    const stopProducts = inView(
+      [...products].filter(
+        (element) => !element.closest('[data-scroll-gallery]'),
+      ),
+      visit,
+      { amount: 0.5 },
+    );
     stopObserving = () => {
       stopContent();
       stopProducts();

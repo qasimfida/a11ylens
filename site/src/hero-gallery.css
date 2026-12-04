@@ -1,0 +1,82 @@
+/* Five layers, with the real toolkit above four reversible illustrative cards. */
+[data-scroll-gallery] {
+  isolation: isolate;
+}
+[data-scroll-gallery] .stage-satellite {
+  z-index: 1;
+}
+[data-scroll-gallery] .store-browser {
+  z-index: 2;
+}
+[data-scroll-gallery] .floating-setting {
+  z-index: 3;
+}
+[data-scroll-gallery] .toolkit-preview {
+  z-index: 5;
+}
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  html:not(.accessiblit-stop-animations)
+    [data-scroll-gallery]
+    :is(.stage-reading, .stage-studio, .store-browser, .floating-setting) {
+    translate: calc(var(--site-gallery-progress, 0) * var(--gallery-x, 0px))
+      calc(var(--site-gallery-progress, 0) * var(--gallery-y, 0px));
+    scale: calc(
+      1 + var(--site-gallery-progress, 0) * (var(--gallery-scale, 1) - 1)
+    );
+  }
+}
+[data-scroll-gallery] .stage-reading {
+  --gallery-x: var(--site-gallery-reading-x, 0px);
+  --gallery-y: var(--site-gallery-reading-y, 0px);
+  --gallery-scale: var(--site-gallery-reading-scale, 1);
+}
+[data-scroll-gallery] .stage-studio {
+  --gallery-x: var(--site-gallery-studio-x, 0px);
+  --gallery-y: var(--site-gallery-studio-y, 0px);
+  --gallery-scale: var(--site-gallery-studio-scale, 1);
+}
+[data-scroll-gallery] .store-browser {
+  --gallery-x: var(--site-gallery-store-x, 0px);
+  --gallery-y: var(--site-gallery-store-y, 0px);
+  --gallery-scale: var(--site-gallery-store-scale, 1);
+}
+[data-scroll-gallery] .floating-setting {
+  --gallery-x: var(--site-gallery-setting-x, 0px);
+  --gallery-y: var(--site-gallery-setting-y, 0px);
+  --gallery-scale: var(--site-gallery-setting-scale, 1);
+}
+@media (max-width: 48rem) {
+  [data-scroll-gallery] .stage-satellite {
+    display: block;
+    inline-size: 45%;
+    block-size: 12rem;
+    inset-block-start: 4rem;
+    padding: 0.75rem;
+    border-width: 4px;
+    border-radius: 16px;
+  }
+  [data-scroll-gallery] .stage-satellite strong {
+    font-size: 1rem;
+  }
+  [data-scroll-gallery] .satellite-bar {
+    margin-block-end: 1rem;
+  }
+  [data-scroll-gallery] .satellite-orbit {
+    inline-size: 2rem;
+    block-size: 2rem;
+    box-shadow: 0 0 0 0.5rem #d3e0db;
+  }
+  [data-scroll-gallery] .floating-setting {
+    display: inline-flex;
+    inset-inline-start: 4%;
+    inset-block-end: 4rem;
+    max-inline-size: 60%;
+    padding: 0.5rem;
+  }
+}
+@media print {
+  [data-scroll-gallery] * {
+    translate: none !important;
+    scale: none !important;
+  }
+}

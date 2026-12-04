@@ -1,5 +1,6 @@
 import { startParallax } from './parallax';
 import { startSculpture } from './sculpture';
+import { startHeroGallery } from './hero-gallery';
 import { startNavigation } from './navigation';
 import { startSiteMotion } from './motion';
 import { startJourney } from './journey';
@@ -8,6 +9,7 @@ import { startContentScroll } from './content-scroll';
 startNavigation(document);
 startParallax(document);
 startSculpture(document);
+startHeroGallery(document);
 startSiteMotion(document);
 startJourney(document);
 startContentScroll(document);
