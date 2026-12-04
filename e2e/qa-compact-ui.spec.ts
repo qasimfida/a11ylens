@@ -48,9 +48,11 @@ for (const width of [390, 320])
       (e) => getComputedStyle(e).backgroundColor,
     );
     await toggle.click();
+    await page.mouse.move(0, 0);
     expect(
       await card.evaluate((e) => getComputedStyle(e).backgroundColor),
-    ).not.toBe(neutral);
+    ).toBe(neutral);
+    await expect(toggle.locator('.accessiblit-card-check')).toBeVisible();
     await expect(toggle).toContainText('Dark mode');
     await expect(toggle).toHaveAttribute('aria-pressed', 'true');
     await expect(toggle.locator('.accessiblit-feature-label')).toHaveText(
