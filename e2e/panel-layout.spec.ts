@@ -116,7 +116,12 @@ test('isolates UI typography, painting and author zoom from root adjustments', a
   expect(after.line).toBeCloseTo(before.typography.line, 5);
 });
 
-for (const adjustment of ['default', 'spacing', 'text-size'] as const)
+for (const adjustment of [
+  'default',
+  'spacing',
+  'text-size',
+  'multiline',
+] as const)
   test(`keeps every keyboard target visible at 320x256${adjustment === 'default' ? '' : ` with user ${adjustment}`}`, async ({
     page,
     browserName,
@@ -130,13 +135,16 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
         .evaluate((host, adjustment) => {
           const style = document.createElement('style');
           style.textContent =
-            adjustment === 'text-size'
-              ? '.accessiblit-panel{font-size:32px!important}.accessiblit-panel h2{font-size:40px!important}.accessiblit-panel h3{font-size:32px!important}.accessiblit-panel h4,.accessiblit-panel .accessiblit-feature-label{font-size:30px!important}.accessiblit-panel p,.accessiblit-panel .accessiblit-feature-description,.accessiblit-panel .accessiblit-badge{font-size:28px!important}'
+            adjustment === 'text-size' || adjustment === 'multiline'
+              ? '.accessiblit-panel{font-size:32px!important}.accessiblit-panel h2{font-size:40px!important}.accessiblit-panel h3{font-size:32px!important}.accessiblit-panel h4,.accessiblit-panel .accessiblit-feature-label{font-size:30px!important}.accessiblit-panel p,.accessiblit-panel .accessiblit-feature-description,.accessiblit-panel .accessiblit-badge{font-size:28px!important}' +
+                (adjustment === 'multiline'
+                  ? '.accessiblit-panel .accessiblit-feature-description{font-family:Arial,sans-serif!important;max-inline-size:240px!important}'
+                  : '')
               : '.accessiblit-panel,.accessiblit-panel *{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}.accessiblit-panel p,.accessiblit-panel .accessiblit-feature-description{margin-block-end:2em!important}';
           host.shadowRoot!.append(style);
         }, adjustment);
     await page.keyboard.press('Alt+KeyA');
-    if (adjustment === 'text-size') {
+    if (adjustment === 'text-size' || adjustment === 'multiline') {
       await expect(
         page.getByRole('button', { name: 'Close', exact: true }),
       ).toHaveCSS('font-size', '32px');
@@ -155,6 +163,12 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
         'font-size',
         '28px',
       );
+      if (adjustment === 'multiline')
+        expect(
+          await card
+            .locator('.accessiblit-feature-description')
+            .evaluate((e) => e.getBoundingClientRect().height),
+        ).toBeGreaterThanOrEqual(126);
       await expect(card.locator('.accessiblit-feature-description')).toHaveCSS(
         'line-height',
         '42px',
@@ -228,6 +242,39 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
     }
     await expect(page.getByRole('dialog')).toBeHidden();
   });
+
+test('short panels use the viewport and restore the launcher in every corner', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 256 });
+  await page.goto('/panel.html');
+  await page.waitForFunction(() => !!window.panelInstance);
+  for (const position of [
+    'bottom-right',
+    'bottom-left',
+    'top-right',
+    'top-left',
+  ] as const) {
+    await page.evaluate((position) => {
+      window.panelInstance = window.panelFixture.init({
+        persist: false,
+        position,
+      });
+    }, position);
+    const launcher = page.getByRole('button', {
+      name: 'Open accessibility options',
+      exact: true,
+    });
+    await launcher.click();
+    await expect(launcher).toBeHidden();
+    const panel = (await page.getByRole('dialog').boundingBox())!;
+    expect(panel.y).toBe(8);
+    expect(panel.height).toBe(240);
+    await page.keyboard.press('Escape');
+    await expect(launcher).toBeVisible();
+    await expect(launcher).toBeFocused();
+  }
+});
 
 // A 320 CSS px viewport also models desktop reflow from 1280px at 400% browser zoom.
 // This extra Chromium probe exercises the distinct visual-viewport pinch-zoom path.

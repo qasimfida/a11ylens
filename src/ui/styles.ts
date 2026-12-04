@@ -48,8 +48,8 @@ export function positionCSS(
 .accessiblit-panel{inline-size:${position.panelWidth}px;max-block-size:${position.panelMaxHeight}px;inset-inline-start:${position.panelLeft}px;inset-block-start:${position.panelTop === undefined ? 'auto' : `${position.panelTop}px`};inset-block-end:${position.panelBottom === undefined ? 'auto' : `${position.panelBottom}px`}}
 .accessiblit-panel:dir(rtl){inset-inline-start:${position.layoutWidth - position.panelLeft - position.panelWidth}px}
 ${
-  position.panelMaxHeight < 360
-    ? `.accessiblit-panel{display:block;overflow:auto;overscroll-behavior:contain;scroll-padding:12px}.accessiblit-body{overflow:visible}.accessiblit-header{padding:14px 18px;grid-template-columns:1fr 44px;gap:8px}.accessiblit-emblem,.accessiblit-brand{display:none}.accessiblit-header h2{grid-column:1;grid-row:1;font-size:18px}.accessiblit-close{grid-column:2;grid-row:1}.accessiblit-intro{font-size:12px}
+  position.compact
+    ? `.accessiblit-launcher[aria-expanded=true]{visibility:hidden}.accessiblit-panel{display:block;overflow:auto;overscroll-behavior:contain;scroll-padding:12px}.accessiblit-body{overflow:visible}.accessiblit-header{padding:14px 18px;grid-template-columns:1fr 44px;gap:8px}.accessiblit-emblem,.accessiblit-brand{display:none}.accessiblit-header h2{grid-column:1;grid-row:1;font-size:18px}.accessiblit-close{grid-column:2;grid-row:1}.accessiblit-intro{font-size:12px}
 .accessiblit-body{padding-inline:6px}
 .accessiblit-body .accessiblit-binary-feature{grid-column:1/-1;display:grid;grid-template-columns:24px minmax(0,1fr);grid-template-rows:auto auto;gap:6px 8px;padding:6px;text-align:start}
 .accessiblit-body .accessiblit-binary-feature .accessiblit-feature-icon{grid-column:1;grid-row:1;inline-size:24px;block-size:24px;margin:0}

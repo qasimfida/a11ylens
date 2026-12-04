@@ -22,10 +22,11 @@ it('anchors each corner while keeping the panel and focus rings inside the viewp
     expect(result.launcherTop).toBe(position.startsWith('bottom') ? 192 : 16);
     expect(result.panelLeft).toBe(8);
     expect(result.panelWidth).toBe(304);
-    expect(result.panelMaxHeight).toBe(176);
-    expect(result.panelTop).toBe(position.startsWith('top') ? 72 : undefined);
+    expect(result.panelMaxHeight).toBe(240);
+    expect(result.compact).toBe(true);
+    expect(result.panelTop).toBe(position.startsWith('top') ? 8 : undefined);
     expect(result.panelBottom).toBe(
-      position.startsWith('bottom') ? 72 : undefined,
+      position.startsWith('bottom') ? 8 : undefined,
     );
   }
 });
@@ -55,6 +56,7 @@ it('honours custom placement, z-index and visual viewport panning, with safe edg
       .panelMaxHeight,
   ).toBe(680);
   expect(custom.panelTop).toBe(80);
+  expect(custom.compact).toBe(false);
   expect(custom.zIndex).toBe(50);
   const panned = placeUI(
     { ...view, left: 100, top: 40, layoutWidth: 1280, layoutHeight: 1024 },
@@ -62,7 +64,7 @@ it('honours custom placement, z-index and visual viewport panning, with safe edg
   );
   expect(panned.launcherLeft).toBe(356);
   expect(panned.launcherTop).toBe(232);
-  expect(panned.panelBottom).toBe(800);
+  expect(panned.panelBottom).toBe(736);
   const extreme = placeUI(
     view,
     resolveOptions({ offset: { x: 10000, y: 10000 } }),

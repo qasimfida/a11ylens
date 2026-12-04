@@ -25,19 +25,25 @@ export function placeUI(
   const x = clamp(options.offset.x, gap, view.width - size - gap);
   const px = clamp(options.offset.x, gap, view.width - width - gap);
   const y = clamp(options.offset.y, gap, view.height - size - 144 - gap * 3);
+  const availableHeight = view.height - y - size - gap * 2;
+  // In a short viewport the close button replaces the launcher while open.
+  // Reserving launcher space would leave less room than an enlarged text card.
+  const compact = availableHeight < 360;
   return {
     launcherLeft: view.left + (right ? view.width - x - size : x),
     launcherTop: view.top + (bottom ? view.height - y - size : y),
     panelLeft: view.left + (right ? view.width - px - width : px),
-    panelTop: bottom ? undefined : view.top + y + size + gap,
+    panelTop: bottom ? undefined : view.top + (compact ? gap : y + size + gap),
     panelBottom: bottom
-      ? view.layoutHeight - (view.top + view.height - y - size - gap)
+      ? view.layoutHeight -
+        (view.top + view.height - (compact ? gap : y + size + gap))
       : undefined,
     panelWidth: width,
     panelMaxHeight: Math.max(
       0,
-      Math.min(680, view.height - y - size - gap * 2),
+      Math.min(680, compact ? view.height - gap * 2 : availableHeight),
     ),
+    compact,
     layoutWidth: view.layoutWidth,
     zIndex: options.zIndex,
   };
