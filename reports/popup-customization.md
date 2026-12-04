@@ -1,7 +1,7 @@
 # Popup — card controls and safe customization
 
 Status: PASS WITH NOTES (local verification; hosted CI and Pages follow the push)
-Date: 4 December 2026. Baseline: 4c6ba78. Implementation: ddcd37c–2c94494.
+Date: 4 December 2026. Baseline: 4c6ba78. Implementation: ddcd37c–4f1cd22.
 
 ## Summary
 
@@ -42,13 +42,13 @@ callbacks, SSR behaviour and lifecycle contracts remain intact.
 - npm run verify: passed; 245 unit tests in 68 files. Core lines 98.82%, branches
   97.84%. ESM/CJS/IIFE/types, plain Node SSR, performance-helper tests, size,
   publint and attw passed. No quality threshold or CI baseline changed.
-- Full runtime Playwright matrix, serial, isolated output directory: 1,281 passed,
+- Initial full runtime Playwright matrix, serial, isolated output directory: 1,281 passed,
   nine existing capability skips, zero failures, 18.2 minutes. Chromium, Firefox,
   WebKit, iPhone and Pixel. Skips require Chromium CDP for precise heap/task or
   pinch-zoom measurements; functional lifecycle checks still run in all projects.
 - Enlarged-text/spacing/panel layout regression suite: 25 passed, two existing
   non-Chromium pinch-zoom skips. All text sizes, clipping and focus margins retained.
-- Full production-site matrix: 612 passed, three existing unsupported gamut
+- Initial full production-site matrix: 612 passed, three existing unsupported gamut
   emulation skips, zero failures, 10.3 minutes. 280 page/profile combinations
   reported zero axe violations with the widget both closed and open.
 - npm run test:examples: packed HTML, React/Vite, Next App Router, plain Node SSR,
@@ -75,15 +75,16 @@ The final full run was serial with isolated output, with no test retries added.
 Reviewed touched UI against sections 2, 7 and 9 and the installed Vercel
 web-design-guidelines skill, using its [current guidelines](https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md).
 
-| Severity | Finding                                                                         | Fix                                                                                         | Status                                              |
-| -------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| Medium   | R-1: long custom header copy could consume the body                             | src/ui/styles.ts:9; bounded header scroller, f226928                                        | Fixed; long-copy keyboard test                      |
-| Medium   | R-2: system Highlight can be translucent                                        | src/ui/body-styles.ts:24; Canvas/CanvasText plus selected check, a54ea17                    | Fixed; forced-colour contrast/axe                   |
-| Medium   | R-3: validation reread nested values and accepted sparse arrays                 | src/core/ui-options.ts:32; validate copied values, 2f3de80                                  | Fixed; adversarial accessor and sparse-array tests  |
-| Medium   | R-4: keyboard walker still expected h4 inside binary controls                   | e2e/qa-keyboard.spec.ts; use semantic label class, ff76a65                                  | Fixed; all 18 features in 25 keyboard/profile cases |
-| Medium   | R-5: duplicate default feature metadata copies were unnecessary                 | src/ui/customization.ts:8 and panel.ts:111; reuse originals, de89182                        | Fixed; unchanged heap gate stays flat               |
-| Medium   | R-6: enlarged-text audit omitted new spans; large cards exceeded short viewport | src/ui/styles.ts and e2e/panel-layout.spec.ts; strengthen audit and compact layout, d654229 | Fixed; three-engine target/focus/reflow tests       |
-| Medium   | R-7: documented-options assertion omitted the new ui field                      | e2e/site/metadata.spec.ts; exhaustive typed contract, 2c94494                               | Fixed; all five projects                            |
+| Severity | Finding                                                                                                                   | Fix                                                                                                                                       | Status                                                            |
+| -------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Medium   | R-1: long custom header copy could consume the body                                                                       | src/ui/styles.ts:9; bounded header scroller, f226928                                                                                      | Fixed; long-copy keyboard test                                    |
+| Medium   | R-2: system Highlight can be translucent                                                                                  | src/ui/body-styles.ts:24; Canvas/CanvasText plus selected check, a54ea17                                                                  | Fixed; forced-colour contrast/axe                                 |
+| Medium   | R-3: validation reread nested values and accepted sparse arrays                                                           | src/core/ui-options.ts:32; validate copied values, 2f3de80                                                                                | Fixed; adversarial accessor and sparse-array tests                |
+| Medium   | R-4: keyboard walker still expected h4 inside binary controls                                                             | e2e/qa-keyboard.spec.ts; use semantic label class, ff76a65                                                                                | Fixed; all 18 features in 25 keyboard/profile cases               |
+| Medium   | R-5: duplicate default feature metadata copies were unnecessary                                                           | src/ui/customization.ts:8 and panel.ts:111; reuse originals, de89182                                                                      | Fixed; unchanged heap gate stays flat                             |
+| Medium   | R-6: enlarged-text audit omitted new spans; large cards exceeded short viewport                                           | src/ui/styles.ts and e2e/panel-layout.spec.ts; strengthen audit and compact layout, d654229                                               | Fixed; three-engine target/focus/reflow tests                     |
+| Medium   | R-7: documented-options assertion omitted the new ui field                                                                | e2e/site/metadata.spec.ts; exhaustive typed contract, 2c94494                                                                             | Fixed; all five projects                                          |
+| Medium   | R-8: Linux system fonts wrapped the enlarged description beyond its 272 px content box; an obsolete grid row added height | src/ui/styles.ts and e2e/panel-layout.spec.ts; two-row compact cards with 6 px padding, explicit unchanged typography assertions, 4f1cd22 | Fixed; real Linux three-engine panel suite and native regressions |
 
 No Blocker or High source finding remains. No retries, axe exclusions, size,
 coverage, memory thresholds or committed CI performance baselines were relaxed.
@@ -103,13 +104,13 @@ coverage, memory thresholds or committed CI performance baselines were relaxed.
   never parsed as HTML. Grid attributes use bounded numbers, not owner CSS.
   Customization is not persisted. Existing CSP adopted sheets/nonce behaviour,
   forced colours, feature permissions and teardown remain enforced.
-- Performance/size: IIFE gzip 27,828 bytes, +1,607 versus baseline, below 30,000
+- Performance/size: IIFE gzip 27,835 bytes, +1,614 versus baseline, below 30,000
   warning / 35,000 limit. Reference Mac15,6, Apple M3 Pro, 18 GiB, macOS 27.2.1,
   Node 24.13.0, AC power. Five warmups discarded and 30 measured samples per
-  engine: Chromium median 0.5 ms / p95 0.8 ms; WebKit median 2 ms / p95 3 ms.
+  engine: Chromium median 0.5 ms / p95 2.1 ms; WebKit median 1 ms / p95 3 ms.
   Both medians pass the unchanged 50 ms gate. Other apps remained open at the
   maintainer's explicit request, recorded in the raw report.
-- Memory: final Chromium heap 1,863,200 bytes and Pixel 1,887,088 bytes at every
+- Memory (post-CI follow-up): Chromium heap 1,863,228 bytes and Pixel 1,887,116 bytes at every
   0/40/80/120/160/200 checkpoint. Both slopes/lower95 are zero; all retained
   instance/host counts zero; nodes 38 and listeners 13 throughout. The intentional
   200-object retention control still produces positive detectable growth.
@@ -129,6 +130,43 @@ Evidence: [verification](assets/popup-customization/verification.json),
 [Nu site](assets/popup-customization/standards-site.json),
 [Nu popup HTML](assets/popup-customization/standards-popup.json),
 [unfiltered popup CSS diagnostics](assets/popup-customization/standards-popup-css.json).
+
+## CI portability follow-up
+
+The first hosted run of 7044f98 caught a Linux-only enlarged-text failure in
+panel-layout.spec.ts. Its Chromium Node 22 job reported 346 passed and one failed;
+this run was not accepted or deployed. A real Ubuntu Playwright 1.65 container
+reproduced the failure: Linux system font text measured 273.4375 px in a 272 px
+content box, and the card occupied 198 px in a 176 px panel. The recorded font
+was WenQuanYi Zen Hei (with one fallback glyph); this identifies the reproduction,
+not an assertion that every GitHub runner has the identical font configuration.
+
+R-8 removes the unused third grid row and changes compact card padding from 8 px
+to 6 px. The content area becomes 276 px and the card 146 px, leaving 15 px above
+and below. Labels remain 30 px; descriptions remain 28 px with 42 px line height
+under the enlargement override. Font sizes, user spacing and the 6 px focus gate
+are not reduced. Existing tests now assert those typography values explicitly.
+
+After the correction:
+
+- Real Linux Chromium/Firefox/WebKit panel tests: 25 passed, two existing skips,
+  zero failures, 15.5 seconds. The image digest and architecture are recorded.
+- Native affected UI/keyboard/axe/heap regressions: 153 passed, five existing
+  capability skips, zero failures, 2.1 minutes.
+- Small-viewport site checks across all five projects: 40 passed, zero failures,
+  1.2 minutes; both open/closed widget axe audits remain clear.
+- npm run verify: all 245 unit tests and package/size checks passed again.
+- Updated reference samples: Chromium median 0.5 ms / p95 2.1 ms; WebKit median
+  1 ms / p95 3 ms. Both remain under the unchanged 50 ms median gate.
+- Refreshed mobile Lighthouse: all four scores 100, LCP 1,054.3 ms, TBT 26 ms,
+  CLS 0; reported byte weight 193,942. Initial three-mobile/one-desktop reports
+  above remain preserved rather than being replaced by the newer sample.
+
+See [Linux geometry and environment](assets/popup-customization/linux-layout.json),
+[follow-up browser/heap evidence](assets/popup-customization/verification.json),
+and [follow-up Lighthouse](assets/popup-customization/lighthouse-linux-fix-mobile/summary.json).
+The fix and this evidence update are new forward commits; pushed history and
+all required CI gates remain unchanged.
 
 ## Known limitations (honest)
 
@@ -179,6 +217,8 @@ ff76a65 Test: Identify keyboard cards by their semantic label
 de89182 Perf: Reuse registry metadata when popup overrides are absent
 d654229 Fix: Keep enlarged card labels usable in short viewports
 2c94494 Test: Keep the documented options contract exhaustive
+7044f98 Docs: Record popup customization and verification
+4f1cd22 Fix: Fit enlarged popup cards with Linux system fonts
 ```
 
 The report/evidence commit follows these implementation commits. Hosted outcomes

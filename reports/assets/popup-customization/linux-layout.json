@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-04T08:52:49.163968+00:00",
+  "beforeSource": "7044f98",
+  "image": "mcr.microsoft.com/playwright@sha256:9beb546099e11f52d62e505537914870e01a67e0e6b00ae41da4775324e73dbe linux/arm64",
+  "method": "Real Ubuntu Playwright 1.65 browsers, same compiled panel lifecycle and test-only registry, exact 200% text-size overrides. Prototype before/after confirms the source layout correction; full unmodified panel test file also runs against the compiled corrected source. No font-size or line-height reductions.",
+  "profile": {
+    "before": {
+      "font": "28px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "firstLine": 273.4375,
+      "descriptionWidth": 272,
+      "descriptionHeight": 126,
+      "lineHeight": "42px",
+      "rows": "42px 126px 0px",
+      "padding": "8px",
+      "gap": "6px",
+      "rect": {
+        "x": 15,
+        "y": 8,
+        "width": 290,
+        "height": 198,
+        "top": 8,
+        "right": 305,
+        "bottom": 206,
+        "left": 15
+      },
+      "panel": {
+        "x": 8,
+        "y": 8,
+        "width": 304,
+        "height": 176,
+        "top": 8,
+        "right": 312,
+        "bottom": 184,
+        "left": 8
+      }
+    },
+    "after": {
+      "font": "28px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "firstLine": 273.4375,
+      "descriptionWidth": 276,
+      "descriptionHeight": 84,
+      "lineHeight": "42px",
+      "rows": "42px 84px",
+      "padding": "6px",
+      "gap": "6px",
+      "rect": {
+        "x": 15,
+        "y": 23,
+        "width": 290,
+        "height": 146,
+        "top": 23,
+        "right": 305,
+        "bottom": 169,
+        "left": 15
+      },
+      "panel": {
+        "x": 8,
+        "y": 8,
+        "width": 304,
+        "height": 176,
+        "top": 8,
+        "right": 312,
+        "bottom": 184,
+        "left": 8
+      }
+    },
+    "fonts": {
+      "fonts": [
+        {
+          "familyName": "WenQuanYi Zen Hei",
+          "postScriptName": "WenQuanYiZenHei",
+          "isCustomFont": false,
+          "glyphCount": 50
+        },
+        {
+          "familyName": "IPAGothic",
+          "postScriptName": "IPAGothic",
+          "isCustomFont": false,
+          "glyphCount": 1
+        }
+      ]
+    },
+    "pass": true
+  },
+  "panelSuite": {
+    "passed": 25,
+    "skipped": 2,
+    "failures": 0,
+    "seconds": 15.5
+  },
+  "failedCi": {
+    "run": "https://github.com/qasimfida/a11ylens/actions/runs/47297122014",
+    "job": 144919295961,
+    "test": "panel-layout: every keyboard target visible at 320x256 with user text-size",
+    "result": "346 passed, one failed; font-dependent card exceeded viewport"
+  },
+  "afterSource": "4f1cd22",
+  "nativeRegression": {
+    "passed": 153,
+    "skipped": 5,
+    "failures": 0,
+    "minutes": 2.1
+  },
+  "smallSite": {
+    "passed": 40,
+    "failures": 0,
+    "minutes": 1.2
+  }
+}
