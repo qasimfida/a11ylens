@@ -1,3 +1,4 @@
+import type { A11yLensOptions } from '../../src/index';
 import { expect, test } from '@playwright/test';
 import { loadSite, SITE_PAGES } from './helpers';
 import { FEATURE_IDS } from '../../src/core/schema';
@@ -16,20 +17,25 @@ test('catalogue, public options and search metadata describe the actual build', 
       ),
   ).toEqual([...FEATURE_IDS].sort());
   await loadSite(page, 'options/');
-  expect(await page.locator('tbody th code').allTextContents()).toEqual([
-    'position',
-    'features',
-    'exclude',
-    'storageKey',
-    'persist',
-    'shortcut',
-    'zIndex',
-    'offset',
-    'nonce',
-    'messages',
-    'dyslexiaFontUrl',
-    'onChange',
-  ]);
+  // Exhaustiveness makes a future public option fail typecheck before browser provisioning.
+  const optionNames = {
+    position: true,
+    features: true,
+    exclude: true,
+    storageKey: true,
+    persist: true,
+    shortcut: true,
+    zIndex: true,
+    offset: true,
+    nonce: true,
+    messages: true,
+    ui: true,
+    dyslexiaFontUrl: true,
+    onChange: true,
+  } satisfies Record<keyof A11yLensOptions, true>;
+  expect(await page.locator('tbody th code').allTextContents()).toEqual(
+    Object.keys(optionNames),
+  );
   for (const path of SITE_PAGES) {
     await loadSite(page, path);
     await expect(page).toHaveTitle(/\S/);
