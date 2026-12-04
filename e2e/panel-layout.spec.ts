@@ -131,8 +131,8 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
           const style = document.createElement('style');
           style.textContent =
             adjustment === 'text-size'
-              ? '.accessiblit-panel{font-size:32px!important}.accessiblit-panel h2{font-size:40px!important}.accessiblit-panel h3{font-size:32px!important}.accessiblit-panel h4{font-size:30px!important}.accessiblit-panel p,.accessiblit-panel .accessiblit-badge{font-size:28px!important}'
-              : '.accessiblit-panel,.accessiblit-panel *{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}.accessiblit-panel p{margin-block-end:2em!important}';
+              ? '.accessiblit-panel{font-size:32px!important}.accessiblit-panel h2{font-size:40px!important}.accessiblit-panel h3{font-size:32px!important}.accessiblit-panel h4,.accessiblit-panel .accessiblit-feature-label{font-size:30px!important}.accessiblit-panel p,.accessiblit-panel .accessiblit-feature-description,.accessiblit-panel .accessiblit-badge{font-size:28px!important}'
+              : '.accessiblit-panel,.accessiblit-panel *{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}.accessiblit-panel p,.accessiblit-panel .accessiblit-feature-description{margin-block-end:2em!important}';
           host.shadowRoot!.append(style);
         }, adjustment);
     await page.keyboard.press('Alt+KeyA');
@@ -148,13 +148,15 @@ for (const adjustment of ['default', 'spacing', 'text-size'] as const)
       ).toHaveCSS('font-size', '40px');
     }
     const clipping = await page.getByRole('dialog').evaluate((panel) =>
-      [...panel.querySelectorAll<HTMLElement>('p,h2,h3,h4,button,label')].map(
-        (e) => ({
-          text: e.textContent,
-          x: e.scrollWidth - e.clientWidth,
-          y: e.scrollHeight - e.clientHeight,
-        }),
-      ),
+      [
+        ...panel.querySelectorAll<HTMLElement>(
+          'p,h2,h3,h4,button,label,.accessiblit-feature-label,.accessiblit-feature-description',
+        ),
+      ].map((e) => ({
+        text: e.textContent,
+        x: e.scrollWidth - e.clientWidth,
+        y: e.scrollHeight - e.clientHeight,
+      })),
     );
     for (const item of clipping) {
       expect(item.x, item.text ?? '').toBeLessThanOrEqual(1);
