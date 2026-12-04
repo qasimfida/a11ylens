@@ -1,5 +1,4 @@
 import { inView } from 'motion';
-import { animate } from 'motion/mini';
 
 /** Enhance static pages without hiding content or moving focused controls. */
 export function startSiteMotion(doc: Document): () => void {
@@ -9,16 +8,12 @@ export function startSiteMotion(doc: Document): () => void {
   const reduce = view.matchMedia('(prefers-reduced-motion: reduce)');
   const forced = view.matchMedia('(forced-colors: active)');
   const print = view.matchMedia('print');
-  const active = new Map<ReturnType<typeof animate>, () => void>();
-  const visited = new WeakSet<Element>();
+  const active = new Map<Element, Animation>();
   let stopObserving: (() => void) | undefined;
   let disposed = false;
 
   const cancel = () => {
-    for (const [animation, restore] of active) {
-      animation.cancel();
-      restore();
-    }
+    for (const animation of active.values()) animation.cancel();
     active.clear();
   };
   const disabled = () =>
@@ -57,17 +52,13 @@ export function startSiteMotion(doc: Document): () => void {
       return true;
     });
     const visit = (element: Element) => {
-      if (disabled() || visited.has(element)) return;
-      visited.add(element);
-      // Keyboard focus can scroll a card into view after focusin has fired.
-      if (element.contains(doc.activeElement)) return;
-      const target = element as HTMLElement;
-      const previous = target.getAttribute('style');
-      const restore = () => {
-        if (target.getAttribute('style') === previous) return;
-        if (previous === null) target.removeAttribute('style');
-        else target.setAttribute('style', previous);
+      const leave = () => {
+        active.get(element)?.cancel();
+        active.delete(element);
       };
+      // Returning a leave callback keeps the observer subscribed for the next entry.
+      if (disabled() || element.contains(doc.activeElement)) return () => {};
+      leave();
       // Side panels converge horizontally; the real toolkit rises between them.
       const desktop = view.matchMedia('(min-width: 49rem)').matches;
       const from =
@@ -83,21 +74,18 @@ export function startSiteMotion(doc: Document): () => void {
       const product = element.matches(
         '.stage-satellite, .toolkit-preview, .toolkit-detail-preview, .store-browser',
       );
-      const animation = animate(
-        element,
+      const animation = element.animate(
         { transform: [from, 'translate(0px, 0px)'] },
-        { duration: product ? 1 : 0.65, ease: [0.22, 1, 0.36, 1] },
+        { duration: product ? 1000 : 650, easing: 'cubic-bezier(.22,1,.36,1)' },
       );
-      active.set(animation, restore);
-      void animation.then(() => {
-        // Release the fill effect so author styles regain complete ownership.
+      animation.id = 'site-entry';
+      active.set(element, animation);
+      animation.onfinish = () => {
+        if (active.get(element) !== animation) return;
         animation.cancel();
-        // Native cancellation settles after the finish callback in WebKit/Chromium.
-        view.requestAnimationFrame(() => {
-          restore();
-          active.delete(animation);
-        });
-      });
+        active.delete(element);
+      };
+      return leave;
     };
     const products = doc.querySelectorAll<HTMLElement>(
       '.store-browser, .toolkit-preview, .toolkit-detail-preview, .stage-satellite',

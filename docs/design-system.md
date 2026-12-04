@@ -83,7 +83,8 @@ modified clicks and anchor clearance. Never hijack cross-document navigation.
 ## Motion
 
 Progressive, interruptible motion describes hierarchy without delaying content.
-Entry settles once over 650 ms and 20 px. Hero layers converge over 1000 ms with
+Entry settles over 650 ms and 20 px on each viewport re-entry; leaving cancels
+the effect and makes it eligible to replay. Content stays visible throughout. Hero layers converge over 1000 ms with
 up to 80 px desktop travel or 12 px mobile travel, then rest. Fine-pointer hover
 uses at most 3 px lift or 1.015 scale over 180–220 ms. Journey selection uses one
 layout update and a 450 ms FLIP transform; its controls stay outside the moving

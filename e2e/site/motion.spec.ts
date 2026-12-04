@@ -20,7 +20,7 @@ test.beforeEach(async ({ page }) => {
   });
 });
 
-test('Motion animates once on entry and releases its fill effects', async ({
+test('Motion replays on viewport re-entry and releases its fill effects', async ({
   page,
 }) => {
   const errors = await loadSite(page, '');
@@ -60,7 +60,7 @@ test('Motion animates once on entry and releases its fill effects', async ({
   await expect(page.locator('h1')).toBeInViewport();
   await card.scrollIntoViewIfNeeded();
   await expect(card).toBeInViewport();
-  expect(await entries()).toBe(1);
+  await expect.poll(entries).toBe(2);
   expect(errors).toEqual([]);
 });
 

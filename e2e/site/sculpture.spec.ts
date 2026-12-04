@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('dimensional planes assemble once and scrub only decorative depth', async ({
+test('dimensional planes assemble and scrub only decorative depth', async ({
   page,
 }) => {
   await page.addInitScript(() => {
@@ -85,4 +85,21 @@ test('Stop animations removes active sculpture transforms', async ({
       .locator('html')
       .evaluate((e) => e.style.getPropertyValue('--site-hero-depth')),
   ).toBe('');
+});
+
+test('decorative assembly replays after leaving and returning to the hero', async ({
+  page,
+}) => {
+  await page.goto('./');
+  const calls = () =>
+    page
+      .locator('.sculpture-plane')
+      .evaluateAll((es) =>
+        es.reduce((n, e) => n + e.getAnimations().length, 0),
+      );
+  await expect.poll(calls).toBeGreaterThan(0);
+  await page.locator('footer').scrollIntoViewIfNeeded();
+  await expect.poll(calls).toBe(0);
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+  await expect.poll(calls).toBeGreaterThan(0);
 });

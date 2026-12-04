@@ -93,8 +93,10 @@ export function startSculpture(doc: Document): () => void {
   };
   const intersection = new view.IntersectionObserver((entries) => {
     visible = entries.some((entry) => entry.isIntersecting);
-    if (!visible) cancel();
-    else {
+    if (!visible) {
+      visited = false;
+      cancel();
+    } else {
       enter();
       schedule();
     }
