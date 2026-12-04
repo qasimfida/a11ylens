@@ -109,7 +109,11 @@ keeping its 44 px target. Forced colours retain operating-system priority.
 The body uses two columns of centred cards, circular icon wells, round steppers
 and clear headings. Option groups span both columns. At narrow widths use one
 column rather than clip text or shrink targets. Short screens use two-row
-compact binary cards with 6 px padding; preserve font sizes and user text spacing. Binary cards are single native pressed-state buttons. The icon, visible label
+compact binary cards with 6 px padding and the viewport's available height;
+preserve font sizes and user text spacing. While this expanded short panel is
+open, hide its launcher to avoid overlap. The close button and Escape restore
+the launcher and return focus; tabbing to the host page still closes the panel.
+Binary cards are single native pressed-state buttons. The icon, visible label
 and description form one click target; a check mark supplements the selected
 fill so state never depends on colour alone. Text alignment has named icon-only native
 radios; cursor artwork remains visible when selected.
