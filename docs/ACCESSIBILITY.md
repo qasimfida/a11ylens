@@ -1,6 +1,6 @@
 # Widget accessibility evidence
 
-Status: **Scoped accessibility checks and the defined Mac init gate passed**. This is a scoped engineering report, not a WCAG conformance certification. The widget personalises presentation; it does not make a host site compliant. The [W3C WCAG 2.2 Recommendation](https://www.w3.org/TR/WCAG22/) defines the criteria; this table covers its 55 A/AA criteria. Obsolete 4.1.1 is excluded.
+Status: **Scoped accessibility checks pass on the tested fixtures**. The current UI refresh and historical reference-machine timing evidence are distinguished below. This is a scoped engineering report, not a WCAG conformance certification. The widget personalises presentation; it does not make a host site compliant. The [W3C WCAG 2.2 Recommendation](https://www.w3.org/TR/WCAG22/) defines the criteria; this table covers its 55 A/AA criteria. Obsolete 4.1.1 is excluded.
 
 “Pass” means the stated check passed on the tested fixtures and browser builds. It does not establish support in every assistive technology or host page. “Not verified” requires a human. “N/A” describes absent widget functionality, not the host site's obligations.
 
@@ -13,7 +13,32 @@ Status: **Scoped accessibility checks and the defined Mac init gate passed**. Th
 - [Semantics](../e2e/panel-audit.spec.ts), [lifecycle](../e2e/qa-lifecycle.spec.ts), [heap](../e2e/qa-heap.spec.ts), [CSP](../e2e/qa-csp.spec.ts) and [isolation boundaries](../e2e/qa-boundaries.spec.ts) provide regression evidence, not spoken-output testing.
 - [Human screen-reader script and empty results](manual-screen-reader-test.md): NVDA/Windows, VoiceOver/macOS+iOS and TalkBack/Android remain **Not run**.
 
-## Observed results
+## Current UI refresh — 5 December 2026
+
+The latest local UI regression run passed 702 core, launcher, panel and QA cases
+with five capability-dependent skips. The site matrix passed 662 cases with three
+colour-gamut capability skips. These are Chromium, Firefox, WebKit and emulated
+phone checks, not real-device or screen-reader results. Executed axe scans found
+zero violations; calculated contrast checks remain necessary where axe reports
+incomplete background analysis.
+
+For the current popup, measured minimum text contrast is 5.23169:1, control
+boundary/identifier contrast 3.39875:1 and target size 24×24 CSS pixels. A separate
+31-control keyboard walkthrough measured a 3 px focus indicator at a minimum
+5.36753:1. Ordinary focus uses an inset shadow; forced colours use a system-colour
+border, while Close uses its 3 px icon. Radio labels retain their indicator after
+WebKit arrow-key handling. Selected neutral cards also retain a visible check.
+See the [focus regression](../e2e/qa-control-states.spec.ts),
+[full keyboard regression](../e2e/qa-keyboard.spec.ts) and
+[media/axe matrix](../e2e/panel-a11y.spec.ts).
+
+The maintainer requested keeping other apps open and continuing on battery.
+The observed init medians were Chromium 1.4 ms and WebKit 2 ms; these are **not a
+qualifying AC-powered reference run**. The 50 ms threshold, committed reference
+samples and CI regression guard are unchanged. The historical reference result
+below applies to its recorded source commit, not automatically to this refresh.
+
+## Historical Phase 7 results
 
 [CI checkpoint 5923f31](https://github.com/qasimfida/a11ylens/actions/runs/43521885088) passed all fourteen jobs on Node 20/22 with retries disabled: 2,356 mandatory functional browser cases passed and 18 capability-dependent cases were skipped. All required host/profile, pairwise, keyboard and widget axe cases passed; executed widget axe scans report zero violations. The maintainer-defined Mac synchronous-init median gate passed: Chromium 1.8999998569488525 ms (p95 2.700000047683716 ms), WebKit 2 ms (p95 4 ms), against <= 50 ms. The user explicitly authorized other apps remaining open; AC power was attached. The matching-runner CI median regression guards also pass. Historical absolute content-toggle probes still run unchanged: 32 pass, ten fail as separately reported shared-runner diagnostics. Those failures are not relabelled as timing passes. The exact 1,208-case partition per Node version has no omissions or overlap. A fresh headed keyboard walk passed all five projects in 49.6 seconds. See [Mac raw samples](../reports/perf-macos.json), [CI guard samples](../reports/assets/phase-7/init-trend-verification.json), [full matrix](../reports/assets/phase-7/reference-ci-matrix.json), [local audit](../reports/assets/phase-7/reference-session-audit.json), [reference protocol](performance-reference.md) and [phase report](../reports/phase-7-qa-hardening.md).
 
