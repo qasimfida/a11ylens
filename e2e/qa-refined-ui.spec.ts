@@ -56,7 +56,7 @@ for (const width of [320, 440])
     await expect(toggle).toContainText('Dark mode');
     expect(
       await card.evaluate((e) => getComputedStyle(e).backgroundColor),
-    ).not.toBe(original);
+    ).toBe(original);
     await expect(toggle.locator('.accessiblit-card-check')).toBeVisible();
     await toggle.click();
     await expect(quick).toHaveAttribute('aria-pressed', 'false');

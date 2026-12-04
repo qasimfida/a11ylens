@@ -126,24 +126,32 @@ export async function uiEvidence(page: Page) {
       ? focused.querySelector('svg')
       : focused;
     const iconIndicator = indicator instanceof SVGElement;
+    const focusStyle = indicator ? getComputedStyle(indicator) : null;
+    const inset = focusStyle?.boxShadow.match(
+      /((?:rgba?|color)\([^)]*\)).*?0px 0px 0px (\d+)px/,
+    );
     const focus =
-      focused && indicator
+      focused && focusStyle
         ? {
-            width: parseFloat(
-              iconIndicator
-                ? getComputedStyle(indicator).strokeWidth
-                : getComputedStyle(focused).outlineWidth,
-            ),
-            style:
-              iconIndicator &&
-              getComputedStyle(indicator).strokeDasharray === 'none'
+            width: iconIndicator
+              ? parseFloat(focusStyle.strokeWidth)
+              : inset
+                ? Number(inset[2])
+                : parseFloat(focusStyle.borderTopWidth),
+            style: iconIndicator
+              ? focusStyle.strokeDasharray === 'none'
                 ? 'solid'
-                : getComputedStyle(focused).outlineStyle,
+                : 'none'
+              : inset
+                ? 'solid'
+                : focusStyle.borderTopStyle,
             ratio: contrast(
               color(
                 iconIndicator
-                  ? getComputedStyle(indicator).color
-                  : getComputedStyle(focused).outlineColor,
+                  ? focusStyle.color
+                  : inset
+                    ? inset[1]!
+                    : focusStyle.borderTopColor,
               ),
               background(focused),
             ),

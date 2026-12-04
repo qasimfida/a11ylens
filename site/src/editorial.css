@@ -160,14 +160,8 @@ main.wrap > h1 {
   }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
-  .button,
-  button,
   .benefit-card {
     transition: transform 200ms ease-out;
-  }
-  .button:hover,
-  button:enabled:hover {
-    transform: translateY(-2px);
   }
   .benefit-card:hover {
     transform: translateY(-3px);
@@ -214,8 +208,6 @@ main.wrap > h1 {
   }
 }
 @media (prefers-reduced-motion: reduce), (forced-colors: active), print {
-  .button,
-  button,
   .benefit-card {
     transition: none;
     transform: none;

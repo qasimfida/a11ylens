@@ -114,7 +114,11 @@ row of six registry-driven
 shortcuts: Dark mode, High contrast, Reading guide, Reading mask, Stop animations
 and Focus highlight. Respect feature exclusions and prepare controls on first
 open. Close has no frame; its 3 px painted icon changes to the focus colour while
-keeping its 44 px target. Forced colours retain operating-system priority.
+keeping its 44 px target. Other controls use a 3 px inset focus indicator;
+forced colours use a system-colour border because box shadows are suppressed.
+Primary actions deepen on hover and show an inset press effect without moving.
+Neutral choices fill on hover and return to accent text on a neutral surface
+when selected. Forced colours retain operating-system priority.
 
 The body uses two columns of centred cards, circular icon wells, round steppers
 and clear headings. Option groups span both columns. At narrow widths use one
@@ -125,7 +129,7 @@ open, hide its launcher to avoid overlap. The close button and Escape restore
 the launcher and return focus; tabbing to the host page still closes the panel.
 Binary cards are single native pressed-state buttons. The icon, visible label
 and description form one click target; a check mark supplements the selected
-fill so state never depends on colour alone. Text alignment has named icon-only native
+accent text so state never depends on colour alone. Text alignment has named icon-only native
 radios; cursor artwork remains visible when selected.
 
 Hints use black/white in light mode and white/black in dark mode, persistent

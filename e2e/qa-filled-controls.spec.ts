@@ -34,5 +34,8 @@ for (const scheme of ['light', 'dark'] as const)
     await page.getByRole('button', { name: 'Reset all', exact: true }).focus();
     await expect(
       page.getByRole('button', { name: 'Reset all', exact: true }),
-    ).toHaveCSS('outline-width', '3px');
+    ).toHaveCSS('outline-style', 'none');
+    const focused = await uiEvidence(page);
+    expect(focused.focus!.width).toBeGreaterThanOrEqual(3);
+    expect(focused.focus!.ratio).toBeGreaterThanOrEqual(3);
   });

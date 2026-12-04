@@ -15,11 +15,11 @@ export const LAUNCHER_CSS = `
   border-radius:12px; min-inline-size:44px; min-block-size:44px; padding:8px 12px; cursor:pointer; text-align:center; overflow-wrap:anywhere;
 }
 .accessiblit-surface:focus, .accessiblit-surface :focus {
-  outline:3px solid var(--ui-focus); outline-offset:3px; box-shadow:0 0 0 6px var(--ui-bg);
+  outline:none; box-shadow:inset 0 0 0 3px var(--ui-ring,var(--ui-focus));
 }
 .accessiblit-surface button[aria-disabled=true] { color:var(--ui-muted); background:var(--ui-quiet); cursor:default; }
 .accessiblit-launcher {
-  display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid transparent;
+  --ui-ring:var(--ui-accent-ink); display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid transparent;
   border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #1d2a2433; cursor:pointer;
 }
 .accessiblit-launcher svg { display:block; flex:none; }
@@ -29,6 +29,7 @@ export const LAUNCHER_CSS = `
 
 @media (forced-colors:active) {
   .accessiblit-surface { --ui-bg:Canvas; --ui-ink:CanvasText; --ui-muted:CanvasText; --ui-border:CanvasText; --ui-quiet:Canvas; --ui-body:Canvas; --ui-accent:CanvasText; --ui-accent-ink:Canvas; --ui-focus:CanvasText; color-scheme:light dark; forced-color-adjust:auto; box-shadow:none; }
+  .accessiblit-surface:focus,.accessiblit-surface button:not(.accessiblit-close):focus,.accessiblit-launcher:focus { border:3px solid Highlight; box-shadow:none; }
   .accessiblit-surface button, .accessiblit-launcher { background:Canvas; color:CanvasText; border-color:CanvasText; }
 }
 

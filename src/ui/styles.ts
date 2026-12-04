@@ -1,3 +1,4 @@
+import { INTERACTION_CSS } from './interaction-styles';
 import { BODY_CSS } from './body-styles';
 import { CARD_CSS } from './card-styles';
 import { LAUNCHER_CSS } from './launcher-styles';
@@ -21,6 +22,7 @@ export const UI_CSS = `${LAUNCHER_CSS}
 .accessiblit-footer { flex:none; padding:10px 12px; border-block-start:1px solid var(--ui-border); background:var(--ui-bg); }
 ${CARD_CSS}
 ${BODY_CSS}
+${INTERACTION_CSS}
 .accessiblit-cursor-note { display:none; }
 @media not all and (any-pointer:fine) { .accessiblit-cursor-note { display:block; } }
 .accessiblit-forced-colours-note { display:none; }

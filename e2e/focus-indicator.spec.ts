@@ -21,5 +21,8 @@ test('keeps shortcut-driven focus visible after pointer input', async ({
     name: 'Open accessibility options',
   });
   await expect(launcher).toBeFocused();
-  await expect(launcher).toHaveCSS('outline-style', 'solid');
+  await expect(launcher).toHaveCSS('outline-style', 'none');
+  const returned = await uiEvidence(page);
+  expect(returned.focus!.width).toBeGreaterThanOrEqual(3);
+  expect(returned.focus!.ratio).toBeGreaterThanOrEqual(3);
 });
