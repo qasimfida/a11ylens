@@ -46,7 +46,7 @@ export const CARD_CSS = `
 .accessiblit-choice-icon svg { inline-size:20px; block-size:20px; }
 .accessiblit-choice:has(input:checked) .accessiblit-choice-icon svg { display:none; }
 .accessiblit-choice:has(input:checked) .accessiblit-choice-icon::after { content:"✓"; font-size:20px; font-weight:700; }
-.accessiblit-choice:has(input:focus-visible) { outline:none; box-shadow:inset 0 0 0 3px var(--ui-focus); }
+.accessiblit-choice:has(input:focus) { outline:none; box-shadow:inset 0 0 0 3px var(--ui-focus); }
 .accessiblit-surface .accessiblit-close { border:0 solid var(--ui-focus); outline:0; box-shadow:none; }
 .accessiblit-surface .accessiblit-close:hover,.accessiblit-surface .accessiblit-close:focus { outline:0; box-shadow:none; }
 .accessiblit-close svg { stroke-width:3px; }

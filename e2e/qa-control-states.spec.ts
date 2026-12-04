@@ -33,3 +33,22 @@ for (const scheme of ['light', 'dark'] as const) {
     expect(focus.ratio).toBeGreaterThanOrEqual(3);
   });
 }
+
+test('radio keyboard focus measures the visible label instead of the hidden input', async ({
+  page,
+}) => {
+  await page.goto('/qa/plain.html');
+  await page.keyboard.press('Alt+KeyA');
+  const radio = page
+    .getByRole('radiogroup', { name: 'Text alignment', exact: true })
+    .getByRole('radio', { name: 'Left', exact: true });
+  await radio.focus();
+  await page.keyboard.press('ArrowRight');
+  const selected = page.getByRole('radio', { name: 'Center', exact: true });
+  await expect(selected).toBeFocused();
+  await expect(selected).toBeChecked();
+  const focus = (await uiEvidence(page)).focus!;
+  expect(focus.width).toBeGreaterThanOrEqual(3);
+  expect(focus.ratio).toBeGreaterThanOrEqual(3);
+  expect(focus.style).toBe('solid');
+});

@@ -124,7 +124,9 @@ export async function uiEvidence(page: Page) {
     // Measure that painted stroke, keeping the same width/contrast acceptance gates.
     const indicator = focused?.matches('.accessiblit-close')
       ? focused.querySelector('svg')
-      : focused;
+      : focused?.matches('input[type=radio]')
+        ? focused.closest('.accessiblit-choice')
+        : focused;
     const iconIndicator = indicator instanceof SVGElement;
     const focusStyle = indicator ? getComputedStyle(indicator) : null;
     const inset = focusStyle?.boxShadow.match(
