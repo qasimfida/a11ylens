@@ -27,6 +27,11 @@ card grids, invented customers, certifications or compliance claims.
 - Standalone widgets use system fonts and never fetch fonts. The hosted demo
   reuses its already-loaded reading font through --accessiblit-font-family.
 - Balance headings, keep readable measures and preserve text-spacing overrides.
+- Use the shared website type tokens in layout.css: hero titles 28–44 px,
+  regular section headings 25.6–32 px, larger inner-page sections up to 38.4 px,
+  and lead copy 18 px desktop / 16 px mobile at the default browser text size.
+  Keep the root reading size at 100% (normally 16 px); do not shrink navigation,
+  captions, code, logo artwork or widget targets to reduce display text.
 
 ## Palette and surfaces
 
