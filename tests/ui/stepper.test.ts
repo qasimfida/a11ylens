@@ -28,6 +28,8 @@ it('exposes visible values, clamps steps and preserves nodes/focus at limits', (
   expect(control.element.querySelector('.accessiblit-value')?.textContent).toBe(
     '100%',
   );
+  expect(plus!.querySelector('svg')?.getAttribute('viewBox')).toBe('0 0 24 24');
+  expect(plus!.querySelector('svg')?.getAttribute('aria-hidden')).toBe('true');
   plus!.focus();
   plus!.click();
   expect(current).toBe(110);

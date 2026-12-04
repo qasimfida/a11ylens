@@ -1,3 +1,4 @@
+import { createIcon } from './icon';
 import { controlShell, makeButton, valueText } from './presentation';
 import type { ControlContext, RenderedControl } from './control-types';
 
@@ -28,10 +29,11 @@ export function createStepper(context: ControlContext): RenderedControl {
     actionText.textContent = action;
     button.append(actionText);
     button.className = 'accessiblit-step';
-    const symbol = context.document.createElement('span');
-    symbol.setAttribute('aria-hidden', 'true');
-    symbol.textContent = direction < 0 ? '−' : '+';
-    button.prepend(symbol);
+    button.prepend(
+      createIcon(context.document, [
+        direction < 0 ? 'M6 12h12' : 'M6 12h12M12 6v12',
+      ]),
+    );
     button.setAttribute('aria-label', `${action} ${shell.text.label}`);
     button.dataset.tooltip = `${action} ${shell.text.label}`;
     button.setAttribute(

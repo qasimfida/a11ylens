@@ -35,3 +35,9 @@
     box-shadow: none;
   }
 }
+/* SVG geometry, rather than text baselines, determines optical alignment. */
+:is(button, .button) > svg {
+  display: block;
+  flex: none;
+  align-self: center;
+}
