@@ -1,0 +1,47 @@
+[
+  {
+    "name": "desktop",
+    "width": 1280,
+    "scheme": "light",
+    "path": [
+      "Close",
+      "Quick controls: Dark mode",
+      "Quick controls: High contrast",
+      "Quick controls: Reading guide",
+      "Quick controls: Reading mask",
+      "Quick controls: Stop animations",
+      "Quick controls: Focus highlight"
+    ],
+    "focusReturned": true
+  },
+  {
+    "name": "mobile",
+    "width": 320,
+    "scheme": "light",
+    "path": [
+      "Close",
+      "Quick controls: Dark mode",
+      "Quick controls: High contrast",
+      "Quick controls: Reading guide",
+      "Quick controls: Reading mask",
+      "Quick controls: Stop animations",
+      "Quick controls: Focus highlight"
+    ],
+    "focusReturned": true
+  },
+  {
+    "name": "dark",
+    "width": 440,
+    "scheme": "dark",
+    "path": [
+      "Close",
+      "Quick controls: Dark mode",
+      "Quick controls: High contrast",
+      "Quick controls: Reading guide",
+      "Quick controls: Reading mask",
+      "Quick controls: Stop animations",
+      "Quick controls: Focus highlight"
+    ],
+    "focusReturned": true
+  }
+]

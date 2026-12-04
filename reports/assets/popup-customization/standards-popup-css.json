@@ -1,0 +1,119 @@
+{
+  "method": "Actual default/custom DOM snapshots with authored UI CSS, including compact and desktop placements. CSSOM serialization expands all:initial into browser experimental longhands, so authored declarations are validated directly.",
+  "files": ["custom.css", "custom.html", "default.css", "default.html"],
+  "version": "26.11.28 (a0cdb41)",
+  "messages": [
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/custom.css",
+      "lastLine": 48,
+      "lastColumn": 93,
+      "firstColumn": 83,
+      "message": "CSS: \u201ccontainer-type\u201d: Property \u201ccontainer-type\u201d doesn't exist.",
+      "extract": "g:12px 12px 0; container-type:inline-size; back",
+      "hiliteStart": 30,
+      "hiliteLength": 11
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/custom.css",
+      "lastLine": 71,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": " touch-action:manipulation; }\n@container (max-",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/custom.css",
+      "lastLine": 149,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": "eature) { grid-column:1/-1; }\n@container(max-w",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/custom.css",
+      "lastLine": 150,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": ":repeat(2,minmax(0,1fr)); } }\n@container(max-w",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/custom.css",
+      "lastLine": 151,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": ":minmax(0,1fr)!important; } }\n@container (max-",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/default.css",
+      "lastLine": 48,
+      "lastColumn": 93,
+      "firstColumn": 83,
+      "message": "CSS: \u201ccontainer-type\u201d: Property \u201ccontainer-type\u201d doesn't exist.",
+      "extract": "g:12px 12px 0; container-type:inline-size; back",
+      "hiliteStart": 30,
+      "hiliteLength": 11
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/default.css",
+      "lastLine": 71,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": " touch-action:manipulation; }\n@container (max-",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/default.css",
+      "lastLine": 149,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": "eature) { grid-column:1/-1; }\n@container(max-w",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/default.css",
+      "lastLine": 150,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": ":repeat(2,minmax(0,1fr)); } }\n@container(max-w",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    },
+    {
+      "type": "error",
+      "url": "file:/tmp/popup-dom-standards/default.css",
+      "lastLine": 151,
+      "lastColumn": 10,
+      "firstColumn": 1,
+      "message": "CSS: Unrecognized at-rule \u201c@container\u201d",
+      "extract": ":minmax(0,1fr)!important; } }\n@container (max-",
+      "hiliteStart": 30,
+      "hiliteLength": 10
+    }
+  ],
+  "checkerLimitation": "Nu 26.11.28 does not recognize container-type or @container. Unfiltered diagnostics are retained. The syntax is specified by the W3C CSS Conditional Rules Level 5 Working Draft and is exercised in all three browser engines; this is not a claim of a completed W3C Recommendation.",
+  "specification": "https://www.w3.org/TR/css-conditional-5/"
+}

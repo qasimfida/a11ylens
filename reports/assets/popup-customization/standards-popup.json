@@ -1,0 +1,6 @@
+{
+  "method": "Actual default/custom popup HTML and inline SVG. Authored CSS has a separate unfiltered diagnostic: the Nu CSS checker does not recognize W3C-specified container-query syntax (Working Draft).",
+  "files": ["custom.html", "default.html"],
+  "version": "26.11.28 (a0cdb41)",
+  "messages": []
+}

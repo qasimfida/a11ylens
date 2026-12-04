@@ -1,0 +1,95 @@
+{
+  "purpose": "Instrumented diagnostic comparison, not the acceptance verdict. Taking snapshots changes measurement conditions.",
+  "workload": "1000 warm-up lifecycles; 200 further lifecycles; forced GC; original cycle function",
+  "rows": [
+    {
+      "cycles": 0,
+      "usedSize": 1931300,
+      "totalSize": 2441216,
+      "embedderHeapUsedSize": 404704,
+      "backingStorageSize": 674257,
+      "documents": 1,
+      "nodes": 40,
+      "jsEventListeners": 18,
+      "retained": 0
+    },
+    {
+      "cycles": 40,
+      "usedSize": 1931300,
+      "totalSize": 2441216,
+      "embedderHeapUsedSize": 406584,
+      "backingStorageSize": 674257,
+      "documents": 1,
+      "nodes": 40,
+      "jsEventListeners": 18,
+      "retained": 0
+    },
+    {
+      "cycles": 80,
+      "usedSize": 1931300,
+      "totalSize": 2441216,
+      "embedderHeapUsedSize": 405928,
+      "backingStorageSize": 674257,
+      "documents": 1,
+      "nodes": 40,
+      "jsEventListeners": 18,
+      "retained": 0
+    },
+    {
+      "cycles": 120,
+      "usedSize": 1931300,
+      "totalSize": 2441216,
+      "embedderHeapUsedSize": 405280,
+      "backingStorageSize": 674257,
+      "documents": 1,
+      "nodes": 40,
+      "jsEventListeners": 18,
+      "retained": 0
+    },
+    {
+      "cycles": 160,
+      "usedSize": 1931300,
+      "totalSize": 2441216,
+      "embedderHeapUsedSize": 405176,
+      "backingStorageSize": 674257,
+      "documents": 1,
+      "nodes": 40,
+      "jsEventListeners": 18,
+      "retained": 0
+    },
+    {
+      "cycles": 200,
+      "usedSize": 1931300,
+      "totalSize": 2441216,
+      "embedderHeapUsedSize": 404704,
+      "backingStorageSize": 674257,
+      "documents": 1,
+      "nodes": 40,
+      "jsEventListeners": 18,
+      "retained": 0
+    }
+  ],
+  "aggregateDeltas": [
+    {
+      "key": "code:system / WeakFixedArray",
+      "count": 2,
+      "bytes": 48
+    },
+    {
+      "key": "code:system / LoadHandler",
+      "count": 1,
+      "bytes": 16
+    },
+    {
+      "key": "string:1001",
+      "count": -1,
+      "bytes": 0
+    },
+    {
+      "key": "string:1201",
+      "count": 1,
+      "bytes": 0
+    }
+  ],
+  "interpretation": "No retained widget or DOM references. Positive snapshot deltas concern V8 code metadata; source review found redundant default feature copies, removed in de89182. Unchanged acceptance gates run separately."
+}

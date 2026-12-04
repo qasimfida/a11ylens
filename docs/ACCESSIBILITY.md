@@ -84,3 +84,5 @@ Minimum measured target size is 24×24 CSS pixels, text contrast 6.82045:1 and c
 No screen reader, physical phone, Windows forced-colours desktop, browser/OS combination outside installed test builds, speech input or switch device has been exercised by this agent. There is no claim about arbitrary CSS-in-JS pages, closed shadow roots, cross-origin frame internals, native dialogs from unrelated applications, canvas pixels or browser extensions. Host text scaling, filters, palettes and zoom have the limits documented in the ADRs.
 
 The panel is non-modal: leaving it is expected. Frame content and other components' shadow trees remain separate presentation boundaries. A strict-CSP owner should authorise local scripts and supply its own nonce for fallback style elements; constructed sheets are used when supported. The CSP audit helper authorises only axe's detached stylesheet copies with the fixture nonce, without changing the live policy or suppressing violations.
+
+Latest popup customization verification: [card controls, owner props and audits](../reports/popup-customization.md).
