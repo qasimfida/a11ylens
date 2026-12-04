@@ -197,3 +197,10 @@
     color: CanvasText;
   }
 }
+.prop-recipes details,
+.advanced-props {
+  border-block-end: 1px solid var(--border);
+}
+.prop-recipes pre {
+  margin-block: 0 1rem;
+}

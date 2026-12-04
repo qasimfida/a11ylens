@@ -16,8 +16,15 @@ export async function checkSnippetBrowsers(url) {
         'react',
         'next',
         'react-customization',
+        'react-simple',
+        'simple-customization',
       ]) {
-        const isReact = ['react', 'next', 'react-customization'].includes(id);
+        const isReact = [
+          'react',
+          'next',
+          'react-customization',
+          'react-simple',
+        ].includes(id);
         const customized =
           id === 'customization' || id === 'react-customization';
         const context = await browser.newContext();
@@ -86,6 +93,15 @@ export async function checkSnippetBrowsers(url) {
               );
             }
             await launcher.click();
+            if (id === 'react-simple' || id === 'simple-customization')
+              assert.equal(
+                await page
+                  .getByRole('dialog')
+                  .locator('.accessiblit-group')
+                  .first()
+                  .getAttribute('data-columns'),
+                '3',
+              );
             await page
               .getByRole('dialog', {
                 name: customized ? 'Reading tools' : 'Accessibility options',

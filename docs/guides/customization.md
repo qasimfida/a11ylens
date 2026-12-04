@@ -4,6 +4,27 @@ The same `A11yLensOptions` object works with `init(options)`,
 `useA11yLens(options)` and `<A11yLensWidget {...options} />`.
 All overrides are optional; existing integrations keep their defaults.
 
+## Start with one change
+
+```js
+import { init } from '@widgets/a11ylens';
+
+const widget = init({ ui: { columns: 3 } });
+// On unmount: widget.destroy();
+```
+
+All fields are optional. Change a title with `messages: { panelTitle: 'Reading tools' }`,
+a brand with `ui: { branding: { name: 'Your site' } }`, or shortcuts with
+`ui: { shortcuts: ['darkMode', 'readingGuide'] }`. Combine fields inside one `ui`
+or `messages` object. Options are a snapshot; mutating them after init has no effect.
+
+The [live property recipes and framework guide](https://qasimfida.github.io/a11ylens/install/#popup-customization)
+shows every presentation property separately, then reuses one `a11ylens-options.js`
+file for JavaScript, TypeScript, React, Next.js, Vue, Angular, HTML, WordPress and Shopify.
+No adapter, builder, raw HTML or extra configuration dependency is required.
+
+## Complete reference example
+
 ```ts
 import { init, type A11yLensOptions } from '@widgets/a11ylens';
 

@@ -245,6 +245,149 @@
                 <code>'use client'</code> wrapper. Use one component, hook or
                 init call to own the widget, rather than combining them.
               </p>
+              <h3>Start small: one settings object</h3>
+              <p>
+                Every setting is optional. Start with <code>init()</code>, then
+                add only the fields you want. No wrapper or configuration
+                builder is needed. Choose a recipe below and use its object as
+                <code>options</code> in any integration.
+              </p>
+              <pre><code data-snippet="shared-options" data-language="js">/** @type {import('@widgets/a11ylens').A11yLensOptions} */
+export const options = {
+  ui: { columns: 3 },
+};</code></pre>
+              <p>
+                Save this as <code>a11ylens-options.js</code> beside your
+                integration. JavaScript uses the comment for autocomplete;
+                TypeScript can instead use
+                <code>const options: A11yLensOptions = { ... }</code>. Keep one
+                stable object. Editing it requires re-initialising the widget;
+                mutating it does not update an active instance.
+              </p>
+              <h3>Change one thing</h3>
+              <p>
+                Each object below is a complete recipe, not a required field
+                list. To combine recipes, put their fields in one
+                <code>ui</code> or <code>messages</code> object; do not
+                duplicate those keys.
+              </p>
+              <div class="prop-recipes">
+                <details>
+                  <summary>Header name</summary>
+                  <pre><code data-prop-recipe>{ ui: { branding: { name: &#x27;Your site&#x27; } } }</code></pre>
+                </details>
+                <details>
+                  <summary>Launcher and header logo</summary>
+                  <pre><code data-prop-recipe>{ ui: { branding: { logo: [&#x27;M5 4h4v12h10v4H5z&#x27;] } } }</code></pre>
+                </details>
+                <details>
+                  <summary>Popup title</summary>
+                  <pre><code data-prop-recipe>{ messages: { panelTitle: &#x27;Reading tools&#x27; } }</code></pre>
+                </details>
+                <details>
+                  <summary>Header description</summary>
+                  <pre><code data-prop-recipe>{ messages: { panelDescription: &#x27;Make this page yours.&#x27; } }</code></pre>
+                </details>
+                <details>
+                  <summary>Launcher label</summary>
+                  <pre><code data-prop-recipe>{ messages: { launcher: &#x27;Open reading tools&#x27; } }</code></pre>
+                </details>
+                <details>
+                  <summary>Button labels</summary>
+                  <pre><code data-prop-recipe>{ messages: { close: &#x27;Close tools&#x27;, reset: &#x27;Reset preferences&#x27;, increase: &#x27;Increase&#x27;, decrease: &#x27;Decrease&#x27; } }</code></pre>
+                </details>
+                <details>
+                  <summary>Feature label and description</summary>
+                  <pre><code data-prop-recipe>{ messages: { featureLabels: { darkMode: &#x27;Night view&#x27; }, featureDescriptions: { darkMode: &#x27;Use a darker page palette.&#x27; } } }</code></pre>
+                </details>
+                <details>
+                  <summary>Header shortcuts</summary>
+                  <pre><code data-prop-recipe>{ ui: { shortcuts: [&#x27;darkMode&#x27;, &#x27;readingGuide&#x27;, &#x27;focusHighlight&#x27;] } }</code></pre>
+                </details>
+                <details>
+                  <summary>Hide shortcuts</summary>
+                  <pre><code data-prop-recipe>{ ui: { shortcuts: false } }</code></pre>
+                </details>
+                <details>
+                  <summary>Shortcut group label</summary>
+                  <pre><code data-prop-recipe>{ messages: { quickControls: &#x27;Favourites&#x27; } }</code></pre>
+                </details>
+                <details>
+                  <summary>Feature icons</summary>
+                  <pre><code data-prop-recipe>{ ui: { icons: { darkMode: [&#x27;M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15z&#x27;] } } }</code></pre>
+                </details>
+                <details>
+                  <summary>Close icon</summary>
+                  <pre><code data-prop-recipe>{ ui: { closeIcon: [&#x27;M6 6l12 12M18 6 6 18&#x27;] } }</code></pre>
+                </details>
+                <details>
+                  <summary>Card columns</summary>
+                  <pre><code data-prop-recipe>{ ui: { columns: 3 } }</code></pre>
+                </details>
+                <details>
+                  <summary>Section order, labels and columns</summary>
+                  <pre><code data-prop-recipe>{ ui: { sections: [{ id: &#x27;colour&#x27;, label: &#x27;Appearance&#x27;, columns: 3 }, { id: &#x27;content&#x27;, label: &#x27;Reading&#x27;, columns: 2 }, { id: &#x27;navigation&#x27;, label: &#x27;Find your place&#x27;, columns: 2 }] } }</code></pre>
+                </details>
+                <details>
+                  <summary>Option labels</summary>
+                  <pre><code data-prop-recipe>{ ui: { optionLabels: { textAlign: [&#x27;Default&#x27;, &#x27;Left&#x27;, &#x27;Centre&#x27;, &#x27;Right&#x27;] } } }</code></pre>
+                </details>
+                <details>
+                  <summary>Choose available features</summary>
+                  <pre><code data-prop-recipe>{ features: [&#x27;fontSize&#x27;, &#x27;darkMode&#x27;, &#x27;focusHighlight&#x27;] }</code></pre>
+                </details>
+                <details>
+                  <summary>Exclude a feature</summary>
+                  <pre><code data-prop-recipe>{ exclude: [&#x27;bigCursor&#x27;] }</code></pre>
+                </details>
+              </div>
+              <h3>Use the settings in your integration</h3>
+              <p>
+                Every recipe above works unchanged in each integration below.
+                The framework only owns mount and cleanup.
+              </p>
+              <h4>JavaScript and TypeScript</h4>
+              <pre><code data-snippet="simple-customization" data-language="ts">import { init } from '@widgets/a11ylens';
+import { options } from './a11ylens-options.js';
+
+const widget = init(options);
+// On removal: widget.destroy();</code></pre>
+              <h4>React</h4>
+              <pre><code data-snippet="react-simple" data-language="tsx">import { A11yLensWidget } from '@widgets/a11ylens/react';
+import { options } from './a11ylens-options.js';
+
+export default function Accessibility() {
+  return &lt;A11yLensWidget {...options} /&gt;;
+}</code></pre>
+              <p>
+                Prefer a hook? Call <code>useA11yLens(options)</code> once in
+                your component. For Next.js App Router, add
+                <code>'use client';</code> as its first line and render it once
+                from your layout. Do not add a second init call alongside the
+                component or hook.
+              </p>
+              <h4>Vue and Angular</h4>
+              <p>
+                Import <code>options</code> from the same file in your
+                <a href="#vue">Vue component</a> or
+                <a href="#angular">Angular component</a> and pass it to
+                <code>init(options)</code>. The complete lifecycle examples
+                below already do this.
+              </p>
+              <h4>HTML, WordPress and Shopify</h4>
+              <pre><code data-integration="browser-options">// accessibility-init.js, loaded after your local IIFE.
+const options = { ui: { columns: 3 } };
+const widget = A11yLens.init(options);
+// On removal: widget.destroy();</code></pre>
+              <p>
+                Replace that object with any recipe above. Use the same
+                initialization file in <a href="#html">HTML</a>,
+                <a href="#wordpress">WordPress</a> or
+                <a href="#shopify">Shopify</a>; each guide shows where to load
+                it. The browser global is <code>A11yLens</code>, while module
+                imports use <code>@widgets/a11ylens</code>.
+              </p>
+              <h3>Full property reference</h3>
               <div
                 class="table-scroll"
                 tabindex="0"
@@ -392,13 +535,17 @@
                 For plain JavaScript, use the same options object with init and
                 omit the TypeScript-only type import and satisfies annotation.
               </p>
-              <h3>React props example</h3>
-              <p>
-                The options object is kept outside render. For options that
-                depend on React state, memoize them; a changed options object
-                safely replaces the previous instance, including in StrictMode.
-              </p>
-              <pre><code data-snippet="react-customization" data-language="tsx">import type { A11yLensOptions } from '@widgets/a11ylens';
+              <details class="advanced-props">
+                <summary>
+                  Advanced: complete React customization example
+                </summary>
+                <p>
+                  The options object is kept outside render. For options that
+                  depend on React state, memoize them; a changed options object
+                  safely replaces the previous instance, including in
+                  StrictMode.
+                </p>
+                <pre><code data-snippet="react-customization" data-language="tsx">import type { A11yLensOptions } from '@widgets/a11ylens';
 import { A11yLensWidget } from '@widgets/a11ylens/react';
 
 // Keep this object outside render so its identity stays stable.
@@ -427,6 +574,7 @@ const options = {
 export default function Accessibility() {
   return &lt;A11yLensWidget {...options} /&gt;;
 }</code></pre>
+              </details>
               <h3>Safe customization</h3>
               <p>
                 Use plain text and local SVG path arrays, not SVG markup, HTML,
@@ -578,11 +726,12 @@ export default function A11yLensDemo() {
                 <figcaption>
                   Code example<span>Integration example</span>
                 </figcaption>
-                <pre><code>&lt;script setup lang=&quot;ts&quot;&gt;
+                <pre><code data-integration="vue">&lt;script setup lang=&quot;ts&quot;&gt;
 import { onMounted, onBeforeUnmount } from &#x27;vue&#x27;;
 import { init, type A11yLensInstance } from &#x27;@widgets/a11ylens&#x27;;
+import { options } from './a11ylens-options.js';
 let widget: A11yLensInstance | undefined;
-onMounted(() =&gt; { widget = init(); });
+onMounted(() =&gt; { widget = init(options); });
 onBeforeUnmount(() =&gt; { widget?.destroy(); });
 &lt;/script&gt;
 &lt;template&gt;&lt;span hidden&gt;&lt;/span&gt;&lt;/template&gt;</code></pre>
@@ -599,15 +748,16 @@ onBeforeUnmount(() =&gt; { widget?.destroy(); });
                 <figcaption>
                   Code example<span>Integration example</span>
                 </figcaption>
-                <pre><code>import { Component, DestroyRef, afterNextRender, inject } from &#x27;@angular/core&#x27;;
+                <pre><code data-integration="angular">import { Component, DestroyRef, afterNextRender, inject } from &#x27;@angular/core&#x27;;
 import { init } from &#x27;@widgets/a11ylens&#x27;;
+import { options } from './a11ylens-options.js';
 
 @Component({ selector: &#x27;app-accessibility&#x27;, standalone: true, template: &#x27;&#x27; })
 export class A11yLensComponent {
   private readonly destroyRef = inject(DestroyRef);
   constructor() {
     afterNextRender(() =&gt; {
-      const widget = init();
+      const widget = init(options);
       this.destroyRef.onDestroy(() =&gt; widget.destroy());
     });
   }

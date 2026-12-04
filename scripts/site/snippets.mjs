@@ -37,6 +37,9 @@ export function siteSnippets() {
       'lifecycle',
       'customization',
       'react-customization',
+      'shared-options',
+      'simple-customization',
+      'react-simple',
     ].sort(),
   );
   return snippets;

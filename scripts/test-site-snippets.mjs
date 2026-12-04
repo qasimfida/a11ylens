@@ -15,13 +15,20 @@ import { fileURLToPath } from 'node:url';
 import { build } from 'tsup';
 import { run } from './examples/process.mjs';
 import { serve } from './examples/servers.mjs';
+import { writePropRecipes } from './site/prop-recipes.mjs';
 import { siteSnippets } from './site/snippets.mjs';
 import { checkSnippetBrowsers } from './site/snippet-browser.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const snippets = siteSnippets();
-const reactEntries = ['react', 'next', 'react-customization'];
-const moduleEntries = ['esm', 'lifecycle', 'customization', ...reactEntries];
+const reactEntries = ['react', 'next', 'react-customization', 'react-simple'];
+const moduleEntries = [
+  'esm',
+  'lifecycle',
+  'customization',
+  'simple-customization',
+  ...reactEntries,
+];
 const folder = mkdtempSync(join(tmpdir(), 'accessiblit-site-consumers-'));
 let server;
 try {
@@ -46,6 +53,8 @@ try {
         'react-dom': versions['react-dom'],
         '@types/react': versions['@types/react'],
         '@types/react-dom': versions['@types/react-dom'],
+        vue: '3.5.47',
+        '@angular/core': '21.2.27',
       },
     }),
   );
@@ -63,6 +72,11 @@ try {
       join(folder, `${id}.${reactEntries.includes(id) ? 'tsx' : 'ts'}`),
       snippets.get(id).code,
     );
+  writeFileSync(
+    join(folder, 'a11ylens-options.js'),
+    snippets.get('shared-options').code,
+  );
+  const recipes = writePropRecipes(folder);
   const shell = [];
   for (const [id, snippet] of snippets)
     if (snippet.language === 'sh') {
@@ -82,6 +96,9 @@ try {
       noEmit: true,
       jsx: 'react-jsx',
       skipLibCheck: true,
+      allowJs: true,
+      checkJs: true,
+      experimentalDecorators: true,
     },
     include: [
       'esm.ts',
@@ -90,6 +107,11 @@ try {
       'react.tsx',
       'next.tsx',
       'react-customization.tsx',
+      'react-simple.tsx',
+      'simple-customization.ts',
+      'prop-recipes.ts',
+      'vue-props.ts',
+      'angular-props.ts',
     ],
   };
   for (const mode of ['Node16', 'Bundler']) {
@@ -111,7 +133,12 @@ try {
       folder,
     );
   }
-  for (const id of ['esm', 'lifecycle', 'customization']) {
+  for (const id of [
+    'esm',
+    'lifecycle',
+    'customization',
+    'simple-customization',
+  ]) {
     const extra =
       id === 'lifecycle'
         ? "Reflect.set(globalThis, '__snippetState', state);"
@@ -186,6 +213,8 @@ try {
     'react',
     'next',
     'react-customization',
+    'react-simple',
+    'simple-customization',
   ]) {
     const scripts = ['cdn', 'self-hosted'].includes(id)
       ? snippets.get(id).code
@@ -201,6 +230,11 @@ try {
     'SITE_SNIPPETS',
     JSON.stringify({
       extracted: [...snippets.keys()],
+      propRecipes: recipes.count,
+      frameworksTypechecked: [
+        'Vue 3.5.47 lifecycle',
+        'Angular 21.2.27 component',
+      ],
       types: ['Node16', 'Bundler'],
       shellSyntax: shell,
       installedTarball: packed.filename,
@@ -212,6 +246,8 @@ try {
         'react',
         'next',
         'react-customization',
+        'react-simple',
+        'simple-customization',
       ],
       cdnSource:
         'Real version-pinned CDN URL with release SRI; no interception.',

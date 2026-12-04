@@ -29,6 +29,16 @@ test('documentation exposes popup props with a complete React example', async ({
   await expect(
     section.locator('[data-snippet=react-customization]'),
   ).toContainText('<A11yLensWidget {...options} />');
+  await expect(section.locator('code[data-prop-recipe]')).toHaveCount(17);
+  await expect(section.locator('[data-snippet=react-simple]')).toContainText(
+    '...options',
+  );
+  await expect(page.locator('[data-integration=vue]')).toContainText(
+    'init(options)',
+  );
+  await expect(page.locator('[data-integration=angular]')).toContainText(
+    'init(options)',
+  );
   await section
     .getByRole('link', { name: 'complete init customization example' })
     .click();
