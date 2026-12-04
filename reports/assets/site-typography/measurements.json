@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-04T10:35:19.817Z",
+  "baseline": "7a20ba3",
+  "source": "60d715f",
+  "viewports": [1440, 375, 320],
+  "before": [
+    {
+      "width": 1440,
+      "route": "",
+      "h1": "50px",
+      "h2": "20px",
+      "h3": "25.6px",
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "toolkit/",
+      "h1": "50px",
+      "h2": "43.2px",
+      "h3": "24px",
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "install/",
+      "h1": "50px",
+      "h2": "30px",
+      "h3": "20.8px",
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "options/",
+      "h1": "50px",
+      "h2": "43.2px",
+      "h3": null,
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "about/",
+      "h1": "50px",
+      "h2": "43.2px",
+      "h3": "20.8px",
+      "lede": "20px",
+      "body": "18px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "contact/",
+      "h1": "50px",
+      "h2": "43.2px",
+      "h3": "24px",
+      "lede": "20px",
+      "body": "18px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "faq/",
+      "h1": "50px",
+      "h2": "43.2px",
+      "h3": null,
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "404.html",
+      "h1": "50px",
+      "h2": null,
+      "h3": null,
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "",
+      "h1": "32px",
+      "h2": "20px",
+      "h3": "25.6px",
+      "lede": "17px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "toolkit/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": "24px",
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "install/",
+      "h1": "32px",
+      "h2": "24px",
+      "h3": "20.8px",
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "options/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": null,
+      "lede": "17px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "about/",
+      "h1": "32px",
+      "h2": "32px",
+      "h3": "20.8px",
+      "lede": "17px",
+      "body": "15.2px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "contact/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": "24px",
+      "lede": "20px",
+      "body": "18px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "faq/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": null,
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "404.html",
+      "h1": "32px",
+      "h2": null,
+      "h3": null,
+      "lede": "17px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "",
+      "h1": "32px",
+      "h2": "20px",
+      "h3": "25.6px",
+      "lede": "17px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "toolkit/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": "24px",
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "install/",
+      "h1": "32px",
+      "h2": "24px",
+      "h3": "20.8px",
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "options/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": null,
+      "lede": "17px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "about/",
+      "h1": "32px",
+      "h2": "32px",
+      "h3": "20.8px",
+      "lede": "17px",
+      "body": "15.2px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "contact/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": "24px",
+      "lede": "20px",
+      "body": "18px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "faq/",
+      "h1": "32px",
+      "h2": "28px",
+      "h3": null,
+      "lede": "20px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "404.html",
+      "h1": "32px",
+      "h2": null,
+      "h3": null,
+      "lede": "17px",
+      "body": "16px",
+      "overflow": 0
+    }
+  ],
+  "after": [
+    {
+      "width": 1440,
+      "route": "",
+      "h1": "43.92px",
+      "h2": "20px",
+      "h3": "22.4px",
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "toolkit/",
+      "h1": "43.92px",
+      "h2": "38.4px",
+      "h3": "21.6px",
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "install/",
+      "h1": "43.92px",
+      "h2": "27.2px",
+      "h3": "19.2px",
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "options/",
+      "h1": "43.92px",
+      "h2": "38.4px",
+      "h3": null,
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "about/",
+      "h1": "43.92px",
+      "h2": "38.4px",
+      "h3": "19.2px",
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "contact/",
+      "h1": "43.92px",
+      "h2": "38.4px",
+      "h3": "21.6px",
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "faq/",
+      "h1": "43.92px",
+      "h2": "38.4px",
+      "h3": null,
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "404.html",
+      "h1": "43.92px",
+      "h2": null,
+      "h3": null,
+      "lede": "18px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "",
+      "h1": "28px",
+      "h2": "20px",
+      "h3": "22.4px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "toolkit/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": "21.6px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "install/",
+      "h1": "28px",
+      "h2": "21.6px",
+      "h3": "19.2px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "options/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": null,
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "about/",
+      "h1": "28px",
+      "h2": "28px",
+      "h3": "19.2px",
+      "lede": "16px",
+      "body": "15.2px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "contact/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": "21.6px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "faq/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": null,
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "route": "404.html",
+      "h1": "28px",
+      "h2": null,
+      "h3": null,
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "",
+      "h1": "28px",
+      "h2": "20px",
+      "h3": "22.4px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "toolkit/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": "21.6px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "install/",
+      "h1": "28px",
+      "h2": "21.6px",
+      "h3": "19.2px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "options/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": null,
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "about/",
+      "h1": "28px",
+      "h2": "28px",
+      "h3": "19.2px",
+      "lede": "16px",
+      "body": "15.2px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "contact/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": "21.6px",
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "faq/",
+      "h1": "28px",
+      "h2": "25.6px",
+      "h3": null,
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "route": "404.html",
+      "h1": "28px",
+      "h2": null,
+      "h3": null,
+      "lede": "16px",
+      "body": "16px",
+      "overflow": 0
+    }
+  ]
+}
