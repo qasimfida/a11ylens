@@ -98,7 +98,9 @@ logical focus order, no trap and Escape focus return. Cap the desktop panel at
 44 px actions; no target may fall below 24 px. Never transform the entire panel
 or launcher: the core owns placement and focus protection.
 
-The header is compact and flat with a centred, wrapping row of six registry-driven
+The header has a clear identity row: monogram, wordmark and title with a separate
+close action. A quiet divider separates the description from a centred, wrapping
+row of six registry-driven
 shortcuts: Dark mode, High contrast, Reading guide, Reading mask, Stop animations
 and Focus highlight. Respect feature exclusions and prepare controls on first
 open. Close has no frame; its 3 px painted icon changes to the focus colour while
