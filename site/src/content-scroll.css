@@ -1,0 +1,50 @@
+/* Individual translate composes with entry transforms and never changes layout. */
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  html:not(.accessiblit-stop-animations)
+    .journey-grid:not(:focus-within)
+    .journey-card {
+    translate: 0 calc(var(--site-journey-drift, 0) * 18px);
+  }
+  html:not(.accessiblit-stop-animations)
+    .journey-grid:not(:focus-within)
+    .journey-card:nth-child(2) {
+    translate: 0 calc(var(--site-journey-drift, 0) * -18px);
+  }
+  html:not(.accessiblit-stop-animations)
+    .benefit-grid:not(:focus-within)
+    .benefit-card {
+    translate: 0 calc(var(--site-benefit-drift, 0) * 16px);
+  }
+  html:not(.accessiblit-stop-animations)
+    .benefit-grid:not(:focus-within)
+    .benefit-card:nth-child(2) {
+    translate: 0 calc(var(--site-benefit-drift, 0) * -16px);
+  }
+  html:not(.accessiblit-stop-animations) .format-grid:not(:focus-within) {
+    translate: 0 calc(var(--site-format-drift, 0) * -14px);
+  }
+  html:not(.accessiblit-stop-animations)
+    .values-grid:not(:focus-within)
+    > article {
+    translate: 0 calc(var(--site-values-drift, 0) * 14px);
+  }
+  html:not(.accessiblit-stop-animations)
+    .page-contact
+    .page-grid:not(:focus-within)
+    > article {
+    translate: 0 calc(var(--site-contact-drift, 0) * -14px);
+  }
+  html:not(.accessiblit-stop-animations) .docs-steps:not(:focus-within) > li {
+    translate: 0 calc(var(--site-docs-drift, 0) * 12px);
+  }
+}
+@media (max-width: 48rem), print {
+  .journey-grid .journey-card,
+  .benefit-grid .benefit-card,
+  .format-grid,
+  .values-grid > article,
+  .page-contact .page-grid > article,
+  .docs-steps > li {
+    translate: none !important;
+  }
+}

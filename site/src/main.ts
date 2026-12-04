@@ -3,12 +3,14 @@ import { startSculpture } from './sculpture';
 import { startNavigation } from './navigation';
 import { startSiteMotion } from './motion';
 import { startJourney } from './journey';
+import { startContentScroll } from './content-scroll';
 
 startNavigation(document);
 startParallax(document);
 startSculpture(document);
 startSiteMotion(document);
 startJourney(document);
+startContentScroll(document);
 
 const demo = document.querySelector<HTMLButtonElement>('#demo-open');
 if (demo) {
