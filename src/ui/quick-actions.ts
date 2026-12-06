@@ -18,6 +18,11 @@ export function createQuickActions(
   element.setAttribute('role', 'group');
   const name = messages.quickControls ?? 'Quick controls';
   element.setAttribute('aria-label', name);
+  const subtitle = doc.createElement('span');
+  subtitle.className = 'accessiblit-quick-label';
+  subtitle.textContent = name;
+  subtitle.setAttribute('aria-hidden', 'true');
+  element.append(subtitle);
   const selected =
     shortcuts === false
       ? []

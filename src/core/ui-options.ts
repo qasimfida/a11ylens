@@ -14,6 +14,7 @@ export interface SectionOptions {
 }
 /** Presentation-only configuration shared by vanilla init options and React props. */
 export interface WidgetUIOptions {
+  /** name is accepted for compatibility; the compact header uses messages.panelTitle. */
   branding?: { name?: string; logo?: IconPaths };
   icons?: Partial<Record<FeatureId, IconPaths>>;
   closeIcon?: IconPaths;

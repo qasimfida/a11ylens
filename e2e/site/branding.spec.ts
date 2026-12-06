@@ -63,7 +63,7 @@ test('reading text and the hosted widget share the local Plus Jakarta Sans pairi
   ).toContain('Plus Jakarta Sans');
   await expect(
     page.getByRole('dialog').locator('.accessiblit-brand'),
-  ).toHaveText('a11ylens');
+  ).toHaveCount(0);
 });
 
 test('the logo l and lens corners match the primary action colour', async ({
@@ -81,9 +81,14 @@ test('the logo l and lens corners match the primary action colour', async ({
   await page
     .getByRole('button', { name: 'Open accessibility options', exact: true })
     .click();
-  const logo = page.getByRole('dialog').locator('.a11ylens-wordmark');
-  await expect(logo.locator('.a11ylens-letter')).toHaveCSS('fill', primary);
-  await expect(logo.locator('.a11ylens-lens')).toHaveCSS('stroke', primary);
+  const logo = page.getByRole('dialog').locator('.accessiblit-emblem svg');
+  await expect(
+    page.getByRole('dialog').locator('.accessiblit-emblem'),
+  ).toHaveCSS('background-color', primary);
+  await expect(logo.locator('path').first()).toHaveCSS(
+    'fill',
+    'rgb(255, 255, 255)',
+  );
 });
 
 test('wordmark contrast follows page colour features', async ({ page }) => {

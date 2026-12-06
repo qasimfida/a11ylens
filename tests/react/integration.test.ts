@@ -113,9 +113,7 @@ it('passes typed popup customisation props through the React helper', async () =
   expect(
     shadow.querySelector('[role=dialog]')?.getAttribute('aria-label'),
   ).toBe('My reading tools');
-  expect(shadow.querySelector('.accessiblit-brand')?.textContent).toBe(
-    'My site',
-  );
+  expect(shadow.querySelector('.accessiblit-brand')).toBeNull();
   expect(
     shadow.querySelector('.accessiblit-group')?.getAttribute('data-columns'),
   ).toBe('1');

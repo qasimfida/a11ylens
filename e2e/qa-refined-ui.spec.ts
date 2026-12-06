@@ -11,7 +11,10 @@ for (const width of [320, 440])
       .getByRole('button', { name: 'Open accessibility options', exact: true })
       .click();
     const panel = page.getByRole('dialog');
-    await expect(panel.locator('.accessiblit-brand')).toHaveText('a11ylens');
+    await expect(panel.locator('.accessiblit-brand')).toHaveCount(0);
+    await expect(panel.locator('.accessiblit-quick-label')).toHaveText(
+      'Quick controls',
+    );
     const shortcuts = panel.getByRole('group', {
       name: 'Quick controls',
       exact: true,
@@ -39,6 +42,14 @@ for (const width of [320, 440])
       ).toBeLessThanOrEqual(1);
     }
     expect(boxes.every((b) => b.width >= 44 && b.height >= 44)).toBe(true);
+    const headerRows = await panel
+      .locator('.accessiblit-emblem,.accessiblit-heading,.accessiblit-close')
+      .evaluateAll((nodes) =>
+        nodes.map((node) => node.getBoundingClientRect().top),
+      );
+    expect(
+      Math.max(...headerRows) - Math.min(...headerRows),
+    ).toBeLessThanOrEqual(1);
     const toggle = panel.getByRole('button', {
       name: 'Dark mode',
       exact: true,

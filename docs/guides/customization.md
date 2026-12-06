@@ -14,7 +14,7 @@ const widget = init({ ui: { columns: 3 } });
 ```
 
 All fields are optional. Change a title with `messages: { panelTitle: 'Reading tools' }`,
-a brand with `ui: { branding: { name: 'Your site' } }`, or shortcuts with
+a title with `messages: { panelTitle: 'Your site' }`, or shortcuts with
 `ui: { shortcuts: ['darkMode', 'readingGuide'] }`. Combine fields inside one `ui`
 or `messages` object. Options are a snapshot; mutating them after init has no effect.
 
@@ -72,9 +72,10 @@ it; changed options replace the singleton safely, including in StrictMode.
 
 - Binary feature cards are native buttons. Click, Enter or Space toggles the
   whole card. A selected check mark and `aria-pressed` supplement colour.
+- The compact header has no separate brand name. `ui.branding.name` remains
+  accepted for compatibility; use `messages.panelTitle` for visible header text.
 - Logo paths are local, stroke-based SVG geometry in a fixed 24×24 viewBox.
-  The launcher and popup use the same logo. The default wordmark remains when
-  no custom name is supplied; a custom name is rendered as text.
+  The launcher and popup use the same logo. The header uses a monogram rather than a wordmark.
 - Feature icons are shared by cards and shortcuts. The optional `closeIcon`
   changes artwork only; `messages.close` always supplies its accessible name.
 - Shortcuts preserve the supplied order, show at most six available binary

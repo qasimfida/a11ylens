@@ -33,7 +33,10 @@ it('customises identity, sections, buttons, option labels and available shortcut
   expect(root.querySelector('[role=dialog]')?.getAttribute('aria-label')).toBe(
     'Reading tools',
   );
-  expect(root.querySelector('.accessiblit-brand')?.textContent).toBe('Reader');
+  expect(root.querySelector('.accessiblit-brand')).toBeNull();
+  expect(root.querySelector('.accessiblit-quick-label')?.textContent).toBe(
+    'Quick controls',
+  );
   expect(
     root.querySelector('.accessiblit-launcher path')?.getAttribute('d'),
   ).toBe('M4 4h16v16H4z');
@@ -83,8 +86,8 @@ it('hides shortcuts explicitly and renders markup-like labels as inert text', ()
   instance.open();
   const root = document.querySelector('[data-accessiblit-host]')!.shadowRoot!;
   expect(root.querySelector('img,script')).toBeNull();
-  expect(root.querySelector('.accessiblit-brand')?.textContent).toBe(
-    '<script>bad</script>',
+  expect(root.querySelector('h2')?.textContent).toBe(
+    '<img src=x onerror=alert(1)>',
   );
   expect(
     root.querySelector<HTMLElement>('.accessiblit-quick-actions')?.hidden,

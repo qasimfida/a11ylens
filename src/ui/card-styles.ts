@@ -59,6 +59,7 @@ export const CARD_CSS = `
 .accessiblit-choice--retain-icon:has(input:checked) span { font-weight:700; }
 
 .accessiblit-quick-actions { grid-column:1/-1; display:flex; flex-wrap:wrap; justify-content:center; gap:6px; padding-block-start:8px; margin-block-start:6px; border-block-start:1px solid var(--ui-quiet); }
+.accessiblit-quick-label { flex-basis:100%; color:var(--ui-muted); font-size:12px; font-weight:600; text-align:center; }
 .accessiblit-quick-actions[hidden] { display:none; }
 .accessiblit-surface .accessiblit-quick-action { display:flex; align-items:center; justify-content:center; inline-size:44px; block-size:44px; padding:10px; color:var(--ui-ink); background:var(--ui-bg); }
 .accessiblit-surface .accessiblit-quick-action[aria-pressed=true] { color:var(--ui-accent-ink); background:var(--ui-accent); border-color:var(--ui-accent-ink); }

@@ -2,7 +2,6 @@ import { presentFeature } from './customization';
 import { createIdentity } from './identity';
 import type { SectionOptions, WidgetUIOptions } from '../core/ui-options';
 import { createQuickActions } from './quick-actions';
-import { BRAND_NAME, createWordmark } from './brand';
 import { createOptionStepper } from './option-stepper';
 import { createIcon } from './icon';
 import { createReporter } from '../core/diagnostics';
@@ -77,20 +76,15 @@ export function createPanel(
   const emblem = doc.createElement('span');
   emblem.className = 'accessiblit-emblem';
   emblem.setAttribute('aria-hidden', 'true');
-  const brand = doc.createElement('span');
-  brand.className = 'accessiblit-brand';
-  const brandName = doc.createElement('span');
-  brandName.className = 'accessiblit-step-text';
-  brandName.textContent = ui.branding?.name ?? BRAND_NAME;
-  brand.append(brandName);
-  if (ui.branding?.name) brandName.className = 'accessiblit-custom-brand';
-  brand.setAttribute('translate', 'no');
-  header.append(emblem, closeButton, title, brand);
+  const heading = doc.createElement('div');
+  heading.className = 'accessiblit-heading';
+  heading.append(title);
+  header.append(emblem, heading, closeButton);
   const intro = doc.createElement('p');
   intro.id = `${prefix}-intro`;
   intro.className = 'accessiblit-intro';
   intro.textContent = messages.panelDescription;
-  header.append(intro);
+  heading.append(intro);
   const body = doc.createElement('div');
   body.className = 'accessiblit-body';
   // Firefox otherwise inserts a redundant tab stop before the first native control.
@@ -107,7 +101,6 @@ export function createPanel(
     if (prepared || !scope.active) return;
     prepared = true;
     emblem.append(createIdentity(doc, ui));
-    if (!ui.branding?.name) brand.append(createWordmark(doc));
     const presented =
       ui.icons || ui.optionLabels
         ? features.map((feature) => presentFeature(feature, ui))

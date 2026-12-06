@@ -272,7 +272,7 @@ export const options = {
               <div class="prop-recipes">
                 <details>
                   <summary>Header name</summary>
-                  <pre><code data-prop-recipe>{ ui: { branding: { name: &#x27;Your site&#x27; } } }</code></pre>
+                  <pre><code data-prop-recipe>{ messages: { panelTitle: &#x27;Your site&#x27; } }</code></pre>
                 </details>
                 <details>
                   <summary>Launcher and header logo</summary>
@@ -406,7 +406,10 @@ const widget = A11yLens.init(options);
                   <tbody>
                     <tr>
                       <th scope="row"><code>ui.branding.name</code></th>
-                      <td>Name shown in the popup header.</td>
+                      <td>
+                        Legacy name accepted for compatibility; use
+                        messages.panelTitle for the visible title.
+                      </td>
                       <td><code>Your site</code></td>
                     </tr>
                     <tr>

@@ -109,10 +109,7 @@ export async function checkSnippetBrowsers(url) {
               })
               .waitFor();
             if (customized) {
-              assert.equal(
-                await page.locator('.accessiblit-brand').textContent(),
-                'Your site',
-              );
+              assert.equal(await page.locator('.accessiblit-brand').count(), 0);
               const card = page.getByRole('button', {
                 name: 'Night view',
                 exact: true,
