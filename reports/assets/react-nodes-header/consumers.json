@@ -1,0 +1,487 @@
+{
+  "extracted": [
+    "shared-options",
+    "simple-customization",
+    "react-simple",
+    "react-nodes",
+    "react-customization",
+    "cdn",
+    "npm-install",
+    "esm",
+    "react-install",
+    "react",
+    "next",
+    "self-hosted",
+    "pack",
+    "git",
+    "private-registry",
+    "customization",
+    "lifecycle"
+  ],
+  "propRecipes": 17,
+  "frameworksTypechecked": [
+    "Vue 3.5.47 lifecycle",
+    "Angular 21.2.27 component"
+  ],
+  "types": ["Node16", "Bundler"],
+  "shellSyntax": [
+    "npm-install",
+    "react-install",
+    "pack",
+    "git",
+    "private-registry"
+  ],
+  "installedTarball": "widgets-a11ylens-0.1.1.tgz",
+  "packedEntries": [
+    "self-hosted",
+    "esm",
+    "lifecycle",
+    "customization",
+    "react",
+    "next",
+    "react-customization",
+    "react-simple",
+    "react-nodes",
+    "simple-customization"
+  ],
+  "cdnSource": "Real version-pinned CDN URL with release SRI; no interception.",
+  "strictModeDevelopment": true,
+  "rows": [
+    {
+      "browser": "chromium",
+      "snippet": "cdn",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "self-hosted",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "esm",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "lifecycle",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "react",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "next",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "react-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "react-simple",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "chromium",
+      "snippet": "react-nodes",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": [
+        {
+          "colorScheme": "light",
+          "forcedColors": "none",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(255, 255, 255)",
+            "ink": "rgb(255, 255, 255)"
+          }
+        },
+        {
+          "colorScheme": "light",
+          "forcedColors": "active",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(255, 255, 255)",
+            "ink": "rgb(255, 255, 255)"
+          }
+        },
+        {
+          "colorScheme": "dark",
+          "forcedColors": "none",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(20, 41, 37)",
+            "ink": "rgb(20, 41, 37)"
+          }
+        },
+        {
+          "colorScheme": "dark",
+          "forcedColors": "active",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(0, 0, 0)",
+            "ink": "rgb(0, 0, 0)"
+          }
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "snippet": "simple-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "cdn",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "self-hosted",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "esm",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "lifecycle",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "react",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "next",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "react-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "react-simple",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "firefox",
+      "snippet": "react-nodes",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": [
+        {
+          "colorScheme": "light",
+          "forcedColors": "none",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(255, 255, 255)",
+            "ink": "rgb(255, 255, 255)"
+          }
+        },
+        {
+          "colorScheme": "light",
+          "forcedColors": "active",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(255, 255, 255)",
+            "ink": "rgb(255, 255, 255)"
+          }
+        },
+        {
+          "colorScheme": "dark",
+          "forcedColors": "none",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(20, 41, 37)",
+            "ink": "rgb(20, 41, 37)"
+          }
+        },
+        {
+          "colorScheme": "dark",
+          "forcedColors": "active",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(255, 255, 255)",
+            "ink": "rgb(255, 255, 255)"
+          }
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "snippet": "simple-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "cdn",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "self-hosted",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "esm",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "lifecycle",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "react",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "next",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "react-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "react-simple",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": null
+    },
+    {
+      "browser": "webkit",
+      "snippet": "react-nodes",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": {
+        "created": 2,
+        "removed": 2
+      },
+      "nodeAxe": [
+        {
+          "colorScheme": "light",
+          "forcedColors": "none",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(255, 255, 255)",
+            "ink": "rgb(255, 255, 255)"
+          }
+        },
+        {
+          "colorScheme": "light",
+          "forcedColors": "active",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(255, 255, 255)",
+            "ink": "rgb(255, 255, 255)"
+          }
+        },
+        {
+          "colorScheme": "dark",
+          "forcedColors": "none",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(20, 41, 37)",
+            "ink": "rgb(20, 41, 37)"
+          }
+        },
+        {
+          "colorScheme": "dark",
+          "forcedColors": "active",
+          "closed": 0,
+          "open": 0,
+          "fill": {
+            "fill": "rgb(30, 30, 30)",
+            "ink": "rgb(30, 30, 30)"
+          }
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "snippet": "simple-customization",
+      "errors": [],
+      "cleanup": true,
+      "strictMode": null,
+      "nodeAxe": null
+    }
+  ],
+  "notes": [
+    "The CDN snippet validates published release bytes; other browser snippets use the installed local tarball.",
+    "Private registry and Git shell examples are syntax checked; no private credentials or registry is used."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "core": {
+    "raw": 86670,
+    "gzip": 26618,
+    "reactDomImport": false
+  },
+  "react": {
+    "raw": 4657,
+    "gzip": 1876,
+    "externalCore": true,
+    "externalReactDom": true
+  }
+}

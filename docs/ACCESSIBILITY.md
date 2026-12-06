@@ -13,9 +13,23 @@ Status: **Scoped accessibility checks pass on the tested fixtures**. The current
 - [Semantics](../e2e/panel-audit.spec.ts), [lifecycle](../e2e/qa-lifecycle.spec.ts), [heap](../e2e/qa-heap.spec.ts), [CSP](../e2e/qa-csp.spec.ts) and [isolation boundaries](../e2e/qa-boundaries.spec.ts) provide regression evidence, not spoken-output testing.
 - [Human screen-reader script and empty results](manual-screen-reader-test.md): NVDA/Windows, VoiceOver/macOS+iOS and TalkBack/Android remain **Not run**.
 
+## React/header refresh — 6 December 2026
+
+The compact header uses an icon, title/description block and Close in one row,
+with a visible shortcuts subtitle. React-only node props preserve native controls,
+context and accurate names, restore defaults after errors/removal and release
+observers on destruction. The new packed React-node example passes 24 closed/open
+axe scans across three engines, both schemes and forced colours. The focused
+site/runtime matrices pass 225 and 108 cases respectively; the latter has two
+unsupported CDP viewport skips. See the [current report and limits](../reports/react-nodes-header-gallery.md).
+
+Real screen readers/physical devices remain unverified. The current timing sample
+is a battery observation, not a new reference-machine certification. Historical
+results below retain their own source/conditions.
+
 ## Current UI refresh — 5 December 2026
 
-The latest local UI regression run passed 702 core, launcher, panel and QA cases
+The 5 December local UI regression run passed 702 core, launcher, panel and QA cases
 with five capability-dependent skips. The site matrix passed 662 cases with three
 colour-gamut capability skips. These are Chromium, Firefox, WebKit and emulated
 phone checks, not real-device or screen-reader results. Executed axe scans found

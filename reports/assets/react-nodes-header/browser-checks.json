@@ -1,0 +1,2333 @@
+{
+  "site": {
+    "passed": 225,
+    "skipped": 0,
+    "minutes": 4,
+    "scope": "home/install/toolkit media matrix, all-route motion, branding, gallery and property documentation",
+    "axe": [
+      {
+        "project": "chromium",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "chromium",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "firefox",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.19999694824219
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 4.967416502188167,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 44
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "webkit",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 43.1875
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 4.967416502188167,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 9.397615840239814,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 9.397615840239814,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "iphone",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 4.8409083016794385,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "install/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.6893868923283,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "light",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "dark",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "forced",
+        "site": {
+          "minimumTextContrast": 13.994023083921398,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 13.994023083921398,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": [],
+          "open": []
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "reduced",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "rtl",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "small",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      },
+      {
+        "project": "pixel",
+        "path": "toolkit/",
+        "profile": "spacing",
+        "site": {
+          "minimumTextContrast": 5.367532506911577,
+          "lowContrastText": [],
+          "minimumTarget": 36
+        },
+        "widget": {
+          "minimumTextContrast": 5.231689198889921,
+          "minimumTarget": 24
+        },
+        "closed": 0,
+        "open": 0,
+        "incomplete": {
+          "closed": ["color-contrast"],
+          "open": ["color-contrast"]
+        }
+      }
+    ]
+  },
+  "runtime": {
+    "passed": 108,
+    "skipped": 2,
+    "minutes": 4.6,
+    "scope": "panel layout, lifecycle/keyboard, customization and compact-header suites",
+    "skipReason": "visual viewport CDP capability on Firefox/WebKit"
+  },
+  "galleryFinal": {
+    "passed": 15,
+    "seconds": 16.5,
+    "exposure": [
+      {
+        "label": "HERO_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0788
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0796
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.0764
+          }
+        ]
+      },
+      {
+        "label": "HERO_SHORT_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0788
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0764
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.0764
+          }
+        ]
+      },
+      {
+        "label": "HERO_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0792
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0792
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.076
+          }
+        ]
+      },
+      {
+        "label": "HERO_SHORT_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0792
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0764
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.076
+          }
+        ]
+      },
+      {
+        "label": "HERO_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0784
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0796
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.058
+          }
+        ]
+      },
+      {
+        "label": "HERO_SHORT_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0784
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0764
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.058
+          }
+        ]
+      },
+      {
+        "label": "HERO_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.078
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.078
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.078
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.0576
+          }
+        ]
+      },
+      {
+        "label": "HERO_SHORT_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0784
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0764
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.058
+          }
+        ]
+      },
+      {
+        "label": "HERO_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.078
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0768
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0784
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.076
+          }
+        ]
+      },
+      {
+        "label": "HERO_SHORT_EXPOSURE",
+        "cards": [
+          {
+            "card": "stage-satellite stage-reading",
+            "fraction": 0.0792
+          },
+          {
+            "card": "stage-satellite stage-studio",
+            "fraction": 0.0788
+          },
+          {
+            "card": "store-browser",
+            "fraction": 0.0764
+          },
+          {
+            "card": "floating-setting",
+            "fraction": 0.0764
+          }
+        ]
+      }
+    ]
+  }
+}
