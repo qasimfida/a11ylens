@@ -20,6 +20,7 @@ import { auditBundles } from './examples/bundles.mjs';
 import { serve, nextServer } from './examples/servers.mjs';
 import { browserExamples } from './examples/browser.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
+run('node', ['--test', 'tests/examples/bundles.test.mjs'], root);
 run('npm', ['run', 'build'], root);
 const folder = mkdtempSync(join(tmpdir(), 'accessiblit-consumers-'));
 const servers = {};

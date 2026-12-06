@@ -6,6 +6,21 @@ import { Buffer } from 'node:buffer';
 import { gzipSync } from 'node:zlib';
 import { build } from 'vite';
 
+/** Keep framework and core code separate without restricting React module count. */
+export function assertReactSources(esmSources, cjsSources) {
+  for (const sources of [esmSources, cjsSources]) {
+    assert.ok(sources.includes('../src/react/index.ts'));
+    assert.equal(new Set(sources).size, sources.length);
+    assert.ok(
+      sources.every((source) =>
+        /^\.\.\/src\/react\/[\w-]+\.tsx?$/.test(source),
+      ),
+      'React bundles must contain only local React adapter modules',
+    );
+  }
+  assert.deepEqual([...esmSources].sort(), [...cjsSources].sort());
+}
+
 /** Source-map ranges attribute raw bytes; gzip belongs to the whole bundle, not additive parts. */
 export async function auditBundles(directory) {
   const dist = join(directory, 'node_modules/@widgets/a11ylens/dist');
@@ -36,8 +51,7 @@ export async function auditBundles(directory) {
     } else column += character.length;
   }
   const reactSources = JSON.parse(read('react.mjs.map')).sources;
-  assert.deepEqual(reactSources, ['../src/react/index.ts']);
-  assert.deepEqual(JSON.parse(read('react.cjs.map')).sources, reactSources);
+  assertReactSources(reactSources, JSON.parse(read('react.cjs.map')).sources);
   assert.equal(
     payload.sources.some(
       (s) => s.includes('/react/') || s.includes('node_modules'),
@@ -67,7 +81,7 @@ export async function auditBundles(directory) {
         sourcemap: true,
         lib: { entry: file, formats: ['es'] },
         rollupOptions: {
-          external: ['react'],
+          external: ['react', 'react-dom'],
           output: { entryFileNames: 'audit.mjs' },
         },
       },
