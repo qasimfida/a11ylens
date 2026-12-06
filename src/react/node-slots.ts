@@ -23,6 +23,11 @@ export function NodeSlots(nodes: A11yLensNodes) {
       const nextRoot =
         document.body?.querySelector('[data-accessiblit-host]')?.shadowRoot ??
         null;
+      if (shadow && !nextRoot) {
+        // A direct destroy must release bridge observers even while React stays mounted.
+        bodyObserver.disconnect();
+        documentObserver.disconnect();
+      }
       if (nextRoot !== shadow) {
         shadowObserver.disconnect();
         for (const entry of entries.values()) entry.restore();
@@ -31,12 +36,18 @@ export function NodeSlots(nodes: A11yLensNodes) {
         originalLabel =
           shadow?.querySelector('[role=dialog]')?.getAttribute('aria-label') ??
           null;
-        if (shadow)
+        if (shadow) {
+          if (document.body)
+            bodyObserver.observe(document.body, { childList: true });
+          documentObserver.observe(document.documentElement, {
+            childList: true,
+          });
           shadowObserver.observe(shadow, {
             childList: true,
             subtree: true,
             characterData: true,
           });
+        }
       }
       const targets = shadow ? nodeTargets(shadow, latest.current) : [];
       for (const [key, entry] of entries) {

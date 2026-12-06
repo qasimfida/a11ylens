@@ -20,6 +20,7 @@ afterEach(async () => {
   destroy();
   container?.remove();
   vi.restoreAllMocks();
+  vi.unstubAllGlobals();
 });
 const svg = (name: string) =>
   createElement(
@@ -204,6 +205,34 @@ it('cleans portals after external destruction and under StrictMode without resid
   await act(() => app!.unmount());
   app = undefined;
   expect(document.documentElement.outerHTML).toBe(before);
+});
+
+it('disconnects all observers after direct destroy while the React owner remains mounted', async () => {
+  const Native = MutationObserver;
+  const active = new Set<MutationObserver>();
+  class Tracked extends Native {
+    observe(target: Node, options?: MutationObserverInit) {
+      active.add(this);
+      super.observe(target, options);
+    }
+    disconnect() {
+      active.delete(this);
+      super.disconnect();
+    }
+  }
+  vi.stubGlobal('MutationObserver', Tracked);
+  await render(
+    createElement(A11yLensWidget, {
+      persist: false,
+      title: createElement('b', null, 'Tools'),
+    }),
+  );
+  await open();
+  await ready(() => expect(shadow().querySelector('h2 b')).not.toBeNull());
+  expect(active.size).toBeGreaterThanOrEqual(3);
+  await act(() => destroy());
+  await ready(() => expect(active.size).toBe(0));
+  expect(document.querySelector('[data-accessiblit-host]')).toBeNull();
 });
 
 it('renders no server markup even with node props', () => {
