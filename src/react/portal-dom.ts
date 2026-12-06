@@ -46,7 +46,9 @@ export function nodeTargets(
     false,
   );
   add('launcher', root.querySelector('.accessiblit-launcher'), nodes.icon);
-  add('header', root.querySelector('.accessiblit-emblem'), nodes.icon);
+  // The header identity is lazy: wait for its default before capturing the fallback.
+  const emblem = root.querySelector('.accessiblit-emblem');
+  add('header', emblem?.querySelector('svg') ? emblem : null, nodes.icon);
   add('close', root.querySelector('.accessiblit-close'), nodes.closeIcon);
   for (const element of root.querySelectorAll<HTMLElement>(
     '[data-accessiblit-icon]',

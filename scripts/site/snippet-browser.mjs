@@ -120,6 +120,18 @@ export async function checkSnippetBrowsers(url) {
                 'Reading tools',
               );
               assert.equal(await page.locator('[data-node=logo]').count(), 2);
+              assert.equal(
+                await page.locator('.accessiblit-emblem > svg').count(),
+                0,
+              );
+              assert.equal(
+                await page
+                  .locator(
+                    '.accessiblit-emblem .accessiblit-react-fallback[hidden] svg',
+                  )
+                  .count(),
+                1,
+              );
               assert.equal(await page.locator('[data-node=moon]').count(), 2);
               assert.equal(await page.locator('[data-node=close]').count(), 1);
             }

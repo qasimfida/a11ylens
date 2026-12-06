@@ -86,6 +86,17 @@ it('renders real contextual React nodes in title, shared icons and close without
     'Your preferences',
   );
   expect(shadow().querySelectorAll('[data-node=logo]')).toHaveLength(2);
+  expect(shadow().querySelector('.accessiblit-emblem > svg')).toBeNull();
+  expect(
+    shadow()
+      .querySelector('.accessiblit-emblem .accessiblit-react-fallback')
+      ?.hasAttribute('hidden'),
+  ).toBe(true);
+  expect(
+    shadow().querySelectorAll(
+      '.accessiblit-emblem .accessiblit-react-fallback svg',
+    ),
+  ).toHaveLength(1);
   expect(shadow().querySelectorAll('[data-node=moon]')).toHaveLength(2);
   expect(
     shadow().querySelector('.accessiblit-close')?.getAttribute('aria-label'),
