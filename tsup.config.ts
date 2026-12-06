@@ -18,7 +18,7 @@ export default defineConfig([
     ...shared,
     entry: { react: 'src/react/index.ts' },
     format: ['esm', 'cjs'],
-    external: ['react', '@widgets/a11ylens'],
+    external: ['react', 'react-dom', '@widgets/a11ylens'],
     banner: { js: '"use client";' },
     dts: true,
     outExtension: ({ format }) => ({ js: format === 'cjs' ? '.cjs' : '.mjs' }),

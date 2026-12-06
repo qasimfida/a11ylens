@@ -364,6 +364,67 @@ export default function Accessibility() {
                 from your layout. Do not add a second init call alongside the
                 component or hook.
               </p>
+              <h4>React nodes for title and icons</h4>
+              <p>
+                The React component accepts actual nodes through
+                <code>title</code>, <code>description</code>, <code>icon</code>,
+                <code>closeIcon</code> and <code>icons</code>. They keep React
+                context and events, stay out of storage and never enter the core
+                options. The React entry requires matching React and ReactDOM
+                peers (>=17); core integrations require neither. The hook
+                continues to accept plain core options; use the component for
+                node presentation.
+              </p>
+              <pre><code data-snippet="react-nodes" data-language="tsx">import { createContext, useContext } from 'react';
+import { A11yLensWidget } from '@widgets/a11ylens/react';
+
+const Name = createContext('Reading tools');
+function Title() {
+  return &lt;strong data-node="title"&gt;{useContext(Name)}&lt;/strong&gt;;
+}
+const logo = &lt;svg data-node="logo" viewBox="0 0 24 24"&gt;&lt;path d="M5 4h4v12h10v4H5z" /&gt;&lt;/svg&gt;;
+const close = &lt;svg data-node="close" viewBox="0 0 24 24" fill="none" stroke="currentColor"&gt;&lt;path d="M6 6l12 12M18 6 6 18" /&gt;&lt;/svg&gt;;
+const moon = &lt;svg data-node="moon" viewBox="0 0 24 24"&gt;&lt;path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15z" /&gt;&lt;/svg&gt;;
+const messages = {
+  panelTitle: 'Reading tools',
+  reset: 'Reset preferences',
+  featureLabels: { darkMode: 'Night view' },
+};
+
+export default function Accessibility() {
+  return (
+    &lt;Name.Provider value="Reading tools"&gt;
+      &lt;A11yLensWidget
+        messages={messages}
+        title={&lt;Title /&gt;}
+        description={&lt;span&gt;Choose your &lt;strong&gt;preferences&lt;/strong&gt;.&lt;/span&gt;}
+        icon={logo}
+        closeIcon={close}
+        icons={{ darkMode: moon }}
+      /&gt;
+    &lt;/Name.Provider&gt;
+  );
+}</code></pre>
+              <p>
+                <code>icon</code> replaces both launcher and header artwork.
+                <code>icons</code> replaces card and shortcut artwork by feature
+                id. Icons are decorative inside the existing labelled native
+                controls. A textual custom title updates the dialog name;
+                <code>messages.panelTitle</code> supplies its fallback.
+                <code>messages.close</code> and feature labels still supply
+                button names. Keep nodes inline, synchronous and
+                non-interactive. A throwing node restores its default without
+                disabling the panel.
+              </p>
+              <p>
+                React nodes are trusted application code, not sanitized text.
+                Use local SVG and text; do not pass untrusted HTML, remote
+                images, components that fetch data or interactive controls in
+                presentation slots. Core <code>init()</code> and other
+                frameworks retain plain messages and bounded SVG paths, not
+                React nodes. In Next.js, place the component in a
+                <code>'use client'</code> module.
+              </p>
               <h4>Vue and Angular</h4>
               <p>
                 Import <code>options</code> from the same file in your

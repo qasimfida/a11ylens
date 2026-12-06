@@ -38,6 +38,7 @@ export function createQuickActions(
       const label = featureText(feature, messages).label;
       const button = makeButton(doc, '');
       button.className = 'accessiblit-quick-action';
+      button.dataset.accessiblitIcon = `shortcut:${feature.id}`;
       button.setAttribute('aria-label', `${name}: ${label}`);
       button.dataset.tooltip = label;
       button.append(createIcon(doc, feature.icon ?? ['M6 12h12']));

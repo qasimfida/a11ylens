@@ -1,5 +1,8 @@
 'use client';
-import { memo, useEffect, useRef } from 'react';
+import { createElement, Fragment, memo, useEffect, useRef } from 'react';
+import { NodeSlots } from './node-slots';
+import type { A11yLensWidgetProps } from './node-types';
+export type { A11yLensNodes, A11yLensWidgetProps } from './node-types';
 import type { RefObject } from 'react';
 import { init } from '@widgets/a11ylens';
 import type { A11yLensInstance, A11yLensOptions } from '@widgets/a11ylens';
@@ -20,12 +23,26 @@ export function useA11yLens(
   return instance;
 }
 
-/** One component per document owns the singleton; it renders no server or hydration markup. */
-export const A11yLensWidget = memo(function A11yLensWidget(
-  options: A11yLensOptions,
-): null {
+const Owner = memo(function Owner(options: A11yLensOptions): null {
   useA11yLens(options);
   return null;
+});
+
+/** Node props decorate presentation only; the memoized owner retains state when nodes change. */
+export const A11yLensWidget = memo(function A11yLensWidget(
+  props: A11yLensWidgetProps,
+) {
+  const { title, description, icon, closeIcon, icons, ...options } = props;
+  const nodes = { title, description, icon, closeIcon, icons };
+  const hasNodes = Object.values(nodes).some(
+    (value) => value !== undefined && value !== null && value !== false,
+  );
+  return createElement(
+    Fragment,
+    null,
+    createElement(Owner, options),
+    hasNodes ? createElement(NodeSlots, nodes) : null,
+  );
 });
 
 /** Compatibility alias; new integrations should use A11yLensWidget. */

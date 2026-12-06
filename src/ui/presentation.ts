@@ -73,6 +73,7 @@ export function controlShell(
   if (feature.icon?.length) {
     const badge = doc.createElement('span');
     badge.className = 'accessiblit-feature-icon';
+    badge.dataset.accessiblitIcon = `feature:${feature.id}`;
     badge.setAttribute('aria-hidden', 'true');
     badge.append(createIcon(doc, feature.icon));
     element.append(badge);

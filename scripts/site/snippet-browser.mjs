@@ -1,3 +1,4 @@
+import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
 import { chromium, firefox, webkit } from '@playwright/test';
 
@@ -17,6 +18,7 @@ export async function checkSnippetBrowsers(url) {
         'next',
         'react-customization',
         'react-simple',
+        'react-nodes',
         'simple-customization',
       ]) {
         const isReact = [
@@ -24,9 +26,12 @@ export async function checkSnippetBrowsers(url) {
           'next',
           'react-customization',
           'react-simple',
+          'react-nodes',
         ].includes(id);
         const customized =
-          id === 'customization' || id === 'react-customization';
+          id === 'customization' ||
+          id === 'react-customization' ||
+          id === 'react-nodes';
         const context = await browser.newContext();
         try {
           const page = await context.newPage(),
@@ -108,6 +113,16 @@ export async function checkSnippetBrowsers(url) {
                 exact: true,
               })
               .waitFor();
+            if (id === 'react-nodes') {
+              await page.locator('[data-node=title]').waitFor();
+              assert.equal(
+                await page.locator('[data-node=title]').textContent(),
+                'Reading tools',
+              );
+              assert.equal(await page.locator('[data-node=logo]').count(), 2);
+              assert.equal(await page.locator('[data-node=moon]').count(), 2);
+              assert.equal(await page.locator('[data-node=close]').count(), 1);
+            }
             if (customized) {
               assert.equal(await page.locator('.accessiblit-brand').count(), 0);
               const card = page.getByRole('button', {
@@ -144,12 +159,33 @@ export async function checkSnippetBrowsers(url) {
               )
             : null;
           if (strictMode) assert.equal(strictMode.created, strictMode.removed);
+          let nodeAxe = null;
+          if (id === 'react-nodes') {
+            const auditPage = await context.newPage();
+            try {
+              await auditPage.goto(`${url}/${id}.html`);
+              await auditPage.locator('.accessiblit-launcher').waitFor();
+              const closed = (
+                await new AxeBuilder({ page: auditPage }).analyze()
+              ).violations;
+              await auditPage.locator('.accessiblit-launcher').click();
+              await auditPage.locator('[data-node=title]').waitFor();
+              const open = (await new AxeBuilder({ page: auditPage }).analyze())
+                .violations;
+              assert.deepEqual(closed, []);
+              assert.deepEqual(open, []);
+              nodeAxe = { closed: closed.length, open: open.length };
+            } finally {
+              await auditPage.close();
+            }
+          }
           rows.push({
             browser: name,
             snippet: id,
             errors,
             cleanup: true,
             strictMode,
+            nodeAxe,
           });
         } finally {
           await context.close();

@@ -22,6 +22,9 @@ export const LAUNCHER_CSS = `
   --ui-ring:var(--ui-accent-ink); display:flex; align-items:center; justify-content:center; inline-size:48px; block-size:48px; padding:0; border:2px solid transparent;
   border-radius:50%; color:var(--ui-accent-ink); background:var(--ui-accent); box-shadow:0 4px 16px #1d2a2433; cursor:pointer;
 }
+.accessiblit-react-fallback[hidden] { display:none!important; }
+.accessiblit-react-icon { display:inline-flex; align-items:center; justify-content:center; inline-size:24px; block-size:24px; flex:none; }
+.accessiblit-react-icon svg { inline-size:100%; block-size:100%; max-inline-size:100%; }
 .accessiblit-launcher svg { display:block; flex:none; }
 @media (prefers-reduced-motion:reduce) {
   .accessiblit-surface, .accessiblit-surface * { animation:none!important; transition:none!important; scroll-behavior:auto!important; }

@@ -40,6 +40,7 @@ export function siteSnippets() {
       'shared-options',
       'simple-customization',
       'react-simple',
+      'react-nodes',
     ].sort(),
   );
   return snippets;

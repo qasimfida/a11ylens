@@ -21,7 +21,13 @@ import { checkSnippetBrowsers } from './site/snippet-browser.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const snippets = siteSnippets();
-const reactEntries = ['react', 'next', 'react-customization', 'react-simple'];
+const reactEntries = [
+  'react',
+  'next',
+  'react-customization',
+  'react-simple',
+  'react-nodes',
+];
 const moduleEntries = [
   'esm',
   'lifecycle',
@@ -108,6 +114,7 @@ try {
       'next.tsx',
       'react-customization.tsx',
       'react-simple.tsx',
+      'react-nodes.tsx',
       'simple-customization.ts',
       'prop-recipes.ts',
       'vue-props.ts',
@@ -214,6 +221,7 @@ try {
     'next',
     'react-customization',
     'react-simple',
+    'react-nodes',
     'simple-customization',
   ]) {
     const scripts = ['cdn', 'self-hosted'].includes(id)
@@ -247,6 +255,7 @@ try {
         'next',
         'react-customization',
         'react-simple',
+        'react-nodes',
         'simple-customization',
       ],
       cdnSource:

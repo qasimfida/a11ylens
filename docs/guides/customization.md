@@ -101,3 +101,31 @@ it; changed options replace the singleton safely, including in StrictMode.
   not change the active popup. Call init again or update memoized React props.
 - Customization is not persisted and introduces no requests or storage keys.
   OS forced colours and accessible focus/target behaviour remain enforced.
+
+## React nodes
+
+`A11yLensWidgetProps` adds `title`, `description`, `icon`, `closeIcon` and
+`icons` (a feature-id map) as `ReactNode` values. For example:
+
+```tsx
+<A11yLensWidget
+  title={<strong>Reading tools</strong>}
+  icon={<LocalLogo />}
+  closeIcon={<LocalCloseIcon />}
+  icons={{ darkMode: <LocalMoonIcon /> }}
+/>
+```
+
+These props belong to the React component, not `init()` or `useA11yLens()`.
+React and ReactDOM >=17 are matching optional peers required by the React entry. Portals
+retain application context/events. A node-only update preserves the open
+instance and settings; removing props restores the original content. Broken
+nodes restore their fallback independently. The custom title's rendered text
+names the dialog; `messages.panelTitle` remains its fallback. Button labels
+remain `messages.close` and feature labels. Icon nodes are decorative.
+
+Use trusted, synchronous inline text/local SVG. React nodes are application code:
+they are not HTML sanitization. Do not put remote resources, fetching components,
+raw untrusted HTML or interactive controls in these presentation slots. Core
+JS/TS and other frameworks continue to use messages and bounded vector paths.
+See the complete React example in the installation guide.
