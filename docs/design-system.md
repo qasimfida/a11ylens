@@ -87,7 +87,8 @@ Section reveals follow viewport progress across 20 px: scrolling down settles
 them and scrolling upward reverses the same motion. Resting or offscreen
 elements release their effects. Content stays visible throughout. The five hero layers scrub with scroll position: four illustrative cards shrink
 and converge only after the main image reaches the viewport centre. Each back
-card retains an approximately 8% exposed edge on a different side, then spreads
+card retains an approximately 8% exposed strip: two vertically separated on the
+left, one on the right and one below, avoiding sticky navigation. They spread
 again on reverse scroll. The decorative preference chip becomes an edge in the
 compact stack rather than remaining fully readable. Geometry is cached outside scroll frames; the mobile composition is
 compact and motion preferences retain a static five-layer view. Fine-pointer hover

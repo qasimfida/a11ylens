@@ -1,5 +1,27 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Locator } from '@playwright/test';
 import { loadSite } from './helpers';
+
+async function paintedExposure(stage: Locator) {
+  return stage.evaluate((stage) =>
+    [
+      ...stage.querySelectorAll(
+        '.stage-satellite,.store-browser,.floating-setting',
+      ),
+    ].map((card) => {
+      const box = card.getBoundingClientRect();
+      let visible = 0;
+      for (let row = 0; row < 50; row++)
+        for (let column = 0; column < 50; column++) {
+          const hit = document.elementFromPoint(
+            box.left + (box.width * (column + 0.5)) / 50,
+            box.top + (box.height * (row + 0.5)) / 50,
+          );
+          if (hit && card.contains(hit)) visible++;
+        }
+      return { card: card.className, fraction: visible / 2500 };
+    }),
+  );
+}
 
 test('five hero layers retain visible edges when converged and spread on reverse scroll', async ({
   page,
@@ -32,25 +54,7 @@ test('five hero layers retain visible edges when converged and spread on reverse
   await expect.poll(() => progress().then(Number)).toBeLessThanOrEqual(0.001);
   await position(0.3);
   await expect.poll(progress).toBe('1.0000');
-  const exposure = await stage.evaluate((stage) =>
-    [
-      ...stage.querySelectorAll(
-        '.stage-satellite,.store-browser,.floating-setting',
-      ),
-    ].map((card) => {
-      const box = card.getBoundingClientRect();
-      let visible = 0;
-      for (let row = 0; row < 50; row++)
-        for (let column = 0; column < 50; column++) {
-          const hit = document.elementFromPoint(
-            box.left + (box.width * (column + 0.5)) / 50,
-            box.top + (box.height * (row + 0.5)) / 50,
-          );
-          if (hit && card.contains(hit)) visible++;
-        }
-      return { card: card.className, fraction: visible / 2500 };
-    }),
-  );
+  const exposure = await paintedExposure(stage);
   for (const card of exposure) {
     expect(card.fraction, card.card).toBeGreaterThanOrEqual(0.05);
     expect(card.fraction, card.card).toBeLessThanOrEqual(0.1);
@@ -96,4 +100,44 @@ test('mobile spread exposes both outer cards and centres the toolkit', async ({
   expect(result.exposed).toEqual([true, true]);
   expect(result.offset).toBeLessThanOrEqual(1);
   expect(result.overflow).toBeLessThanOrEqual(1);
+});
+
+test('all peeks remain painted below sticky navigation at 720px height', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await loadSite(page, '');
+  await page.evaluate(() => document.fonts.ready);
+  await page.locator('.toolkit-preview').evaluate((main) => {
+    const r = main.getBoundingClientRect();
+    scrollTo({
+      top: r.top + scrollY + r.height / 2 - innerHeight / 2,
+      behavior: 'instant',
+    });
+  });
+  await page.evaluate(async () => {
+    for (let i = 0; i < 200; i++) {
+      if (
+        document.documentElement.style.getPropertyValue(
+          '--site-gallery-progress',
+        ) === '1.0000'
+      )
+        return;
+      scrollBy({ top: 2, behavior: 'instant' });
+      await new Promise(requestAnimationFrame);
+    }
+  });
+  await expect
+    .poll(() =>
+      page
+        .locator('html')
+        .evaluate((e) => e.style.getPropertyValue('--site-gallery-progress')),
+    )
+    .toBe('1.0000');
+  const exposure = await paintedExposure(page.locator('[data-scroll-gallery]'));
+  for (const card of exposure) {
+    expect(card.fraction, card.card).toBeGreaterThanOrEqual(0.05);
+    expect(card.fraction, card.card).toBeLessThanOrEqual(0.1);
+  }
+  console.log('HERO_SHORT_EXPOSURE', JSON.stringify(exposure));
 });

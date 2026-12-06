@@ -92,18 +92,26 @@ export function startHeroGallery(doc: Document): () => void {
             Math.min(
               1,
               (main.width * 0.82) / Math.max(1, box.width),
-              (main.height * 0.82) / Math.max(1, box.height),
+              (main.height *
+                (['reading', 'store'].includes(name) ? 0.44 : 0.82)) /
+                Math.max(1, box.height),
             ),
           );
           const width = box.width * scale,
             height = box.height * scale;
-          // One edge per back card avoids satellites hiding each other's exposed strip.
+          // Separate strips avoid mutual occlusion and keep every peek below sticky navigation.
           const peek = 0.08;
           let x = main.left + main.width / 2,
             y = main.top + main.height / 2;
-          if (name === 'reading') x = main.left + width * (0.5 - peek);
+          if (name === 'reading') {
+            x = main.left + width * (0.5 - peek);
+            y += main.height * 0.25;
+          }
           if (name === 'studio') x = main.right - width * (0.5 - peek);
-          if (name === 'store') y = main.top + height * (0.5 - peek);
+          if (name === 'store') {
+            x = main.left + width * (0.5 - peek);
+            y -= main.height * 0.25;
+          }
           if (name === 'setting') y = main.bottom - height * (0.5 - peek);
           x = clamp(
             x,
