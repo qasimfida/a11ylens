@@ -124,7 +124,8 @@ nodes restore their fallback independently. The custom title's rendered text
 names the dialog; `messages.panelTitle` remains its fallback. Button labels
 remain `messages.close` and feature labels. Icon nodes are decorative.
 
-Use trusted, synchronous inline text/local SVG. React nodes are application code:
+Use trusted, synchronous inline text/local SVG. Use `currentColor` for SVG
+fill/stroke to follow light, dark and forced-colour palettes. React nodes are application code:
 they are not HTML sanitization. Do not put remote resources, fetching components,
 raw untrusted HTML or interactive controls in these presentation slots. Core
 JS/TS and other frameworks continue to use messages and bounded vector paths.

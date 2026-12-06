@@ -173,23 +173,48 @@ export async function checkSnippetBrowsers(url) {
           if (strictMode) assert.equal(strictMode.created, strictMode.removed);
           let nodeAxe = null;
           if (id === 'react-nodes') {
-            const auditPage = await context.newPage();
-            try {
-              await auditPage.goto(`${url}/${id}.html`);
-              await auditPage.locator('.accessiblit-launcher').waitFor();
-              const closed = (
-                await new AxeBuilder({ page: auditPage }).analyze()
-              ).violations;
-              await auditPage.locator('.accessiblit-launcher').click();
-              await auditPage.locator('[data-node=title]').waitFor();
-              const open = (await new AxeBuilder({ page: auditPage }).analyze())
-                .violations;
-              assert.deepEqual(closed, []);
-              assert.deepEqual(open, []);
-              nodeAxe = { closed: closed.length, open: open.length };
-            } finally {
-              await auditPage.close();
-            }
+            nodeAxe = [];
+            for (const colorScheme of ['light', 'dark'])
+              for (const forcedColors of ['none', 'active']) {
+                const auditPage = await context.newPage();
+                try {
+                  await auditPage.emulateMedia({ colorScheme, forcedColors });
+                  await auditPage.goto(`${url}/${id}.html`);
+                  await auditPage.locator('.accessiblit-launcher').waitFor();
+                  const closed = (
+                    await new AxeBuilder({ page: auditPage }).analyze()
+                  ).violations;
+                  await auditPage.locator('.accessiblit-launcher').click();
+                  await auditPage.locator('[data-node=title]').waitFor();
+                  const fill = await auditPage
+                    .locator('.accessiblit-emblem [data-node=logo] path')
+                    .evaluate((path) => ({
+                      fill: globalThis.getComputedStyle(path).fill,
+                      ink: globalThis.getComputedStyle(
+                        path.closest('.accessiblit-emblem'),
+                      ).color,
+                    }));
+                  assert.equal(
+                    fill.fill,
+                    fill.ink,
+                    'custom SVG must inherit its contrasting icon colour',
+                  );
+                  const open = (
+                    await new AxeBuilder({ page: auditPage }).analyze()
+                  ).violations;
+                  assert.deepEqual(closed, []);
+                  assert.deepEqual(open, []);
+                  nodeAxe.push({
+                    colorScheme,
+                    forcedColors,
+                    closed: closed.length,
+                    open: open.length,
+                    fill,
+                  });
+                } finally {
+                  await auditPage.close();
+                }
+              }
           }
           rows.push({
             browser: name,
