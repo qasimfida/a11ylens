@@ -39,7 +39,8 @@ export function startHeroGallery(doc: Document): () => void {
     visible = false,
     keyboard = false,
     disposed = false,
-    top = 0;
+    centreY = 0,
+    travel = 1;
   const disabled = () =>
     keyboard ||
     doc.hidden ||
@@ -71,7 +72,15 @@ export function startHeroGallery(doc: Document): () => void {
           ...layer,
           box: layer.element.getBoundingClientRect(),
         }));
-        top = bounds.top + view.scrollY;
+        centreY = main.top + view.scrollY + main.height / 2;
+        travel = Math.max(
+          32,
+          Math.min(
+            view.innerHeight * 0.2,
+            main.height * 0.3,
+            (view.innerHeight - main.height) * 0.35,
+          ),
+        );
         const captionTop =
           stage.querySelector('figcaption')?.getBoundingClientRect().top ??
           bounds.bottom;
@@ -88,20 +97,14 @@ export function startHeroGallery(doc: Document): () => void {
           );
           const width = box.width * scale,
             height = box.height * scale;
-          const peek = main.width * 0.18;
+          // One edge per back card avoids satellites hiding each other's exposed strip.
+          const peek = 0.08;
           let x = main.left + main.width / 2,
             y = main.top + main.height / 2;
-          if (name === 'reading') x = main.left - peek + width / 2;
-          if (name === 'studio') x = main.right + peek - width / 2;
-          if (name === 'store') {
-            x = main.right + peek * 0.6 - width / 2;
-            y -= main.height * 0.06;
-          }
-          if (name === 'setting')
-            y = Math.min(
-              main.bottom + 8 * zoom + height / 2,
-              captionTop - 12 * zoom - height / 2,
-            );
+          if (name === 'reading') x = main.left + width * (0.5 - peek);
+          if (name === 'studio') x = main.right - width * (0.5 - peek);
+          if (name === 'store') y = main.top + height * (0.5 - peek);
+          if (name === 'setting') y = main.bottom - height * (0.5 - peek);
           x = clamp(
             x,
             bounds.left + width / 2 + 4 * zoom,
@@ -124,13 +127,9 @@ export function startHeroGallery(doc: Document): () => void {
         }
         dirty = false;
       }
-      // Tall viewports may already expose the stage: page top must still be fully spread.
-      const start = Math.min(view.innerHeight * 0.8, top);
-      const end = Math.min(view.innerHeight * 0.15, start * 0.2);
-      const p = Math.max(
-        0,
-        Math.min(1, (start - (top - view.scrollY)) / Math.max(1, start - end)),
-      );
+      // Begin only once the main card reaches the viewport centre, never on first exposure.
+      const start = Math.max(0, centreY - view.innerHeight / 2);
+      const p = Math.max(0, Math.min(1, (view.scrollY - start) / travel));
       const next = (p * p * (3 - 2 * p)).toFixed(4);
       if (root.style.getPropertyValue(progressKey) !== next)
         root.style.setProperty(progressKey, next);

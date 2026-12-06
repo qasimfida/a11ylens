@@ -3,7 +3,9 @@ import { loadSite } from './helpers';
 
 test('five hero layers retain visible edges when converged and spread on reverse scroll', async ({
   page,
+  isMobile,
 }) => {
+  await page.setViewportSize({ width: isMobile ? 375 : 1280, height: 1400 });
   const errors = await loadSite(page, '');
   const stage = page.locator('[data-scroll-gallery]');
   const layers = stage.locator(
@@ -12,51 +14,48 @@ test('five hero layers retain visible edges when converged and spread on reverse
   await expect(layers).toHaveCount(4);
   for (const layer of await layers.all()) await expect(layer).toBeVisible();
   await page.evaluate(() => document.fonts.ready);
-  await page.evaluate(() => {
-    const stage = document.querySelector('[data-scroll-gallery]')!;
-    window.scrollTo({
-      top: stage.getBoundingClientRect().top + scrollY - innerHeight * 0.1,
-      behavior: 'instant',
-    });
-  });
+  const position = async (fraction: number) =>
+    page.locator('.toolkit-preview').evaluate((main, fraction) => {
+      const box = main.getBoundingClientRect();
+      window.scrollTo({
+        top: box.top + scrollY + box.height / 2 - innerHeight * fraction,
+        behavior: 'instant',
+      });
+    }, fraction);
   const progress = () =>
     page
       .locator('html')
       .evaluate((e) => e.style.getPropertyValue('--site-gallery-progress'));
+  await position(0.65);
+  await expect.poll(progress).toBe('0.0000');
+  await position(0.5);
+  await expect.poll(() => progress().then(Number)).toBeLessThanOrEqual(0.001);
+  await position(0.3);
   await expect.poll(progress).toBe('1.0000');
-  const geometry = await stage.evaluate((stage) => {
-    const main = stage
-      .querySelector('.toolkit-preview')!
-      .getBoundingClientRect();
-    return [
+  const exposure = await stage.evaluate((stage) =>
+    [
       ...stage.querySelectorAll(
         '.stage-satellite,.store-browser,.floating-setting',
       ),
-    ].map((e) => ({
-      main: main.toJSON(),
-      stage: stage.getBoundingClientRect().toJSON(),
-      box: e.getBoundingClientRect().toJSON(),
-      z: Number(getComputedStyle(e).zIndex),
-      mainZ: Number(
-        getComputedStyle(stage.querySelector('.toolkit-preview')!).zIndex,
-      ),
-    }));
-  });
-  for (const { main, box, stage: bounds, z, mainZ } of geometry) {
-    expect(
-      Math.max(
-        main.left - box.left,
-        box.right - main.right,
-        main.top - box.top,
-        box.bottom - main.bottom,
-      ),
-    ).toBeGreaterThanOrEqual(8);
-    expect(box.left).toBeGreaterThanOrEqual(bounds.left - 1);
-    expect(box.right).toBeLessThanOrEqual(bounds.right + 1);
-    expect(box.top).toBeGreaterThanOrEqual(bounds.top - 1);
-    expect(box.bottom).toBeLessThanOrEqual(bounds.bottom + 1);
-    expect(z).toBeLessThan(mainZ);
+    ].map((card) => {
+      const box = card.getBoundingClientRect();
+      let visible = 0;
+      for (let row = 0; row < 50; row++)
+        for (let column = 0; column < 50; column++) {
+          const hit = document.elementFromPoint(
+            box.left + (box.width * (column + 0.5)) / 50,
+            box.top + (box.height * (row + 0.5)) / 50,
+          );
+          if (hit && card.contains(hit)) visible++;
+        }
+      return { card: card.className, fraction: visible / 2500 };
+    }),
+  );
+  for (const card of exposure) {
+    expect(card.fraction, card.card).toBeGreaterThanOrEqual(0.05);
+    expect(card.fraction, card.card).toBeLessThanOrEqual(0.1);
   }
+  console.log('HERO_EXPOSURE', JSON.stringify(exposure));
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
   await expect.poll(progress).toBe('0.0000');
   await page.emulateMedia({ reducedMotion: 'reduce' });

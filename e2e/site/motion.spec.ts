@@ -148,7 +148,13 @@ test('product gallery scrubs while documentation receives progressive entry moti
 }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await loadSite(page, '');
-  await page.locator('.product-stage').scrollIntoViewIfNeeded();
+  await page.locator('.toolkit-preview').evaluate((main) => {
+    const box = main.getBoundingClientRect();
+    window.scrollTo({
+      top: box.top + scrollY + box.height / 2 - innerHeight * 0.3,
+      behavior: 'instant',
+    });
+  });
   await expect
     .poll(() =>
       page
@@ -184,7 +190,13 @@ test('hero gallery waits for product exposure while scrolling', async ({
           parseFloat(e.style.getPropertyValue('--site-gallery-progress')) || 0,
       );
   expect(await progress()).toBe(0);
-  await page.locator('.store-browser').scrollIntoViewIfNeeded();
+  await page.locator('.toolkit-preview').evaluate((main) => {
+    const box = main.getBoundingClientRect();
+    window.scrollTo({
+      top: box.top + scrollY + box.height / 2 - innerHeight * 0.3,
+      behavior: 'instant',
+    });
+  });
   await expect.poll(progress).toBeGreaterThan(0);
 });
 

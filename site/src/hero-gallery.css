@@ -12,6 +12,7 @@
   z-index: 3;
 }
 [data-scroll-gallery] .toolkit-preview {
+  inset-block-start: 2.5rem;
   z-index: 5;
 }
 @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {

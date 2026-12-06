@@ -86,9 +86,10 @@ Progressive, interruptible motion describes hierarchy without delaying content.
 Section reveals follow viewport progress across 20 px: scrolling down settles
 them and scrolling upward reverses the same motion. Resting or offscreen
 elements release their effects. Content stays visible throughout. The five hero layers scrub with scroll position: four illustrative cards shrink
-and converge around the stationary toolkit image, retaining visible outer edges
-and a readable preference chip, then spread again on reverse
-scroll. Geometry is cached outside scroll frames; the mobile composition is
+and converge only after the main image reaches the viewport centre. Each back
+card retains an approximately 8% exposed edge on a different side, then spreads
+again on reverse scroll. The decorative preference chip becomes an edge in the
+compact stack rather than remaining fully readable. Geometry is cached outside scroll frames; the mobile composition is
 compact and motion preferences retain a static five-layer view. Fine-pointer hover
 uses at most 3 px lift or 1.015 scale over 180–220 ms. Journey selection uses one
 layout update and a 450 ms FLIP transform; its controls stay outside the moving
