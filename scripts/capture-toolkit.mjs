@@ -37,6 +37,11 @@ try {
     .getByRole('button', { name: 'Close', exact: true })
     .evaluate((e) => e.blur());
   await page.evaluate(() => globalThis.document.fonts.ready);
+  // Preserve layout while keeping unrelated host text out of the rounded capture corners.
+  await page.addStyleTag({
+    content:
+      'body > :not([data-accessiblit-host]) { visibility:hidden!important; }',
+  });
   const box = await panel.boundingBox();
   assert.equal(box.width, 400);
   assert.equal(box.height, 680);
